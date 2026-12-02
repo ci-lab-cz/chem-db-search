@@ -60,7 +60,7 @@ import pandas as pd
 import requests
 from rdkit import Chem
 
-from mol_forms import main_component
+from mol_forms import main_component, standardize
 
 UNIPROT_API = "https://rest.uniprot.org/idmapping"
 UNIPROT_FIELDS = "accession,reviewed,gene_primary,organism_id,protein_name"
@@ -563,8 +563,8 @@ def aggregate(rec: pd.DataFrame, min_fraction: float) -> pd.DataFrame:
 
 
 PROFILE_COLUMNS = [
-    "query_id", "form_group_key", "form_family_key", "is_query_group", "stereo", "n_stereocentres",
-    "target_id", "target_gene", "target_name", "target_organism", "target_tax_id", "protein_class",
+    "query_id", "form_group_key", "form_std_smiles", "form_family_key", "is_query_group", "stereo",
+    "n_stereocentres", "target_id", "target_gene", "target_name", "target_organism", "target_tax_id", "protein_class",
     "threshold", "mode",
     "quant_label", "quant_inferred", "quant_evidence", "quant_n_active", "quant_n_inactive",
     "quant_n_uninformative", "quant_conflict",
@@ -593,6 +593,21 @@ def stereo_state(smiles: Any) -> Tuple[str, int]:
     return ("defined" if n_defined == n else "undefined" if n_defined == 0 else "partial"), n
 
 
+def query_std_smiles(smiles: Any) -> Optional[str]:
+    """The query as the forms are standardised: main component, neutral, canonical tautomer."""
+    mol = Chem.MolFromSmiles(smiles) if isinstance(smiles, str) else None
+    return standardize(main_component(mol))[0] if mol is not None and mol.GetNumAtoms() else None
+
+
+def flat_smiles(smiles: Any) -> Optional[str]:
+    """SMILES without stereo: the structure shared by a family of stereo forms."""
+    mol = Chem.MolFromSmiles(smiles) if isinstance(smiles, str) else None
+    if mol is None:
+        return None
+    Chem.RemoveStereochemistry(mol)
+    return Chem.MolToSmiles(mol)
+
+
 def group_table(tables: List[pd.DataFrame]) -> pd.DataFrame:
     """All the compound groups of the input, also those without usable activities, and
     the group of the query itself even if the databases do not have that form."""
@@ -604,14 +619,15 @@ def group_table(tables: List[pd.DataFrame]) -> pd.DataFrame:
         q = df[["query_id", "query_group_key", "query_smiles"]].dropna().drop_duplicates("query_id")
         parts.append(pd.DataFrame({"query_id": q["query_id"], "form_group_key": q["query_group_key"],
                                    "form_family_key": q["query_group_key"].str[:14],
-                                   "smiles": q["query_smiles"], "is_query_group": True}))
+                                   "smiles": q["query_smiles"].map(query_std_smiles),
+                                   "is_query_group": True}))
     groups = pd.concat(parts, ignore_index=True)
     groups["is_query_group"] = groups["is_query_group"].fillna(False).astype(bool)
     groups = groups.sort_values("is_query_group", ascending=False).drop_duplicates(
         ["query_id", "form_group_key"]).reset_index(drop=True)
     states = groups["smiles"].map(stereo_state)
     groups["stereo"], groups["n_stereocentres"] = states.str[0], states.str[1]
-    return groups.drop(columns="smiles")
+    return groups.rename(columns={"smiles": "form_std_smiles"})
 
 
 def stereo_rollup(profile: pd.DataFrame, groups: pd.DataFrame, max_centres: int,
@@ -742,6 +758,9 @@ def family_profile(rec: pd.DataFrame, groups: pd.DataFrame, min_fraction: float)
     fam = aggregate(sub, min_fraction)
     centres = groups.groupby(["query_id", "form_family_key"])["n_stereocentres"].max()
     fam["stereo"] = "family"
+    smiles = groups.dropna(subset=["form_std_smiles"]).drop_duplicates(["query_id", "form_family_key"]) \
+        .set_index(["query_id", "form_family_key"])["form_std_smiles"].map(flat_smiles)
+    fam["form_std_smiles"] = [smiles.get(k) for k in zip(fam["query_id"], fam["form_family_key"])]
     fam["n_stereocentres"] = [centres.get(k, 0) for k in zip(fam["query_id"], fam["form_family_key"])]
     for p in ("quant", "all"):
         fam[f"{p}_inferred"] = fam[f"{p}_label"]
@@ -750,10 +769,10 @@ def family_profile(rec: pd.DataFrame, groups: pd.DataFrame, min_fraction: float)
 
 
 def finish_profile(profile: pd.DataFrame, groups: pd.DataFrame) -> pd.DataFrame:
-    info = groups.set_index(["query_id", "form_group_key"])[["stereo", "n_stereocentres"]]
+    info = groups.set_index(["query_id", "form_group_key"])[["stereo", "n_stereocentres", "form_std_smiles"]]
     known = profile["stereo"].notna() if "stereo" in profile else pd.Series(False, index=profile.index)
     joined = profile[["query_id", "form_group_key"]].join(info, on=["query_id", "form_group_key"])
-    for col in ("stereo", "n_stereocentres"):
+    for col in ("stereo", "n_stereocentres", "form_std_smiles"):
         profile[col] = profile[col].where(known, joined[col]) if col in profile else joined[col]
     profile["mode"] = pd.Categorical(profile["mode"], ["any"] + MODES)
     profile["stereo"] = pd.Categorical(profile["stereo"].fillna("unknown"), STEREO_ORDER)

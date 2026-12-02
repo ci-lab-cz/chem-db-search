@@ -282,6 +282,7 @@ One row per query, compound group, target and mode.
 | Column | Meaning |
 |---|---|
 | `query_id`, `form_group_key`, `form_family_key` | compound group |
+| `form_std_smiles` | structure of the group: the active component only (no counterions or solvents), neutral, without isotope labels, canonical tautomer, with stereo; for the family rows without stereo |
 | `is_query_group` | the group of the query itself (False: another stereo form or the family) |
 | `stereo`, `n_stereocentres` | `defined`, `undefined`, `partial`, `achiral` or `family`; number of stereo elements |
 | `target_id`, `target_gene`, `target_name`, `target_organism`, `target_tax_id`, `protein_class` | target |
