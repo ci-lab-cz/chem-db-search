@@ -28,10 +28,16 @@ Steps:
      mode: first within an assay, then across the assays. A group is active if at
      least one assay is active and the active assays are at least --min-active-fraction
      of the informative ones; inactive if there are informative assays otherwise.
-     The mode "any" combines the modes: active if active in any of them.
+     The mode "any" pools the modes; the inactive assays of the positive mode are not
+     counted against the actives of the negative mode and vice versa.
 
 Two profiles are made: "quant" uses the exact, censored and single-point records,
 "all" uses the outcome labels as well.
+
+Stereo roll-up. The groups keep the stereo forms apart, so the *_label columns are
+what was measured for that form. The *_inferred columns add what follows from the
+other stereo forms of the same structure (see stereo_rollup), with the reason in
+*_evidence, and the rows with stereo = "family" aggregate all the stereo forms.
 
 Outputs: <prefix>_records.tsv (all the records with the bounds, the calls and the
 reason why a record was dropped) and <prefix>_profile.tsv.
@@ -52,6 +58,9 @@ from typing import Any, Dict, Iterable, List, Optional, Tuple
 import numpy as np
 import pandas as pd
 import requests
+from rdkit import Chem
+
+from mol_forms import main_component
 
 UNIPROT_API = "https://rest.uniprot.org/idmapping"
 UNIPROT_FIELDS = "accession,reviewed,gene_primary,organism_id,protein_name"
@@ -528,14 +537,17 @@ def aggregate(rec: pd.DataFrame, min_fraction: float) -> pd.DataFrame:
         return out.reset_index()
 
     per_mode = summarise(assays, group)
-    # any mode: active if active in one of the modes, an inactive mode does not contradict it
+    # any mode: the rule is applied to all the assays and to the assays without the positive /
+    # without the negative mode, so that the inactive results of the agonist assays do not
+    # contradict an antagonist (and vice versa) but all the others do
     any_mode = summarise(assays, group[:3])
     any_mode["mode"] = "any"
-    rank = {"active": 3, "inactive": 2, "inconclusive": 1}
-    for p in ("quant", "all"):
-        best = per_mode.assign(r=per_mode[f"{p}_label"].map(rank)).sort_values("r", ascending=False) \
-            .drop_duplicates(group[:3]).set_index(group[:3])[f"{p}_label"]
-        any_mode[f"{p}_label"] = [best.get(k) for k in zip(*(any_mode[c] for c in group[:3]))]
+    keys = list(zip(*(any_mode[c] for c in group[:3])))
+    for exclude in ("positive", "negative"):
+        pool = summarise(assays[assays["mode"] != exclude], group[:3]).set_index(group[:3])
+        for p in ("quant", "all"):
+            active = np.array([pool[f"{p}_label"].get(k) == "active" for k in keys])
+            any_mode.loc[active, f"{p}_label"] = "active"
     profile = pd.concat([per_mode, any_mode], ignore_index=True)
 
     meta_g = kept.groupby(["query_id", "form_group_key"]).agg(
@@ -546,17 +558,211 @@ def aggregate(rec: pd.DataFrame, min_fraction: float) -> pd.DataFrame:
     profile = profile.merge(meta_g, on=["query_id", "form_group_key"]).merge(meta_t, on="target_id")
     for p in ("quant", "all"):
         profile[f"{p}_conflict"] = (profile[f"{p}_n_active"] > 0) & (profile[f"{p}_n_inactive"] > 0)
-    profile = profile.rename(columns={"quant_n_other": "quant_n_uninformative",
-                                      "all_n_other": "all_n_inconclusive"})
+    return profile.rename(columns={"quant_n_other": "quant_n_uninformative",
+                                   "all_n_other": "all_n_inconclusive"})
+
+
+PROFILE_COLUMNS = [
+    "query_id", "form_group_key", "form_family_key", "is_query_group", "stereo", "n_stereocentres",
+    "target_id", "target_gene", "target_name", "target_organism", "target_tax_id", "protein_class",
+    "threshold", "mode",
+    "quant_label", "quant_inferred", "quant_evidence", "quant_n_active", "quant_n_inactive",
+    "quant_n_uninformative", "quant_conflict",
+    "all_label", "all_inferred", "all_evidence", "all_n_active", "all_n_inactive", "all_n_inconclusive",
+    "all_conflict", "pact_median", "pact_max", "n_assays", "n_records", "sources"]
+COUNT_COLUMNS = ["quant_n_active", "quant_n_inactive", "quant_n_uninformative", "all_n_active",
+                 "all_n_inactive", "all_n_inconclusive", "n_assays", "n_records"]
+STEREO_ORDER = ["defined", "undefined", "partial", "achiral", "unknown", "family"]
+
+
+# ----------------------------------------------------------------------------
+# Stereo roll-up
+# ----------------------------------------------------------------------------
+
+def stereo_state(smiles: Any) -> Tuple[str, int]:
+    """("achiral" | "defined" | "undefined" | "partial" | "unknown", number of stereo elements)
+    of the main component: stereocentres and double bonds which can have a configuration."""
+    mol = Chem.MolFromSmiles(smiles) if isinstance(smiles, str) else None
+    if mol is None or mol.GetNumAtoms() == 0:
+        return "unknown", 0
+    elements = Chem.FindPotentialStereo(main_component(mol))
+    n = len(elements)
+    n_defined = sum(1 for e in elements if e.specified == Chem.StereoSpecified.Specified)
+    if n == 0:
+        return "achiral", 0
+    return ("defined" if n_defined == n else "undefined" if n_defined == 0 else "partial"), n
+
+
+def group_table(tables: List[pd.DataFrame]) -> pd.DataFrame:
+    """All the compound groups of the input, also those without usable activities, and
+    the group of the query itself even if the databases do not have that form."""
+    parts = []
+    for df in tables:
+        ok = df[~df["form_type"].map(bad_form) & df["form_group_key"].notna()]
+        parts.append(ok[["query_id", "form_group_key", "form_family_key", "form_std_smiles"]]
+                     .rename(columns={"form_std_smiles": "smiles"}))
+        q = df[["query_id", "query_group_key", "query_smiles"]].dropna().drop_duplicates("query_id")
+        parts.append(pd.DataFrame({"query_id": q["query_id"], "form_group_key": q["query_group_key"],
+                                   "form_family_key": q["query_group_key"].str[:14],
+                                   "smiles": q["query_smiles"], "is_query_group": True}))
+    groups = pd.concat(parts, ignore_index=True)
+    groups["is_query_group"] = groups["is_query_group"].fillna(False).astype(bool)
+    groups = groups.sort_values("is_query_group", ascending=False).drop_duplicates(
+        ["query_id", "form_group_key"]).reset_index(drop=True)
+    states = groups["smiles"].map(stereo_state)
+    groups["stereo"], groups["n_stereocentres"] = states.str[0], states.str[1]
+    return groups.drop(columns="smiles")
+
+
+def stereo_rollup(profile: pd.DataFrame, groups: pd.DataFrame, max_centres: int,
+                  permissive: bool) -> pd.DataFrame:
+    """Add the *_inferred / *_evidence columns.
+
+    A form without stereo is taken as the mixture of the n-centre isomers (for one centre:
+    the racemate of two enantiomers), so the potency of an isomer and of the mixture differ
+    by up to 0.3 * n log units. For a result which was not measured:
+      isomer    mixture inactive, also at the threshold - 0.3 * n     -> inactive
+                mixture active                                        -> possibly active
+                (at least one isomer is active, it is not known which)
+      mixture   an isomer active, also at the threshold + 0.3 * n     -> active
+                all the 2^n isomers inactive                          -> inactive
+    The inactive inferences are made for n <= max_centres only. A measured result is never
+    replaced; the evidence says if the other forms disagree with it or if it is weak
+    (one assay with an outcome label only)."""
+    for p in ("quant", "all"):
+        profile[f"{p}_inferred"] = profile[f"{p}_label"]
+        profile[f"{p}_evidence"] = np.where(profile[f"{p}_label"].notna(), "measured", None)
+    info = groups.set_index(["query_id", "form_group_key"])
+    target_meta = profile.drop_duplicates("target_id").set_index("target_id")[
+        ["target_gene", "target_name", "target_organism", "target_tax_id", "protein_class", "threshold"]]
+    rows = {(r.query_id, r.form_group_key, r.target_id, r.mode): i for i, r in
+            zip(profile.index, profile.itertuples(index=False))}
+    updates: Dict[Tuple[int, str], Any] = {}
+    new_rows: Dict[Tuple[str, str, str, str], Dict[str, Any]] = {}
+    possibly = "active" if permissive else "possibly active"
+
+    for (qid, family), fam in groups[groups["stereo"].isin(["defined", "undefined"])].groupby(
+            ["query_id", "form_family_key"]):
+        flats = fam.loc[fam["stereo"] == "undefined", "form_group_key"].tolist()
+        isomers = fam.loc[fam["stereo"] == "defined", "form_group_key"].tolist()
+        n = int(fam["n_stereocentres"].max())
+        if len(flats) > 1 or len(flats) + len(isomers) < 2:
+            continue
+        flat = flats[0] if flats else None
+        keys = sorted({k[2:] for k in rows if k[0] == qid and k[1] in set(flats + isomers)})
+        for target, mode in keys:
+            margin = 0.3 * n
+            threshold = target_meta.at[target, "threshold"]
+
+            def get(g: Optional[str], col: str) -> Any:
+                i = rows.get((qid, g, target, mode))
+                return None if i is None else profile.at[i, col]
+
+            for p in ("quant", "all"):
+                label = {g: get(g, f"{p}_label") for g in flats + isomers}
+                label = {g: v if isinstance(v, str) else None for g, v in label.items()}
+
+                def weak(g: str) -> bool:
+                    return not (get(g, f"{p}_n_inactive") >= 2 or get(g, "quant_n_inactive") >= 1)
+
+                def potency_ok(g: str, low: Optional[float], high: Optional[float]) -> bool:
+                    """No exact value of the group contradicts the call with the margin."""
+                    best = get(g, "pact_max")
+                    if best is None or pd.isna(best):
+                        return True
+                    return (low is None or best >= low) and (high is None or best < high)
+
+                for g in flats + isomers:
+                    own, inferred, evidence = label[g], None, None
+                    others = [i for i in isomers if i != g]
+                    if g != flat:  # an isomer
+                        if own in ("active", "inactive"):
+                            notes = []
+                            if own == "inactive" and label.get(flat) == "active":
+                                notes.append("undefined-stereo form active")
+                                if len(isomers) == 2 ** n and all(label[i] == "inactive" for i in isomers):
+                                    notes.append("conflict: all isomers inactive")
+                            if own == "inactive" and notes and weak(g):
+                                notes.append("weak evidence")
+                            evidence = "; ".join(["measured"] + notes) if notes else None
+                        elif label.get(flat) == "inactive" and n <= max_centres and \
+                                potency_ok(flat, None, threshold - margin):
+                            inferred, evidence = "inactive", "inferred from undefined-stereo form"
+                        elif label.get(flat) == "active":
+                            inferred, evidence = possibly, "undefined-stereo form active"
+                            if others and len(isomers) == 2 ** n and all(label[i] == "inactive" for i in others):
+                                evidence += "; other isomers inactive"
+                            elif any(label[i] == "active" for i in others):
+                                evidence += "; another isomer active"  # which may explain it alone
+                    else:  # the form without stereo
+                        active = [i for i in isomers if label[i] == "active"]
+                        if own in ("active", "inactive"):
+                            if own == "inactive" and active:
+                                evidence = "measured; an isomer is active" + ("; weak evidence" if weak(g) else "")
+                        elif active:
+                            if any(potency_ok(i, threshold + margin, None) for i in active):
+                                inferred, evidence = "active", "inferred from isomer"
+                            else:
+                                inferred, evidence = possibly, "an isomer is active near the threshold"
+                        elif len(isomers) == 2 ** n and n <= max_centres and \
+                                all(label[i] == "inactive" for i in isomers):
+                            inferred, evidence = "inactive", "inferred from isomers"
+                    if evidence is None:
+                        continue
+                    i = rows.get((qid, g, target, mode))
+                    if i is None:
+                        gi = info.loc[(qid, g)]
+                        row = new_rows.setdefault((qid, g, target, mode), {
+                            "query_id": qid, "form_group_key": g, "form_family_key": family,
+                            "is_query_group": gi["is_query_group"], "target_id": target, "mode": mode,
+                            **target_meta.loc[target].to_dict(), **{c: 0 for c in COUNT_COLUMNS},
+                            "quant_conflict": False, "all_conflict": False})
+                        row[f"{p}_inferred"], row[f"{p}_evidence"] = inferred, evidence
+                    else:
+                        if inferred is not None:
+                            updates[(i, f"{p}_inferred")] = inferred
+                        updates[(i, f"{p}_evidence")] = evidence
+    for (i, col), value in updates.items():
+        profile.at[i, col] = value
+    if new_rows:
+        profile = pd.concat([profile, pd.DataFrame(list(new_rows.values()))], ignore_index=True)
+    return profile
+
+
+def family_profile(rec: pd.DataFrame, groups: pd.DataFrame, min_fraction: float) -> pd.DataFrame:
+    """The profile over all the stereo forms of a structure, for the structures which have
+    data for more than one form."""
+    kept = rec[rec["drop_reason"].isna()]
+    n_groups = kept.groupby(["query_id", "form_family_key"])["form_group_key"].nunique()
+    several = set(n_groups[n_groups > 1].index)
+    sub = rec[[k in several for k in zip(rec["query_id"], rec["form_family_key"])]].copy()
+    if not sub["drop_reason"].isna().any():
+        return pd.DataFrame()
+    sub["form_group_key"], sub["is_query_group"] = sub["form_family_key"], False
+    fam = aggregate(sub, min_fraction)
+    centres = groups.groupby(["query_id", "form_family_key"])["n_stereocentres"].max()
+    fam["stereo"] = "family"
+    fam["n_stereocentres"] = [centres.get(k, 0) for k in zip(fam["query_id"], fam["form_family_key"])]
+    for p in ("quant", "all"):
+        fam[f"{p}_inferred"] = fam[f"{p}_label"]
+        fam[f"{p}_evidence"] = np.where(fam[f"{p}_label"].notna(), "measured", None)
+    return fam
+
+
+def finish_profile(profile: pd.DataFrame, groups: pd.DataFrame) -> pd.DataFrame:
+    info = groups.set_index(["query_id", "form_group_key"])[["stereo", "n_stereocentres"]]
+    known = profile["stereo"].notna() if "stereo" in profile else pd.Series(False, index=profile.index)
+    joined = profile[["query_id", "form_group_key"]].join(info, on=["query_id", "form_group_key"])
+    for col in ("stereo", "n_stereocentres"):
+        profile[col] = profile[col].where(known, joined[col]) if col in profile else joined[col]
     profile["mode"] = pd.Categorical(profile["mode"], ["any"] + MODES)
-    profile = profile.sort_values(["query_id", "is_query_group", "form_group_key", "target_gene", "target_id",
-                                   "mode"], ascending=[True, False, True, True, True, True])
-    cols = ["query_id", "form_group_key", "form_family_key", "is_query_group", "target_id", "target_gene",
-            "target_name", "target_organism", "target_tax_id", "protein_class", "threshold", "mode",
-            "quant_label", "quant_n_active", "quant_n_inactive", "quant_n_uninformative", "quant_conflict",
-            "all_label", "all_n_active", "all_n_inactive", "all_n_inconclusive", "all_conflict",
-            "pact_median", "pact_max", "n_assays", "n_records", "sources"]
-    return profile[cols]
+    profile["stereo"] = pd.Categorical(profile["stereo"].fillna("unknown"), STEREO_ORDER)
+    profile = profile.sort_values(
+        ["query_id", "is_query_group", "stereo", "form_group_key", "target_gene", "target_id", "mode"],
+        ascending=[True, False, True, True, True, True, True])
+    for col in COUNT_COLUMNS + ["n_stereocentres"]:
+        profile[col] = pd.to_numeric(profile[col], errors="coerce").fillna(0).astype(int)
+    return profile[PROFILE_COLUMNS]
 
 
 # ----------------------------------------------------------------------------
@@ -583,6 +789,15 @@ def main() -> int:
                          "8 homologous single protein (default: %(default)s)")
     ap.add_argument("--inconclusive-as-inactive", action="store_true",
                     help="count the inconclusive records as inactive in the 'all' profile")
+    ap.add_argument("--no-stereo-rollup", action="store_true",
+                    help="do not infer the results from the other stereo forms and do not add the "
+                         "family rows: the *_inferred columns repeat the *_label columns")
+    ap.add_argument("--stereo-permissive", action="store_true",
+                    help="an untested isomer of an active undefined-stereo form (racemate) is "
+                         "'active' instead of 'possibly active' in the *_inferred columns")
+    ap.add_argument("--max-stereo-centres", type=int, default=2,
+                    help="inactivity is inferred between a mixture and its isomers for structures "
+                         "with at most this number of stereo elements (default: %(default)s)")
     ap.add_argument("--offline", action="store_true",
                     help="no web lookups: PubChem targets are matched to ChEMBL by gene symbol and "
                          "species only and get no protein class unless cached")
@@ -602,11 +817,14 @@ def main() -> int:
             ap.error(f"cannot read --class-threshold {item!r}")
 
     records: List[Dict[str, Any]] = []
+    tables: List[pd.DataFrame] = []
     if args.chembl:
-        records += chembl_records(pd.read_csv(args.chembl, sep="\t", low_memory=False),
-                                  args.min_confidence, args.single_point_cutoff)
+        tables.append(pd.read_csv(args.chembl, sep="\t", low_memory=False))
+        records += chembl_records(tables[-1], args.min_confidence, args.single_point_cutoff)
     if args.pubchem:
-        records += pubchem_records(pd.read_csv(args.pubchem, sep="\t", low_memory=False))
+        tables.append(pd.read_csv(args.pubchem, sep="\t", low_memory=False))
+        records += pubchem_records(tables[-1])
+    groups = group_table(tables)
     rec = pd.DataFrame(records)
     for col in RECORD_COLUMNS + ["target_gene_id"]:  # columns which only one of the sources fills
         if col not in rec:
@@ -623,6 +841,15 @@ def main() -> int:
         print(f"WARNING: no target of the class(es): {', '.join(sorted(unknown))}", file=sys.stderr)
     rec = add_calls(rec, args.inconclusive_as_inactive)
     profile = aggregate(rec, args.min_active_fraction)
+    if args.no_stereo_rollup:
+        for p in ("quant", "all"):
+            profile[f"{p}_inferred"] = profile[f"{p}_label"]
+            profile[f"{p}_evidence"] = np.where(profile[f"{p}_label"].notna(), "measured", None)
+    else:
+        profile = stereo_rollup(profile, groups, args.max_stereo_centres, args.stereo_permissive)
+        profile = pd.concat([profile, family_profile(rec, groups, args.min_active_fraction)],
+                            ignore_index=True)
+    profile = finish_profile(profile, groups)
 
     rec["target_tax_id"] = pd.to_numeric(rec["target_tax_id"], errors="coerce").astype("Int64")
     profile["target_tax_id"] = pd.to_numeric(profile["target_tax_id"], errors="coerce").astype("Int64")
@@ -634,10 +861,14 @@ def main() -> int:
     kept = rec["drop_reason"].isna()
     print(f"Records: {len(rec)} read, {kept.sum()} kept", file=sys.stderr)
     print(rec.loc[~kept, "drop_reason"].value_counts().to_string(header=False), file=sys.stderr)
-    any_mode = profile[profile["mode"] == "any"]
+    any_mode = profile[(profile["mode"] == "any") & (profile["stereo"] != "family")]
     for p in ("quant", "all"):
         counts = any_mode[f"{p}_label"].value_counts().to_dict()
         print(f"Profile '{p}' (group x target, any mode): {counts}", file=sys.stderr)
+        inferred = any_mode[any_mode[f"{p}_label"].isna() & any_mode[f"{p}_inferred"].notna()]
+        if len(inferred):
+            print(f"  inferred from the other stereo forms: {inferred[f'{p}_inferred'].value_counts().to_dict()}",
+                  file=sys.stderr)
     print(f"Saved {args.output}_records.tsv and {args.output}_profile.tsv", file=sys.stderr)
     return 0
 

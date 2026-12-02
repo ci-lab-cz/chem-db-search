@@ -1,0 +1,7 @@
+Cc1ccc(NC(=O)c2ccc(CN3CCN(C)CC3)cc2)cc1Nc1nccc(-c2cccnc2)n1.CS(=O)(=O)O	imatinib_mesylate
+O=C1CC[C@H](N2C(=O)c3ccccc3C2=O)C(=O)N1	thalidomide_one_enantiomer
+CC(=O)CC(c1ccccc1)c1c(O)c2ccccc2oc1=O	warfarin_racemic
+CC(C)Cc1ccc([C@H](C)C(=O)O)cc1	S_ibuprofen
+O=c1[nH]cnc2[nH]ncc12	allopurinol
+CCCCCCCCC1CC(F)(F)C1NC(=O)C2CC2Br	novel_not_in_db
+this_is_not_smiles	invalid

@@ -61,7 +61,7 @@ EXTRA_COUNTERIONS = [
     "OC(=O)C(F)(F)F", "OC(=O)C(Cl)(Cl)Cl", "O=C1NS(=O)(=O)c2ccccc12", "NS(=O)(=O)O",
     "CNCC(O)C(O)C(O)C(O)CO", "NC(CO)(CO)CO", "NCCO", "OCCNCCO", "OCCN(CCO)CCO", "CCNCC",
     "CCN(CC)CC", "CNC", "CN(C)C", "CN", "C[N+](C)(C)CCO", "C[N+](C)(C)C", "NCCN", "C1CNCCN1",
-    "NCCCCC(N)C(=O)O", "NC(N)=NCCCC(N)C(=O)O", "C(Cc1ccccc1)NCCNCc1ccccc1", "NC(N)=N",
+    "NCCCCC(N)C(=O)O", "NC(N)=NCCCC(N)C(=O)O", "N=C(N)NCCCC(N)C(=O)O", "C(Cc1ccccc1)NCCNCc1ccccc1", "NC(N)=N",
     "CO", "CCO", "CC(C)O", "CC(C)=O", "CS(C)=O", "CC#N", "CN(C)C=O", "C1CCOC1", "C1COCCO1",
     "ClCCl", "ClC(Cl)Cl", "CCOC(C)=O", "CCOCC", "OCCO", "OCC(O)CO", "C", "CC",
 ]

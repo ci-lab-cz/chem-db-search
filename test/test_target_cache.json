@@ -1,0 +1,7569 @@
+{
+"EMBL-GenBank-DDBJ_CDS:578162": [],
+"EMBL-GenBank-DDBJ_CDS:AAA24585": [
+[
+"P0A8V2",
+true,
+"rpoB",
+"83333",
+"DNA-directed RNA polymerase subunit beta"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAA30890": [
+[
+"P18067",
+true,
+"RAB7A",
+"9615",
+"Ras-related protein Rab-7a"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAA34498": [
+[
+"P08679",
+true,
+"CIT2",
+"559292",
+"Citrate synthase, peroxisomal"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAA36557": [
+[
+"P01116",
+true,
+"KRAS",
+"9606",
+"GTPase KRas"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAA42670": [
+[
+"P03308",
+true,
+"",
+"12114",
+"Genome polyprotein [Cleaved into: Leader protease"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAA51534": [],
+"EMBL-GenBank-DDBJ_CDS:AAA51985": [
+[
+"P03951",
+true,
+"F11",
+"9606",
+"Coagulation factor XI"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAA58377": [
+[
+"P17405",
+true,
+"SMPD1",
+"9606",
+"Sphingomyelin phosphodiesterase"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAA59158": [
+[
+"P10145",
+true,
+"CXCL8",
+"9606",
+"Interleukin-8"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAA61480": [
+[
+"P49759",
+true,
+"CLK1",
+"9606",
+"Dual specificity protein kinase CLK1"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAA62473": [
+[
+"Q12809",
+true,
+"KCNH2",
+"9606",
+"Voltage-gated inwardly rectifying potassium channel KCNH2"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAA68151": [
+[
+"P22303",
+true,
+"ACHE",
+"9606",
+"Acetylcholinesterase"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAA73923": [
+[
+"P47928",
+true,
+"ID4",
+"9606",
+"DNA-binding protein inhibitor ID-4"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAB09055": [
+[
+"Q92843",
+true,
+"BCL2L2",
+"9606",
+"Bcl-2-like protein 2"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAB17381": [
+[
+"P43367",
+true,
+"CAPN2",
+"9823",
+"Calpain-2 catalytic subunit"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAB23646": [
+[
+"P05067",
+true,
+"APP",
+"9606",
+"Amyloid-beta precursor protein"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAB26273": [
+[
+"P21728",
+true,
+"DRD1",
+"9606",
+"Dopamine receptor D1"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAB32188": [
+[
+"Q16236",
+true,
+"NFE2L2",
+"9606",
+"Nuclear factor erythroid 2-related factor 2"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAB34216": [
+[
+"Q06710",
+true,
+"PAX8",
+"9606",
+"Paired box protein Pax-8"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAB59829": [
+[
+"P06856",
+true,
+"OPG071",
+"10254",
+"DNA polymerase"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAB64013": [
+[
+"P43220",
+true,
+"GLP1R",
+"9606",
+"Glucagon-like peptide 1 receptor"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAB69001": [],
+"EMBL-GenBank-DDBJ_CDS:AAC03365": [
+[
+"O43392",
+false,
+"ARNT",
+"9606",
+"Aryl hydrocarbon receptor nuclear translocator"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAC05178": [
+[
+"Q9QUQ5",
+true,
+"Trpc4",
+"10090",
+"Short transient receptor potential channel 4"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAC05303": [
+[
+"O35430",
+true,
+"Apba1",
+"10116",
+"Amyloid-beta A4 precursor protein-binding family A member 1"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAC14371": [
+[
+"Q99708",
+true,
+"RBBP8",
+"9606",
+"DNA endonuclease RBBP8"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAC35244": [
+[
+"O89049",
+true,
+"Txnrd1",
+"10116",
+"Thioredoxin reductase 1, cytoplasmic"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAC37594": [
+[
+"P38398",
+true,
+"BRCA1",
+"9606",
+"Breast cancer type 1 susceptibility protein"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAC39835": [
+[
+"O14924",
+true,
+"RGS12",
+"9606",
+"Regulator of G protein signaling 12"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAC46381": [
+[
+"P80244",
+true,
+"clpP",
+"224308",
+"ATP-dependent Clp protease proteolytic subunit"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAC50179": [
+[
+"Q01959",
+true,
+"SLC6A3",
+"9606",
+"Sodium-dependent dopamine transporter"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAC50351": [
+[
+"P49802",
+true,
+"RGS7",
+"9606",
+"Regulator of G protein signaling 7"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAC50996": [
+[
+"P63165",
+true,
+"SUMO1",
+"9606",
+"Small ubiquitin-related modifier 1"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAC51766": [
+[
+"O14672",
+true,
+"ADAM10",
+"9606",
+"Disintegrin and metalloproteinase domain-containing protein 10"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAC52118": [
+[
+"P16050",
+true,
+"ALOX15",
+"9606",
+"Polyunsaturated fatty acid lipoxygenase ALOX15"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAC52984": [
+[
+"P97953",
+true,
+"Vegfc",
+"10090",
+"Vascular endothelial growth factor C"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAC57158": [
+[
+"Q76SB0",
+false,
+"",
+"435895",
+"ORF 73"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAC63054": [
+[
+"P00734",
+true,
+"F2",
+"9606",
+"Prothrombin"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAC63361": [
+[
+"Q14191",
+true,
+"WRN",
+"9606",
+"Bifunctional 3'-5' exonuclease/ATP-dependent helicase WRN"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAC83551": [
+[
+"Q9WJL0",
+false,
+"pol",
+"11676",
+"Gag-Pol polyprotein"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAC98906": [
+[
+"P78371",
+true,
+"CCT2",
+"9606",
+"T-complex protein 1 subunit beta"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAD14062": [
+[
+"P08238",
+true,
+"HSP90AB1",
+"9606",
+"Heat shock protein HSP 90-beta"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAD17299": [
+[
+"O97161",
+false,
+"TPx-1",
+"6183",
+"Thioredoxin peroxidase"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAD31528": [
+[
+"Q9Y5K5",
+true,
+"UCHL5",
+"9606",
+"Ubiquitin carboxyl-terminal hydrolase isozyme L5"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAD47214": [
+[
+"Q9R1A7",
+true,
+"Nr1i2",
+"10116",
+"Nuclear receptor subfamily 1 group I member 2"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAF04852": [
+[
+"Q9GZR1",
+true,
+"SENP6",
+"9606",
+"Sentrin-specific protease 6"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAF24178": [
+[
+"Q9UHK5",
+false,
+"",
+"9606",
+"Matrix metalloproteinase 1"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAF25870": [
+[
+"O75475",
+true,
+"PSIP1",
+"9606",
+"PC4 and SFRS1-interacting protein"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAF61483": [
+[
+"Q9K2N0",
+false,
+"blaVIM-2",
+"287",
+"beta-lactamase"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAF64255": [
+[
+"Q07820",
+true,
+"MCL1",
+"9606",
+"Induced myeloid leukemia cell differentiation protein Mcl-1"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAF95755": [
+[
+"Q9KNW6",
+false,
+"",
+"243277",
+"Cyclic AMP receptor protein"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAF95916": [
+[
+"Q9KNG2",
+false,
+"",
+"243277",
+"Uncharacterized protein"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAG02439": [
+[
+"Q9FD70",
+false,
+"mvaE",
+"1351",
+"acetyl-CoA C-acetyltransferase"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAG24257": [
+[
+"Q9F4F7",
+true,
+"ffp",
+"1423",
+"4'-phosphopantetheinyl transferase ffp"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAG29340": [
+[
+"O14649",
+true,
+"KCNK3",
+"9606",
+"Potassium channel subfamily K member 3"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAG29538": [
+[
+"Q9HFS1",
+false,
+"",
+"5476",
+"Glycosyl-phosphatidylinositol protein"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAG43026": [
+[
+"Q16665",
+true,
+"HIF1A",
+"9606",
+"Hypoxia-inducible factor 1-alpha"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAG43493": [
+[
+"Q9H2X9",
+true,
+"SLC12A5",
+"9606",
+"Solute carrier family 12 member 5"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAH00368": [
+[
+"P52209",
+true,
+"PGD",
+"9606",
+"6-phosphogluconate dehydrogenase, decarboxylating"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAH00750": [
+[
+"Q9BPW0",
+false,
+"PPP5C",
+"9606",
+"Serine/threonine-protein phosphatase"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAH02453": [
+[
+"P0DMV8",
+true,
+"HSPA1A",
+"9606",
+"Heat shock 70 kDa protein 1A"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAH03153": [
+[
+"Q9UBT2",
+true,
+"UBA2",
+"9606",
+"SUMO-activating enzyme subunit 2"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAH03636": [
+[
+"P49407",
+true,
+"ARRB1",
+"9606",
+"Beta-arrestin-1"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAH04460": [
+[
+"P55212",
+true,
+"CASP6",
+"9606",
+"Caspase-6"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAH09524": [
+[
+"Q96DE8",
+false,
+"",
+"9606",
+"PSMD14 protein"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAH09953": [
+[
+"P30305",
+true,
+"CDC25B",
+"9606",
+"M-phase inducer phosphatase 2"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAH10859": [
+[
+"P07237",
+true,
+"P4HB",
+"9606",
+"Protein disulfide-isomerase"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAH11558": [
+[
+"Q16236",
+true,
+"NFE2L2",
+"9606",
+"Nuclear factor erythroid 2-related factor 2"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAH14460": [
+[
+"P08311",
+true,
+"CTSG",
+"9606",
+"Cathepsin G"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAH14804": [
+[
+"P51450",
+true,
+"Rorc",
+"10090",
+"Nuclear receptor ROR-gamma"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAH14840": [
+[
+"Q15796",
+true,
+"SMAD2",
+"9606",
+"SMAD family member 2"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAH14970": [
+[
+"O95977",
+true,
+"S1PR4",
+"9606",
+"Sphingosine 1-phosphate receptor 4"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAH15051": [
+[
+"Q96QE3",
+true,
+"ATAD5",
+"9606",
+"ATPase family AAA domain-containing protein 5"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAH17351": [
+[
+"P34949",
+true,
+"MPI",
+"9606",
+"Mannose-6-phosphate isomerase"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAH17444": [
+[
+"P07954",
+true,
+"FH",
+"9606",
+"Fumarate hydratase, mitochondrial"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAH18271": [
+[
+"Q9UBE0",
+true,
+"SAE1",
+"9606",
+"SUMO-activating enzyme subunit 1"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAH18745": [
+[
+"O94782",
+true,
+"USP1",
+"9606",
+"Ubiquitin carboxyl-terminal hydrolase 1"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAH19268": [
+[
+"Q99873",
+true,
+"PRMT1",
+"9606",
+"Protein arginine N-methyltransferase 1"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAH21195": [
+[
+"P14416",
+true,
+"DRD2",
+"9606",
+"Dopamine receptor D2"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAH26347": [
+[
+"Q8TAM4",
+false,
+"CDK5R1",
+"9606",
+"Cyclin-dependent kinase 5 activator"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAH30775": [
+[
+"Q9NZ08",
+true,
+"ERAP1",
+"9606",
+"Endoplasmic reticulum aminopeptidase 1"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAH32638": [
+[
+"Q9UBB5",
+true,
+"MBD2",
+"9606",
+"Methyl-CpG-binding domain protein 2"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAH33210": [
+[
+"P19838",
+true,
+"NFKB1",
+"9606",
+"Nuclear factor NF-kappa-B p105 subunit"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAH36518": [
+[
+"P54803",
+true,
+"GALC",
+"9606",
+"Galactocerebrosidase"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAH38507": [
+[
+"O94925",
+true,
+"GLS",
+"9606",
+"Glutaminase kidney isoform, mitochondrial"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAH42418": [
+[
+"O15297",
+true,
+"PPM1D",
+"9606",
+"Protein phosphatase 1D"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAH50743": [
+[
+"P84022",
+true,
+"SMAD3",
+"9606",
+"SMAD family member 3"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAH60765": [
+[
+"Q6P9H1",
+false,
+"MCOLN3",
+"9606",
+"MCOLN3 protein"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAH65243": [
+[
+"O75030",
+true,
+"MITF",
+"9606",
+"Microphthalmia-associated transcription factor"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAH66928": [
+[
+"Q15056",
+true,
+"EIF4H",
+"9606",
+"Eukaryotic translation initiation factor 4H"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAH70052": [
+[
+"Q6NSL2",
+false,
+"WEE1",
+"9606",
+"Wee1-like protein kinase"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAH92442": [
+[
+"Q569J4",
+false,
+"NCOA2",
+"9606",
+"Nuclear receptor coactivator 2"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAH93020": [
+[
+"O75874",
+true,
+"IDH1",
+"9606",
+"Isocitrate dehydrogenase [NADP] cytoplasmic"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAH94064": [
+[
+"Q52L52",
+false,
+"Hsf1",
+"10090",
+"Hsf1 protein"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAH95408": [
+[
+"P07858",
+true,
+"CTSB",
+"9606",
+"Cathepsin B"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAH96839": [
+[
+"P28223",
+true,
+"HTR2A",
+"9606",
+"5-hydroxytryptamine receptor 2A"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAI02981": [
+[
+"P54149",
+true,
+"MSRA",
+"9913",
+"Mitochondrial peptide methionine sulfoxide reductase"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAI03867": [
+[
+"P57771",
+true,
+"RGS8",
+"9606",
+"Regulator of G protein signaling 8"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAI07736": [
+[
+"Q07820",
+true,
+"MCL1",
+"9606",
+"Induced myeloid leukemia cell differentiation protein Mcl-1"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAI07878": [
+[
+"Q32Q25",
+false,
+"TDP1",
+"9606",
+"Tyrosyl-DNA phosphodiesterase 1"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAI08696": [
+[
+"Q2VPJ6",
+false,
+"HSP90AA1",
+"9606",
+"HSP90AA1 protein"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAI13547": [
+[
+"P30968",
+true,
+"GNRHR",
+"9606",
+"Gonadotropin-releasing hormone receptor"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAI13617": [
+[
+"P10071",
+true,
+"GLI3",
+"9606",
+"Transcription activator GLI3"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAI14949": [
+[
+"P10636",
+true,
+"MAPT",
+"9606",
+"Microtubule-associated protein tau"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAI21795": [
+[
+"P55072",
+true,
+"VCP",
+"9606",
+"Transitional endoplasmic reticulum ATPase"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAI27629": [
+[
+"P16473",
+true,
+"TSHR",
+"9606",
+"Thyrotropin receptor"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAI28575": [
+[
+"P03372",
+true,
+"ESR1",
+"9606",
+"Estrogen receptor"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAI29989": [
+[
+"Q9BQF6",
+true,
+"SENP7",
+"9606",
+"Sentrin-specific protease 7"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAI30323": [
+[
+"P40225",
+true,
+"THPO",
+"9606",
+"Thrombopoietin"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAI32679": [
+[
+"P09923",
+true,
+"ALPI",
+"9606",
+"Intestinal-type alkaline phosphatase"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAI32976": [
+[
+"P10275",
+true,
+"AR",
+"9606",
+"Androgen receptor"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAI36361": [
+[
+"P48048",
+true,
+"KCNJ1",
+"9606",
+"ATP-sensitive inward rectifier potassium channel 1"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAI36467": [
+[
+"P19174",
+true,
+"PLCG1",
+"9606",
+"1-phosphatidylinositol 4,5-bisphosphate phosphodiesterase gamma-1"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAI36532": [
+[
+"O14727",
+true,
+"APAF1",
+"9606",
+"Apoptotic protease-activating factor 1"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAI42682": [
+[
+"Q01970",
+true,
+"PLCB3",
+"9606",
+"1-phosphatidylinositol 4,5-bisphosphate phosphodiesterase beta-3"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAI43239": [
+[
+"O60462",
+true,
+"NRP2",
+"9606",
+"Neuropilin-2"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAI43360": [
+[
+"Q96P20",
+true,
+"NLRP3",
+"9606",
+"NACHT, LRR and PYD domains-containing protein 3"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAI51237": [
+[
+"Q4J6C6",
+true,
+"PREPL",
+"9606",
+"Prolyl endopeptidase-like"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAK17196": [
+[
+"Q9BXH2",
+false,
+"STAT3",
+"9606",
+"STAT3"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAK85233": [
+[
+"Q962Y6",
+false,
+"TGR",
+"6183",
+"thioredoxin-disulfide reductase"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAL68976": [
+[
+"P84022",
+true,
+"SMAD3",
+"9606",
+"SMAD family member 3"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAN35928": [],
+"EMBL-GenBank-DDBJ_CDS:AAN87168": [
+[
+"Q79MP6",
+false,
+"blaIMP-1",
+"287",
+"Beta-lactamase"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAP13898": [
+[
+"P13267",
+true,
+"polC",
+"224308",
+"DNA polymerase III PolC-type"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAP35329": [
+[
+"P55210",
+true,
+"CASP7",
+"9606",
+"Caspase-7"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAP35567": [
+[
+"P00352",
+true,
+"ALDH1A1",
+"9606",
+"Aldehyde dehydrogenase 1A1"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAP88778": [
+[
+"Q16665",
+true,
+"HIF1A",
+"9606",
+"Hypoxia-inducible factor 1-alpha"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAQ89316": [
+[
+"Q6UW64",
+false,
+"",
+"9606",
+"PINK1"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAR07906": [
+[
+"P16473",
+true,
+"TSHR",
+"9606",
+"Thyrotropin receptor"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAR18078": [
+[
+"Q13324",
+true,
+"CRHR2",
+"9606",
+"Corticotropin-releasing hormone receptor 2"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAR95677": [
+[
+"Q15149",
+true,
+"PLEC",
+"9606",
+"Plectin"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAS58777": [
+[
+"Q6QLK5",
+false,
+"env",
+"11676",
+"Envelope glycoprotein gp160 [Cleaved into: Surface protein gp120"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAU46702": [
+[
+"A0A0H2WCK4",
+false,
+"",
+"243160",
+"Acyl-homoserine-lactone synthase"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAV31779": [
+[
+"Q92731",
+true,
+"ESR2",
+"9606",
+"Estrogen receptor beta"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAV38316": [
+[
+"Q5U0J5",
+false,
+"CREB1",
+"9606",
+"cAMP responsive element binding protein 1"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAV41877": [
+[
+"P33261",
+true,
+"CYP2C19",
+"9606",
+"Cytochrome P450 2C19"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAW83741": [
+[
+"P01308",
+true,
+"INS",
+"9606",
+"Insulin [Cleaved into: Insulin B chain; Insulin A chain]"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAX80043": [
+[
+"Q57TT1",
+false,
+"",
+"185431",
+"Uncharacterized protein"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAY56401": [
+[
+"Q14994",
+true,
+"NR1I3",
+"9606",
+"Nuclear receptor subfamily 1 group I member 3"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AAZ82016": [
+[
+"Q3Y5H1",
+false,
+"",
+"11120",
+"3C-like protease"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:ABB72139": [
+[
+"P06401",
+true,
+"PGR",
+"9606",
+"Progesterone receptor"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:ABC47431": [],
+"EMBL-GenBank-DDBJ_CDS:ABC94590": [
+[
+"P49798",
+true,
+"RGS4",
+"9606",
+"Regulator of G protein signaling 4"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:ABC94591": [
+[
+"P49798",
+true,
+"RGS4",
+"9606",
+"Regulator of G protein signaling 4"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:ABD72211": [
+[
+"P13569",
+true,
+"CFTR",
+"9606",
+"Cystic fibrosis transmembrane conductance regulator"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:ABD77215": [
+[
+"Q0QER2",
+false,
+"IDH1",
+"9606",
+"isocitrate dehydrogenase"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:ABI96208": [
+[
+"Q6GRK0",
+false,
+"CYP3A4",
+"9606",
+"Cytochrome P450 3A"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:ABJ54071": [
+[
+"A0A0H2ZN59",
+false,
+"mvaD",
+"373153",
+"diphosphomevalonate decarboxylase"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:ABJ55414": [
+[
+"A0A0H2ZR70",
+false,
+"mvaK2",
+"373153",
+"phosphomevalonate kinase"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:ABM97548": [
+[
+"Q13887",
+true,
+"KLF5",
+"9606",
+"Krueppel-like factor 5"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:ABN45876": [
+[
+"A3EZJ3",
+false,
+"NS3",
+"3052230",
+"Genome polyprotein"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:ABQ01243": [
+[
+"Q12809",
+true,
+"KCNH2",
+"9606",
+"Voltage-gated inwardly rectifying potassium channel KCNH2"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:ABY84639": [],
+"EMBL-GenBank-DDBJ_CDS:ACA62796": [
+[
+"B1PRL2",
+false,
+"",
+"9606",
+"EWS/FLI fusion protein"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:ACF54603": [
+[
+"Q194T2",
+false,
+"NS1",
+"382835",
+"Non-structural protein 1"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:ACG60651": [
+[
+"Q969F8",
+true,
+"KISS1R",
+"9606",
+"KiSS-1 receptor"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:ACG60652": [],
+"EMBL-GenBank-DDBJ_CDS:ACP44172": [
+[
+"C3W611",
+false,
+"NS1",
+"641809",
+"Non-structural protein 1"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:ADP91253": [
+[
+"E5KQF6",
+false,
+"NR3C1",
+"9606",
+"Glucocorticoid receptor"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:ADQ57959": [
+[
+"E5LC01",
+false,
+"ORF73",
+"37296",
+"LANA"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:ADZ17337": [
+[
+"Q6I9R7",
+false,
+"RARA",
+"9606",
+"RARA protein"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:ADZ17354": [
+[
+"F1D8Q5",
+false,
+"NR2B1",
+"9606",
+"Retinoic acid receptor RXR"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:ADZ17378": [
+[
+"Q569H8",
+false,
+"ESRRA",
+"9606",
+"Steroid hormone receptor ERR1"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:ADZ17382": [
+[
+"F1DAL1",
+false,
+"NR1H4",
+"9606",
+"Bile acid receptor"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:ADZ17384": [
+[
+"F1DAL3",
+false,
+"NR1I2",
+"9606",
+"Nuclear receptor subfamily 1 group I member 2"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:ADZ17385": [
+[
+"F1DAL4",
+false,
+"NR1I3",
+"9606",
+"Nuclear receptor subfamily 1 group I member 3"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AEL63844": [],
+"EMBL-GenBank-DDBJ_CDS:AEP43755": [
+[
+"G4XH65",
+false,
+"ESR1",
+"9606",
+"Estrogen receptor"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AFN61604": [
+[
+"K7PPA8",
+false,
+"TP53",
+"9606",
+"Cellular tumor antigen p53"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:AGS09764": [],
+"EMBL-GenBank-DDBJ_CDS:ANW61984": [
+[
+"C1ID54",
+false,
+"CYP2D6",
+"9606",
+"Cytochrome P450"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:ASK51714": [],
+"EMBL-GenBank-DDBJ_CDS:B45705": [],
+"EMBL-GenBank-DDBJ_CDS:BAA01847": [
+[
+"Q01222",
+true,
+"",
+"10254",
+"Ankyrin repeat protein B19"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:BAA02406": [
+[
+"Q02499",
+true,
+"pyk",
+"1422",
+"Pyruvate kinase"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:BAA02545": [
+[
+"P04062",
+true,
+"GBA1",
+"9606",
+"Lysosomal acid glucosylceramidase"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:BAA25751": [
+[
+"O60260",
+true,
+"PRKN",
+"9606",
+"E3 ubiquitin-protein ligase parkin"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:BAA85004": [
+[
+"P47806",
+true,
+"Gli1",
+"10090",
+"Transcription activator GLI1"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:BAA89212": [
+[
+"Q9UIF8",
+true,
+"BAZ2B",
+"9606",
+"Bromodomain adjacent to zinc finger domain protein 2B"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:BAB69958": [
+[
+"O00444",
+true,
+"PLK4",
+"9606",
+"Serine/threonine-protein kinase PLK4"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:BAC16799": [
+[
+"P04637",
+true,
+"TP53",
+"9606",
+"Cellular tumor antigen p53"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:BAC78637": [
+[
+"Q7WZI8",
+false,
+"stx1",
+"83334",
+"rRNA N-glycosylase"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:BAC78638": [],
+"EMBL-GenBank-DDBJ_CDS:BAE44387": [
+[
+"Q3V6T2",
+true,
+"CCDC88A",
+"9606",
+"Girdin"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:BAE54513": [
+[
+"Q8N4S9",
+true,
+"MARVELD2",
+"9606",
+"MARVEL domain-containing protein 2"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:BAG55070": [
+[
+"Q9NR96",
+true,
+"TLR9",
+"9606",
+"Toll-like receptor 9"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:BAH02282": [
+[
+"Q03181",
+true,
+"PPARD",
+"9606",
+"Peroxisome proliferator-activated receptor delta"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:BAH02283": [
+[
+"B6ZGS2",
+false,
+"NR1C3",
+"9606",
+"Peroxisome proliferator-activated receptor gamma"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:BAH02291": [
+[
+"B6ZGT0",
+false,
+"NR1I1",
+"9606",
+"Vitamin D3 receptor"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:BAH02301": [
+[
+"Q9Y5X4",
+true,
+"NR2E3",
+"9606",
+"Photoreceptor-specific nuclear receptor"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:BAH11167": [
+[
+"P15289",
+true,
+"ARSA",
+"9606",
+"Arylsulfatase A"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:CAA29232": [
+[
+"P06280",
+true,
+"GLA",
+"9606",
+"Alpha-galactosidase A"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:CAA41086": [
+[
+"P24387",
+true,
+"CRHBP",
+"9606",
+"Corticotropin-releasing hormone-binding protein"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:CAA43985": [
+[
+"P24941",
+true,
+"CDK2",
+"9606",
+"Cyclin-dependent kinase 2"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:CAA46986": [
+[
+"P42639",
+true,
+"TPM1",
+"9823",
+"Tropomyosin alpha-1 chain"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:CAA48375": [
+[
+"P20248",
+true,
+"CCNA2",
+"9606",
+"Cyclin-A2"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:CAA52777": [
+[
+"Q16832",
+true,
+"DDR2",
+"9606",
+"Discoidin domain-containing receptor 2"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:CAA52898": [
+[
+"Q27686",
+true,
+"PYK",
+"5665",
+"Pyruvate kinase"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:CAA54142": [
+[
+"P62483",
+true,
+"Kcnab2",
+"10116",
+"Voltage-gated potassium channel subunit beta-2"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:CAA56931": [
+[
+"P46598",
+true,
+"HSP90",
+"237561",
+"Heat shock protein 90 homolog"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:CAA62974": [
+[
+"Q15475",
+true,
+"SIX1",
+"9606",
+"Homeobox protein SIX1"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:CAA80661": [
+[
+"Q07817",
+true,
+"BCL2L1",
+"9606",
+"Bcl-2-like protein 1"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:CAA81943": [
+[
+"P14904",
+true,
+"APE1",
+"559292",
+"Vacuolar aminopeptidase 1"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:CAA84846": [
+[
+"P0CX83",
+true,
+"RPL19B",
+"559292",
+"Large ribosomal subunit protein eL19"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:CAA96025": [
+[
+"P41948",
+true,
+"MEP2",
+"559292",
+"Ammonium transporter MEP2"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:CAA97545": [
+[
+"Q07953",
+true,
+"SDO1",
+"559292",
+"Ribosome maturation protein SDO1"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:CAB06100": [],
+"EMBL-GenBank-DDBJ_CDS:CAB53579": [
+[
+"P63000",
+true,
+"RAC1",
+"9606",
+"Ras-related C3 botulinum toxin substrate 1"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:CAB95312": [],
+"EMBL-GenBank-DDBJ_CDS:CAC24715": [],
+"EMBL-GenBank-DDBJ_CDS:CAC29064": [
+[
+"Q9BYT3",
+true,
+"STK33",
+"9606",
+"Serine/threonine-protein kinase 33"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:CAC88866": [
+[
+"P42574",
+true,
+"CASP3",
+"9606",
+"Caspase-3"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:CAD52000": [
+[
+"Q8I2J3",
+true,
+"M18AAP",
+"36329",
+"Aspartyl aminopeptidase"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:CAD53427": [
+[
+"P03211",
+true,
+"EBNA1",
+"10377",
+"Epstein-Barr nuclear antigen 1"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:CAD53472": [
+[
+"P03230",
+true,
+"LMP1",
+"10377",
+"Latent membrane protein 1"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:CAG29341": [
+[
+"P26447",
+true,
+"S100A4",
+"9606",
+"Protein S100-A4"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:CAG30396": [
+[
+"O95461",
+true,
+"LARGE1",
+"9606",
+"Xylosyl- and glucuronyltransferase LARGE1"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:CAG33322": [
+[
+"Q6IAW3",
+false,
+"CDK5",
+"9606",
+"Cyclin-dependent kinase 5"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:CAG38738": [
+[
+"Q6FI37",
+false,
+"IDH1",
+"9606",
+"Isocitrate dehydrogenase [NADP]"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:CAG38796": [
+[
+"Q06609",
+true,
+"RAD51",
+"9606",
+"DNA repair protein RAD51 homolog 1"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:CAH72619": [],
+"EMBL-GenBank-DDBJ_CDS:CAI19360": [],
+"EMBL-GenBank-DDBJ_CDS:CAI19851": [],
+"EMBL-GenBank-DDBJ_CDS:CAL20848": [
+[
+"A0A2S9PM60",
+false,
+"supX",
+"632",
+"DNA topoisomerase 1"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:CAM24989": [],
+"EMBL-GenBank-DDBJ_CDS:CAQ07474": [],
+"EMBL-GenBank-DDBJ_CDS:CAQ08732": [],
+"EMBL-GenBank-DDBJ_CDS:CCE37082": [],
+"EMBL-GenBank-DDBJ_CDS:CDO16358": [],
+"EMBL-GenBank-DDBJ_CDS:CDO16711": [],
+"EMBL-GenBank-DDBJ_CDS:DAA06693": [
+[
+"P87108",
+true,
+"TIM10",
+"559292",
+"Mitochondrial import inner membrane translocase subunit TIM10"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:DAA10558": [
+[
+"P32897",
+true,
+"TIM23",
+"559292",
+"Mitochondrial import inner membrane translocase subunit TIM23"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:EAL24281": [
+[
+"P35869",
+true,
+"AHR",
+"9606",
+"Aryl hydrocarbon receptor"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:EAN77629": [
+[
+"Q38C41",
+false,
+"",
+"185431",
+"Phosphotransferase"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:EAW58774": [],
+"EMBL-GenBank-DDBJ_CDS:EAW58811": [
+[
+"P51531",
+true,
+"SMARCA2",
+"9606",
+"SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 2"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:EAW59941": [],
+"EMBL-GenBank-DDBJ_CDS:EAW77416": [],
+"EMBL-GenBank-DDBJ_CDS:EAW81333": [],
+"EMBL-GenBank-DDBJ_CDS:EAW82767": [],
+"EMBL-GenBank-DDBJ_CDS:EAW86722": [
+[
+"P48145",
+true,
+"NPBWR1",
+"9606",
+"Neuropeptides B/W receptor type 1"
+]
+],
+"EMBL-GenBank-DDBJ_CDS:EAW90694": [],
+"EMBL-GenBank-DDBJ_CDS:EAW91923": [],
+"EMBL-GenBank-DDBJ_CDS:EAW99313": [],
+"EMBL-GenBank-DDBJ_CDS:EAX02111": [],
+"EMBL-GenBank-DDBJ_CDS:EAX06134": [],
+"EMBL-GenBank-DDBJ_CDS:EAX06628": [],
+"EMBL-GenBank-DDBJ_CDS:EDM11231": [],
+"EMBL-GenBank-DDBJ_CDS:EGV99105": [],
+"EMBL-GenBank-DDBJ_CDS:EGW14942": [],
+"EMBL-GenBank-DDBJ_CDS:EMB09144": [],
+"EMBL-GenBank-DDBJ_CDS:QLI62812": [],
+"GeneID:100037999": [],
+"GeneID:10017": [],
+"GeneID:10018": [],
+"GeneID:10054": [],
+"GeneID:10055": [],
+"GeneID:10058": [],
+"GeneID:100689061": [],
+"GeneID:10073": [],
+"GeneID:100757539": [],
+"GeneID:100766857": [],
+"GeneID:100911581": [],
+"GeneID:10130": [],
+"GeneID:1017": [],
+"GeneID:101772": [],
+"GeneID:102": [],
+"GeneID:10213": [],
+"GeneID:10242": [],
+"GeneID:10287": [],
+"GeneID:10392": [],
+"GeneID:10411": [],
+"GeneID:10413": [],
+"GeneID:10460": [],
+"GeneID:10499": [],
+"GeneID:105501": [],
+"GeneID:10576": [],
+"GeneID:10663": [],
+"GeneID:10733": [],
+"GeneID:10741": [],
+"GeneID:10769": [],
+"GeneID:1080": [],
+"GeneID:10951": [],
+"GeneID:10987": [],
+"GeneID:11069": [],
+"GeneID:110813108": [],
+"GeneID:11168": [],
+"GeneID:11201": [],
+"GeneID:1128": [],
+"GeneID:1132": [],
+"GeneID:1133": [],
+"GeneID:114548": [],
+"GeneID:115": [],
+"GeneID:115004": [],
+"GeneID:116085": [],
+"GeneID:116663": [],
+"GeneID:1195": [],
+"GeneID:12044": [],
+"GeneID:120892": [],
+"GeneID:123228": [],
+"GeneID:1235": [],
+"GeneID:1263": [],
+"GeneID:1312": [],
+"GeneID:13198": [],
+"GeneID:134391": [],
+"GeneID:134864": [],
+"GeneID:13684": [],
+"GeneID:13838": [],
+"GeneID:1385": [],
+"GeneID:1393": [],
+"GeneID:1395": [],
+"GeneID:140885": [],
+"GeneID:14282": [],
+"GeneID:1436": [],
+"GeneID:1437": [],
+"GeneID:14632": [],
+"GeneID:1499": [],
+"GeneID:1508": [],
+"GeneID:1511": [],
+"GeneID:1514": [],
+"GeneID:1520": [],
+"GeneID:153562": [],
+"GeneID:154": [],
+"GeneID:1544": [],
+"GeneID:154807": [],
+"GeneID:15499": [],
+"GeneID:1551": [],
+"GeneID:155459": [],
+"GeneID:15558": [],
+"GeneID:1557": [],
+"GeneID:155807": [],
+"GeneID:1559": [],
+"GeneID:155971": [],
+"GeneID:156": [],
+"GeneID:1565": [],
+"GeneID:1576": [],
+"GeneID:1588": [],
+"GeneID:160728": [],
+"GeneID:16183": [],
+"GeneID:162466": [],
+"GeneID:16408": [],
+"GeneID:16518": [],
+"GeneID:170848": [],
+"GeneID:171071": [],
+"GeneID:172532": [],
+"GeneID:173990": [],
+"GeneID:177343": [],
+"GeneID:178296": [],
+"GeneID:1786": [],
+"GeneID:17979": [],
+"GeneID:1812": [],
+"GeneID:181263": [],
+"GeneID:1813": [],
+"GeneID:1814": [],
+"GeneID:1843": [],
+"GeneID:1845": [],
+"GeneID:1861": [],
+"GeneID:187": [],
+"GeneID:18749": [],
+"GeneID:18792": [],
+"GeneID:18793": [],
+"GeneID:1880": [],
+"GeneID:18815": [],
+"GeneID:190": [],
+"GeneID:1901": [],
+"GeneID:1903": [],
+"GeneID:1956": [],
+"GeneID:196": [],
+"GeneID:1981": [],
+"GeneID:19885": [],
+"GeneID:200315": [],
+"GeneID:200316": [],
+"GeneID:203068": [],
+"GeneID:2034": [],
+"GeneID:2046": [],
+"GeneID:20586": [],
+"GeneID:20778": [],
+"GeneID:2078": [],
+"GeneID:2099": [],
+"GeneID:2100": [],
+"GeneID:2101": [],
+"GeneID:2139": [],
+"GeneID:2146": [],
+"GeneID:2147": [],
+"GeneID:214763": [],
+"GeneID:2161": [],
+"GeneID:2169": [],
+"GeneID:2194": [],
+"GeneID:22066": [],
+"GeneID:22068": [],
+"GeneID:221955": [],
+"GeneID:22341": [],
+"GeneID:2237": [],
+"GeneID:2268": [],
+"GeneID:2271": [],
+"GeneID:22861": [],
+"GeneID:22926": [],
+"GeneID:23097": [],
+"GeneID:23192": [],
+"GeneID:23308111": [],
+"GeneID:23408": [],
+"GeneID:23435": [],
+"GeneID:23569": [],
+"GeneID:239": [],
+"GeneID:2444": [],
+"GeneID:246": [],
+"GeneID:246310": [],
+"GeneID:24660": [],
+"GeneID:247": [],
+"GeneID:2475": [],
+"GeneID:248": [],
+"GeneID:24831": [],
+"GeneID:249": [],
+"GeneID:2494": [],
+"GeneID:25": [],
+"GeneID:2516": [],
+"GeneID:2521": [],
+"GeneID:25229": [],
+"GeneID:25255": [],
+"GeneID:2534": [],
+"GeneID:2548": [],
+"GeneID:2554": [],
+"GeneID:25643": [],
+"GeneID:2580": [],
+"GeneID:2581": [],
+"GeneID:25818": [],
+"GeneID:2584": [],
+"GeneID:259249": [],
+"GeneID:2593": [],
+"GeneID:26013": [],
+"GeneID:26054": [],
+"GeneID:26191": [],
+"GeneID:2629": [],
+"GeneID:26414": [],
+"GeneID:2645": [],
+"GeneID:2646": [],
+"GeneID:2648": [],
+"GeneID:2671": [],
+"GeneID:26986": [],
+"GeneID:27": [],
+"GeneID:27006": [],
+"GeneID:2717": [],
+"GeneID:27232": [],
+"GeneID:27345": [],
+"GeneID:2737": [],
+"GeneID:2740": [],
+"GeneID:2744": [],
+"GeneID:2770": [],
+"GeneID:2775": [],
+"GeneID:2778": [],
+"GeneID:2798": [],
+"GeneID:280960": [],
+"GeneID:280993": [],
+"GeneID:281312": [],
+"GeneID:2831": [],
+"GeneID:2854": [],
+"GeneID:2859": [],
+"GeneID:287022": [],
+"GeneID:2876": [],
+"GeneID:2879": [],
+"GeneID:28989": [],
+"GeneID:2908": [],
+"GeneID:29127": [],
+"GeneID:2931": [],
+"GeneID:2932": [],
+"GeneID:2943075": [],
+"GeneID:29738": [],
+"GeneID:29994": [],
+"GeneID:3043": [],
+"GeneID:3061": [],
+"GeneID:3064": [],
+"GeneID:309004": [],
+"GeneID:3091": [],
+"GeneID:3164": [],
+"GeneID:317": [],
+"GeneID:3176": [],
+"GeneID:3248": [],
+"GeneID:3265": [],
+"GeneID:3276": [],
+"GeneID:3297": [],
+"GeneID:3303": [],
+"GeneID:3312": [],
+"GeneID:3315": [],
+"GeneID:3320": [],
+"GeneID:3326": [],
+"GeneID:3350": [],
+"GeneID:3354": [],
+"GeneID:3356": [],
+"GeneID:3400": [],
+"GeneID:3416": [],
+"GeneID:3417": [],
+"GeneID:3456": [],
+"GeneID:3458": [],
+"GeneID:351": [],
+"GeneID:3553": [],
+"GeneID:3569": [],
+"GeneID:3576": [],
+"GeneID:3630": [],
+"GeneID:3639678": [],
+"GeneID:3646682": [],
+"GeneID:3656265": [],
+"GeneID:3662741": [],
+"GeneID:3663016": [],
+"GeneID:367": [],
+"GeneID:3676": [],
+"GeneID:368273": [],
+"GeneID:3707576": [],
+"GeneID:3717": [],
+"GeneID:3725": [],
+"GeneID:3757": [],
+"GeneID:3758": [],
+"GeneID:3763": [],
+"GeneID:3777": [],
+"GeneID:3778": [],
+"GeneID:3779": [],
+"GeneID:3783750": [],
+"GeneID:3783774": [],
+"GeneID:3784": [],
+"GeneID:3815": [],
+"GeneID:3837": [],
+"GeneID:387129": [],
+"GeneID:389816": [],
+"GeneID:3932": [],
+"GeneID:397393": [],
+"GeneID:399684": [],
+"GeneID:4000": [],
+"GeneID:404007": [],
+"GeneID:404009": [],
+"GeneID:405": [],
+"GeneID:4067": [],
+"GeneID:408": [],
+"GeneID:4087": [],
+"GeneID:4088": [],
+"GeneID:41": [],
+"GeneID:410": [],
+"GeneID:4137": [],
+"GeneID:4154": [],
+"GeneID:4170": [],
+"GeneID:4193": [],
+"GeneID:4194": [],
+"GeneID:4215": [],
+"GeneID:4221": [],
+"GeneID:4286": [],
+"GeneID:4297": [],
+"GeneID:43": [],
+"GeneID:4300": [],
+"GeneID:4322": [],
+"GeneID:4323": [],
+"GeneID:4351": [],
+"GeneID:4357161": [],
+"GeneID:4363": [],
+"GeneID:440503": [],
+"GeneID:443551": [],
+"GeneID:45095325": [],
+"GeneID:472": [],
+"GeneID:4780": [],
+"GeneID:4790": [],
+"GeneID:4837": [],
+"GeneID:4864": [],
+"GeneID:4881": [],
+"GeneID:4882": [],
+"GeneID:4886": [],
+"GeneID:4887": [],
+"GeneID:4921": [],
+"GeneID:4923": [],
+"GeneID:4961527": [],
+"GeneID:4985": [],
+"GeneID:4986": [],
+"GeneID:4988": [],
+"GeneID:5021": [],
+"GeneID:5034": [],
+"GeneID:5045": [],
+"GeneID:50487": [],
+"GeneID:5049": [],
+"GeneID:5050": [],
+"GeneID:5051": [],
+"GeneID:5071": [],
+"GeneID:51053": [],
+"GeneID:51086": [],
+"GeneID:51377": [],
+"GeneID:51400": [],
+"GeneID:5142": [],
+"GeneID:51426": [],
+"GeneID:5156": [],
+"GeneID:51567": [],
+"GeneID:5159": [],
+"GeneID:51752": [],
+"GeneID:5176170": [],
+"GeneID:51776": [],
+"GeneID:52": [],
+"GeneID:5226": [],
+"GeneID:5241": [],
+"GeneID:5243": [],
+"GeneID:5300": [],
+"GeneID:5305": [],
+"GeneID:5315": [],
+"GeneID:5331": [],
+"GeneID:5335": [],
+"GeneID:5339": [],
+"GeneID:5346": [],
+"GeneID:5347": [],
+"GeneID:5376": [],
+"GeneID:5409": [],
+"GeneID:54106": [],
+"GeneID:5423": [],
+"GeneID:5429": [],
+"GeneID:54414": [],
+"GeneID:5465": [],
+"GeneID:5467": [],
+"GeneID:5468": [],
+"GeneID:54737": [],
+"GeneID:55270": [],
+"GeneID:55283": [],
+"GeneID:5536": [],
+"GeneID:55361": [],
+"GeneID:5566": [],
+"GeneID:5567": [],
+"GeneID:55704": [],
+"GeneID:5577": [],
+"GeneID:5587": [],
+"GeneID:5594": [],
+"GeneID:5602": [],
+"GeneID:5621": [],
+"GeneID:5650": [],
+"GeneID:5655980": [],
+"GeneID:57120": [],
+"GeneID:57192": [],
+"GeneID:5725": [],
+"GeneID:5732": [],
+"GeneID:57337": [],
+"GeneID:57379": [],
+"GeneID:57396": [],
+"GeneID:5742": [],
+"GeneID:5743": [],
+"GeneID:5745": [],
+"GeneID:57468": [],
+"GeneID:5778": [],
+"GeneID:58190": [],
+"GeneID:5871": [],
+"GeneID:5879": [],
+"GeneID:58819": [],
+"GeneID:5888": [],
+"GeneID:5893": [],
+"GeneID:5894": [],
+"GeneID:5901": [],
+"GeneID:5914": [],
+"GeneID:5932": [],
+"GeneID:59350": [],
+"GeneID:597": [],
+"GeneID:5970": [],
+"GeneID:598": [],
+"GeneID:599": [],
+"GeneID:5999": [],
+"GeneID:6000": [],
+"GeneID:6002": [],
+"GeneID:6004": [],
+"GeneID:60482": [],
+"GeneID:60489": [],
+"GeneID:6095": [],
+"GeneID:6097": [],
+"GeneID:615074": [],
+"GeneID:6256": [],
+"GeneID:6275": [],
+"GeneID:6311": [],
+"GeneID:6348": [],
+"GeneID:6351": [],
+"GeneID:640": [],
+"GeneID:6401": [],
+"GeneID:641": [],
+"GeneID:64127": [],
+"GeneID:6495": [],
+"GeneID:6531": [],
+"GeneID:653361": [],
+"GeneID:6595": [],
+"GeneID:65975": [],
+"GeneID:6607": [],
+"GeneID:6609": [],
+"GeneID:6622": [],
+"GeneID:672": [],
+"GeneID:673": [],
+"GeneID:6772": [],
+"GeneID:6790": [],
+"GeneID:6795": [],
+"GeneID:6868": [],
+"GeneID:688": [],
+"GeneID:6955": [],
+"GeneID:7026": [],
+"GeneID:7066": [],
+"GeneID:7068": [],
+"GeneID:7098": [],
+"GeneID:7124": [],
+"GeneID:7134": [],
+"GeneID:7137": [],
+"GeneID:7139": [],
+"GeneID:7157": [],
+"GeneID:716": [],
+"GeneID:7201": [],
+"GeneID:7251": [],
+"GeneID:7253": [],
+"GeneID:7334": [],
+"GeneID:7341": [],
+"GeneID:7398": [],
+"GeneID:7415": [],
+"GeneID:7421": [],
+"GeneID:7442": [],
+"GeneID:7458": [],
+"GeneID:7465": [],
+"GeneID:7468": [],
+"GeneID:7486": [],
+"GeneID:7498": [],
+"GeneID:7525": [],
+"GeneID:7532": [],
+"GeneID:76768": [],
+"GeneID:774": [],
+"GeneID:780": [],
+"GeneID:7849": [],
+"GeneID:79001": [],
+"GeneID:7941": [],
+"GeneID:79915": [],
+"GeneID:80201": [],
+"GeneID:811941": [],
+"GeneID:811999": [],
+"GeneID:812021": [],
+"GeneID:813594": [],
+"GeneID:813945": [],
+"GeneID:8202": [],
+"GeneID:8314": [],
+"GeneID:834": [],
+"GeneID:83523": [],
+"GeneID:83589": [],
+"GeneID:836": [],
+"GeneID:837": [],
+"GeneID:838": [],
+"GeneID:839": [],
+"GeneID:840": [],
+"GeneID:842": [],
+"GeneID:8438": [],
+"GeneID:84385": [],
+"GeneID:84557": [],
+"GeneID:84634": [],
+"GeneID:84706": [],
+"GeneID:8484": [],
+"GeneID:84867": [],
+"GeneID:8493": [],
+"GeneID:850333": [],
+"GeneID:85397": [],
+"GeneID:855317": [],
+"GeneID:855751": [],
+"GeneID:855842": [],
+"GeneID:856395": [],
+"GeneID:861": [],
+"GeneID:8648": [],
+"GeneID:865": [],
+"GeneID:8698": [],
+"GeneID:8743": [],
+"GeneID:8767": [],
+"GeneID:8795": [],
+"GeneID:8811": [],
+"GeneID:8828": [],
+"GeneID:8841": [],
+"GeneID:8851": [],
+"GeneID:885176": [],
+"GeneID:8856": [],
+"GeneID:886069": [],
+"GeneID:886142": [],
+"GeneID:886474": [],
+"GeneID:887070": [],
+"GeneID:887352": [],
+"GeneID:887529": [],
+"GeneID:8883": [],
+"GeneID:888371": [],
+"GeneID:888704": [],
+"GeneID:8912": [],
+"GeneID:8932": [],
+"GeneID:89492246": [],
+"GeneID:89612056": [],
+"GeneID:9040": [],
+"GeneID:9099": [],
+"GeneID:912267": [],
+"GeneID:9212": [],
+"GeneID:9215": [],
+"GeneID:9263": [],
+"GeneID:9290": [],
+"GeneID:9367": [],
+"GeneID:945085": [],
+"GeneID:9451": [],
+"GeneID:947097": [],
+"GeneID:947252": [],
+"GeneID:947286": [],
+"GeneID:947287": [],
+"GeneID:947294": [],
+"GeneID:9475": [],
+"GeneID:948684": [],
+"GeneID:956309": [],
+"GeneID:956584": [],
+"GeneID:956592": [],
+"GeneID:9581": [],
+"GeneID:961": [],
+"GeneID:9610": [],
+"GeneID:9656": [],
+"GeneID:9734": [],
+"GeneID:9807": [],
+"GeneID:9817": [],
+"GeneID:9833": [],
+"GeneID:994": [],
+"GeneID:9970": [],
+"GeneID:9971": [],
+"PDB:1DE9": [
+[
+"P27695",
+true,
+"APEX1",
+"9606",
+"DNA repair nuclease/redox regulator APEX1"
+]
+],
+"PDB:1H9Z": [
+[
+"P02768",
+true,
+"ALB",
+"9606",
+"Albumin"
+]
+],
+"PDB:1HA2": [
+[
+"P02768",
+true,
+"ALB",
+"9606",
+"Albumin"
+]
+],
+"PDB:1IEP": [
+[
+"P00520",
+true,
+"Abl1",
+"10090",
+"Tyrosine-protein kinase ABL1"
+]
+],
+"PDB:1JY1": [
+[
+"Q9NUW8",
+true,
+"TDP1",
+"9606",
+"Tyrosyl-DNA phosphodiesterase 1"
+]
+],
+"PDB:1N8E": [
+[
+"P02671",
+true,
+"FGA",
+"9606",
+"Fibrinogen alpha chain [Cleaved into: Fibrinopeptide A; Fibrinogen alpha chain]"
+],
+[
+"P02675",
+true,
+"FGB",
+"9606",
+"Fibrinogen beta chain [Cleaved into: Fibrinopeptide B; Fibrinogen beta chain]"
+],
+[
+"P02679",
+true,
+"FGG",
+"9606",
+"Fibrinogen gamma chain"
+]
+],
+"PDB:1O1W": [
+[
+"P04585",
+true,
+"gag-pol",
+"11706",
+"Gag-Pol polyprotein"
+]
+],
+"PDB:1OQA": [
+[
+"P38398",
+true,
+"BRCA1",
+"9606",
+"Breast cancer type 1 susceptibility protein"
+]
+],
+"PDB:1QCY": [
+[
+"P56199",
+true,
+"ITGA1",
+"9606",
+"Integrin alpha-1"
+]
+],
+"PDB:1RA7": [
+[
+"P03300",
+true,
+"",
+"12081",
+"Genome polyprotein [Cleaved into: P1; Capsid protein VP0"
+]
+],
+"PDB:1VRU": [
+[
+"P04585",
+true,
+"gag-pol",
+"11706",
+"Gag-Pol polyprotein"
+]
+],
+"PDB:1XBB": [
+[
+"P43405",
+true,
+"SYK",
+"9606",
+"Tyrosine-protein kinase SYK"
+]
+],
+"PDB:1ZHH": [
+[
+"P54300",
+true,
+"luxP",
+"669",
+"Autoinducer 2-binding periplasmic protein LuxP"
+],
+[
+"P54302",
+true,
+"luxQ",
+"669",
+"Autoinducer 2 sensor kinase/phosphatase LuxQ"
+]
+],
+"PDB:2A88": [
+[
+"P9WIL5",
+true,
+"panC",
+"83332",
+"Pantothenate synthetase"
+]
+],
+"PDB:2HDS": [
+[
+"P00811",
+true,
+"ampC",
+"83333",
+"Beta-lactamase"
+]
+],
+"PDB:2HYY": [
+[
+"P00519",
+true,
+"ABL1",
+"9606",
+"Tyrosine-protein kinase ABL1"
+]
+],
+"PDB:2ISV": [
+[
+"A8B2U2",
+true,
+"fba",
+"184922",
+"Fructose-bisphosphate aldolase"
+]
+],
+"PDB:2LM5": [
+[
+"Q99828",
+true,
+"CIB1",
+"9606",
+"Calcium and integrin-binding protein 1"
+]
+],
+"PDB:2O23": [
+[
+"Q99714",
+true,
+"HSD17B10",
+"9606",
+"3-hydroxyacyl-CoA dehydrogenase type-2"
+]
+],
+"PDB:2OIQ": [
+[
+"P00523",
+true,
+"SRC",
+"9031",
+"Proto-oncogene tyrosine-protein kinase Src"
+]
+],
+"PDB:2PL0": [
+[
+"P06239",
+true,
+"LCK",
+"9606",
+"Tyrosine-protein kinase Lck"
+]
+],
+"PDB:2QQI": [
+[
+"O14786",
+true,
+"NRP1",
+"9606",
+"Neuropilin-1"
+]
+],
+"PDB:2QQS": [
+[
+"O75164",
+true,
+"KDM4A",
+"9606",
+"Lysine-specific demethylase 4A"
+],
+[
+"P62805",
+true,
+"H4C1; H4C2; H4C3; H4C4; H4C5; H4C6; H4C8; H4C9; H4C11; H4C12; H4C13; H4C14; H4C15; H4C16",
+"9606",
+"Histone H4"
+]
+],
+"PDB:2VM6": [
+[
+"O43521",
+true,
+"BCL2L11",
+"9606",
+"Bcl-2-like protein 11"
+],
+[
+"Q16548",
+true,
+"BCL2A1",
+"9606",
+"Bcl-2-related protein A1"
+]
+],
+"PDB:2W2I": [
+[
+"B2RXH2",
+true,
+"KDM4E",
+"9606",
+"Lysine-specific demethylase 4E"
+]
+],
+"PDB:2WWY": [
+[
+"P46063",
+true,
+"RECQL",
+"9606",
+"ATP-dependent DNA helicase Q1"
+]
+],
+"PDB:3EVG": [
+[
+"P29991",
+true,
+"",
+"31635",
+"Genome polyprotein [Cleaved into: Capsid protein C"
+]
+],
+"PDB:3F32": [
+[
+"P02791",
+true,
+"FTL",
+"9796",
+"Ferritin light chain"
+]
+],
+"PDB:3HEC": [
+[
+"Q16539",
+true,
+"MAPK14",
+"9606",
+"Mitogen-activated protein kinase 14"
+]
+],
+"PDB:3I06": [
+[
+"P25779",
+true,
+"",
+"5693",
+"Cruzipain"
+]
+],
+"PDB:4KC3": [
+[
+"O95760",
+true,
+"IL33",
+"9606",
+"Interleukin-33"
+],
+[
+"Q01638",
+true,
+"IL1RL1",
+"9606",
+"Interleukin-1 receptor-like 1"
+]
+],
+"RefSeq_Protein:NP_000015": [
+[
+"P07550",
+true,
+"ADRB2",
+"9606",
+"Beta-2 adrenergic receptor"
+],
+[
+"X5DQM5",
+false,
+"ADRB2",
+"9606",
+"Beta-2 adrenergic receptor"
+]
+],
+"RefSeq_Protein:NP_000042": [
+[
+"Q13315",
+true,
+"ATM",
+"9606",
+"Serine-protein kinase ATM"
+]
+],
+"RefSeq_Protein:NP_000048": [
+[
+"P54132",
+true,
+"BLM",
+"9606",
+"RecQ-like DNA helicase BLM"
+]
+],
+"RefSeq_Protein:NP_000097": [
+[
+"P10635",
+true,
+"CYP2D6",
+"9606",
+"Cytochrome P450 2D6"
+],
+[
+"C1ID52",
+false,
+"CYP2D6",
+"9606",
+"Cytochrome P450"
+],
+[
+"Q5Y7H2",
+false,
+"",
+"9606",
+"CYP2D variant"
+]
+],
+"RefSeq_Protein:NP_000143": [
+[
+"P10253",
+true,
+"GAA",
+"9606",
+"Lysosomal alpha-glucosidase"
+]
+],
+"RefSeq_Protein:NP_000145": [
+[
+"P51570",
+true,
+"GALK1",
+"9606",
+"Galactokinase"
+],
+[
+"V9HWE7",
+false,
+"HEL-S-19",
+"9606",
+"Galactokinase"
+]
+],
+"RefSeq_Protein:NP_000153": [
+[
+"P35557",
+true,
+"GCK",
+"9606",
+"Hexokinase-4"
+],
+[
+"Q53Y25",
+false,
+"GCK",
+"9606",
+"Phosphotransferase"
+]
+],
+"RefSeq_Protein:NP_000209": [
+[
+"P51787",
+true,
+"KCNQ1",
+"9606",
+"Potassium voltage-gated channel subfamily KQT member 1"
+],
+[
+"Q96AI9",
+false,
+"",
+"9606",
+"Similar to potassium voltage-gated channel, KQT-like subfamily, member 1"
+]
+],
+"RefSeq_Protein:NP_000213": [
+[
+"P10721",
+true,
+"KIT",
+"9606",
+"Mast/stem cell growth factor receptor Kit"
+]
+],
+"RefSeq_Protein:NP_000235": [
+[
+"O00255",
+true,
+"MEN1",
+"9606",
+"Menin"
+]
+],
+"RefSeq_Protein:NP_000256": [
+[
+"P14598",
+true,
+"NCF1",
+"9606",
+"Neutrophil cytosol factor 1"
+]
+],
+"RefSeq_Protein:NP_000262": [
+[
+"O15118",
+true,
+"NPC1",
+"9606",
+"NPC intracellular cholesterol transporter 1"
+]
+],
+"RefSeq_Protein:NP_000295": [
+[
+"Q01453",
+true,
+"PMP22",
+"9606",
+"Peripheral myelin protein 22"
+],
+[
+"Q6FH25",
+false,
+"PMP22",
+"9606",
+"Peripheral myelin protein 22"
+]
+],
+"RefSeq_Protein:NP_000302": [
+[
+"P04156",
+true,
+"PRNP",
+"9606",
+"Major prion protein"
+],
+[
+"Q53YK7",
+false,
+"PRNP",
+"9606",
+"Major prion protein"
+]
+],
+"RefSeq_Protein:NP_000354": [
+[
+"P19429",
+true,
+"TNNI3",
+"9606",
+"Troponin I, cardiac muscle"
+],
+[
+"Q6FGX2",
+false,
+"TNNI3",
+"9606",
+"Troponin I, cardiac muscle"
+]
+],
+"RefSeq_Protein:NP_000370": [
+[
+"P47989",
+true,
+"XDH",
+"9606",
+"Xanthine dehydrogenase/oxidase [Includes: Xanthine dehydrogenase"
+]
+],
+"RefSeq_Protein:NP_000428": [
+[
+"Q99487",
+true,
+"PAFAH2",
+"9606",
+"Platelet-activating factor acetylhydrolase 2, cytoplasmic"
+]
+],
+"RefSeq_Protein:NP_000441": [
+[
+"P16581",
+true,
+"SELE",
+"9606",
+"E-selectin"
+]
+],
+"RefSeq_Protein:NP_000466": [
+[
+"P51843",
+true,
+"NR0B1",
+"9606",
+"Nuclear receptor subfamily 0 group B member 1"
+],
+[
+"F1D8P4",
+false,
+"NR0B1",
+"9606",
+"Nuclear receptor subfamily 0 group B member 1"
+]
+],
+"RefSeq_Protein:NP_000469": [
+[
+"P05186",
+true,
+"ALPL",
+"9606",
+"Alkaline phosphatase, tissue-nonspecific isozyme"
+]
+],
+"RefSeq_Protein:NP_000483": [
+[
+"P13569",
+true,
+"CFTR",
+"9606",
+"Cystic fibrosis transmembrane conductance regulator"
+]
+],
+"RefSeq_Protein:NP_000509": [
+[
+"P68871",
+true,
+"HBB",
+"9606",
+"Hemoglobin subunit beta"
+],
+[
+"D9YZU5",
+false,
+"HBB",
+"9606",
+"Beta-globin"
+]
+],
+"RefSeq_Protein:NP_000515": [
+[
+"P08908",
+true,
+"HTR1A",
+"9606",
+"5-hydroxytryptamine receptor 1A"
+],
+[
+"A8K5W4",
+false,
+"",
+"9606",
+"5-hydroxytryptamine receptor 1A"
+],
+[
+"Q5ZGX3",
+false,
+"HTR1A",
+"9606",
+"5-hydroxytryptamine receptor 1A"
+]
+],
+"RefSeq_Protein:NP_000567": [
+[
+"P01584",
+true,
+"IL1B",
+"9606",
+"Interleukin-1 beta"
+]
+],
+"RefSeq_Protein:NP_000585": [
+[
+"P01375",
+true,
+"TNF",
+"9606",
+"Tumor necrosis factor"
+],
+[
+"Q5STB3",
+false,
+"TNF",
+"9606",
+"Tumor necrosis factor"
+]
+],
+"RefSeq_Protein:NP_000610": [
+[
+"P01579",
+true,
+"IFNG",
+"9606",
+"Interferon gamma"
+]
+],
+"RefSeq_Protein:NP_000688": [
+[
+"P18054",
+true,
+"ALOX12",
+"9606",
+"Polyunsaturated fatty acid lipoxygenase ALOX12"
+]
+],
+"RefSeq_Protein:NP_000709": [
+[
+"Q00975",
+true,
+"CACNA1B",
+"9606",
+"Voltage-dependent N-type calcium channel subunit alpha-1B"
+]
+],
+"RefSeq_Protein:NP_000729": [
+[
+"P11229",
+true,
+"CHRM1",
+"9606",
+"Muscarinic acetylcholine receptor M1"
+],
+[
+"Q53XZ3",
+false,
+"CHRM1",
+"9606",
+"Muscarinic acetylcholine receptor"
+]
+],
+"RefSeq_Protein:NP_000732": [
+[
+"P08173",
+true,
+"CHRM4",
+"9606",
+"Muscarinic acetylcholine receptor M4"
+]
+],
+"RefSeq_Protein:NP_000752": [
+[
+"P05177",
+true,
+"CYP1A2",
+"9606",
+"Cytochrome P450 1A2"
+]
+],
+"RefSeq_Protein:NP_000756": [
+[
+"P24462",
+true,
+"CYP3A7",
+"9606",
+"Cytochrome P450 3A7"
+]
+],
+"RefSeq_Protein:NP_000760": [
+[
+"P33261",
+true,
+"CYP2C19",
+"9606",
+"Cytochrome P450 2C19"
+]
+],
+"RefSeq_Protein:NP_000762": [
+[
+"P11712",
+true,
+"CYP2C9",
+"9606",
+"Cytochrome P450 2C9"
+]
+],
+"RefSeq_Protein:NP_000785": [
+[
+"P21728",
+true,
+"DRD1",
+"9606",
+"Dopamine receptor D1"
+]
+],
+"RefSeq_Protein:NP_000786": [
+[
+"P14416",
+true,
+"DRD2",
+"9606",
+"Dopamine receptor D2"
+]
+],
+"RefSeq_Protein:NP_000851": [
+[
+"P15428",
+true,
+"HPGD",
+"9606",
+"15-hydroxyprostaglandin dehydrogenase [NAD(+)]"
+]
+],
+"RefSeq_Protein:NP_000876": [
+[
+"P13612",
+true,
+"ITGA4",
+"9606",
+"Integrin alpha-4"
+]
+],
+"RefSeq_Protein:NP_000897": [
+[
+"P16066",
+true,
+"NPR1",
+"9606",
+"Atrial natriuretic peptide receptor 1"
+],
+[
+"A0A140VJE6",
+false,
+"",
+"9606",
+"Guanylate cyclase"
+]
+],
+"RefSeq_Protein:NP_000900": [
+[
+"P25929",
+true,
+"NPY1R",
+"9606",
+"Neuropeptide Y receptor type 1"
+]
+],
+"RefSeq_Protein:NP_000901": [
+[
+"P49146",
+true,
+"NPY2R",
+"9606",
+"Neuropeptide Y receptor type 2"
+]
+],
+"RefSeq_Protein:NP_000902": [
+[
+"P41143",
+true,
+"OPRD1",
+"9606",
+"Delta-type opioid receptor"
+]
+],
+"RefSeq_Protein:NP_000903": [
+[
+"P41145",
+true,
+"OPRK1",
+"9606",
+"Kappa-type opioid receptor"
+]
+],
+"RefSeq_Protein:NP_000905": [
+[
+"P35372",
+true,
+"OPRM1",
+"9606",
+"Mu-type opioid receptor"
+],
+[
+"G8XRH5",
+false,
+"OPRM1",
+"9606",
+"Mu-type opioid receptor"
+]
+],
+"RefSeq_Protein:NP_000907": [
+[
+"P30559",
+true,
+"OXTR",
+"9606",
+"Oxytocin receptor"
+],
+[
+"B2R9L7",
+false,
+"OXTR",
+"9606",
+"Oxytocin receptor"
+]
+],
+"RefSeq_Protein:NP_000918": [
+[
+"P08183",
+true,
+"ABCB1",
+"9606",
+"ATP-dependent translocase ABCB1"
+],
+[
+"A4D1D2",
+false,
+"ABCB1",
+"9606",
+"ATP-binding cassette, sub-family B"
+]
+],
+"RefSeq_Protein:NP_000947": [
+[
+"P43116",
+true,
+"PTGER2",
+"9606",
+"Prostaglandin E2 receptor EP2 subtype"
+]
+],
+"RefSeq_Protein:NP_000954": [
+[
+"P35354",
+true,
+"PTGS2",
+"9606",
+"Prostaglandin G/H synthase 2"
+]
+],
+"RefSeq_Protein:NP_001001431": [
+[
+"P45379",
+true,
+"TNNT2",
+"9606",
+"Troponin T, cardiac muscle"
+]
+],
+"RefSeq_Protein:NP_001013728": [
+[
+"Q00G26",
+true,
+"PLIN5",
+"9606",
+"Perilipin-5"
+]
+],
+"RefSeq_Protein:NP_001014796": [
+[
+"Q16832",
+true,
+"DDR2",
+"9606",
+"Discoidin domain-containing receptor 2"
+]
+],
+"RefSeq_Protein:NP_001017408": [
+[
+"Q9HD26",
+true,
+"GOPC",
+"9606",
+"Golgi-associated PDZ and coiled-coil motif-containing protein"
+]
+],
+"RefSeq_Protein:NP_001017535": [
+[
+"P11473",
+true,
+"VDR",
+"9606",
+"Vitamin D3 receptor"
+],
+[
+"F1D8P8",
+false,
+"NR1i1",
+"9606",
+"Vitamin D3 receptor"
+]
+],
+"RefSeq_Protein:NP_001019265": [
+[
+"P04150",
+true,
+"NR3C1",
+"9606",
+"Glucocorticoid receptor"
+],
+[
+"E5KQF6",
+false,
+"NR3C1",
+"9606",
+"Glucocorticoid receptor"
+]
+],
+"RefSeq_Protein:NP_001020332": [
+[
+"P10635",
+true,
+"CYP2D6",
+"9606",
+"Cytochrome P450 2D6"
+],
+[
+"Q5Y7H2",
+false,
+"",
+"9606",
+"CYP2D variant"
+]
+],
+"RefSeq_Protein:NP_001024547": [
+[
+"G5EFF5",
+true,
+"daf-12",
+"6239",
+"Nuclear hormone receptor family member daf-12"
+]
+],
+"RefSeq_Protein:NP_001032418": [
+[
+"Q07343",
+true,
+"PDE4B",
+"9606",
+"3',5'-cyclic-AMP phosphodiesterase 4B"
+],
+[
+"X5DNX5",
+false,
+"PDE4B",
+"9606",
+"Phosphodiesterase"
+]
+],
+"RefSeq_Protein:NP_001034556": [
+[
+"P49795",
+true,
+"RGS19",
+"9606",
+"Regulator of G protein signaling 19"
+]
+],
+"RefSeq_Protein:NP_001035111": [
+[
+"P78324",
+true,
+"SIRPA",
+"9606",
+"Tyrosine-protein phosphatase non-receptor type substrate 1"
+]
+],
+"RefSeq_Protein:NP_001035889": [
+[
+"O96028",
+true,
+"NSD2",
+"9606",
+"Histone-lysine N-methyltransferase NSD2"
+]
+],
+"RefSeq_Protein:NP_001069826": [
+[
+"P00514",
+true,
+"PRKAR1A",
+"9913",
+"cAMP-dependent protein kinase type I-alpha regulatory subunit [Cleaved into: cAMP-dependent protein kinase type I-alpha regulatory subunit, N-terminally processed]"
+]
+],
+"RefSeq_Protein:NP_001074551": [
+[
+"F8VPQ6",
+false,
+"Alpi",
+"10090",
+"Alkaline phosphatase"
+]
+],
+"RefSeq_Protein:NP_001119587": [
+[
+"P04637",
+true,
+"TP53",
+"9606",
+"Cellular tumor antigen p53"
+],
+[
+"Q53GA5",
+false,
+"",
+"9606",
+"Cellular tumor antigen p53"
+]
+],
+"RefSeq_Protein:NP_001120700": [
+[
+"P83916",
+true,
+"CBX1",
+"9606",
+"Chromobox protein homolog 1"
+],
+[
+"Q6IBN6",
+false,
+"CBX1",
+"9606",
+"CBX1 protein"
+]
+],
+"RefSeq_Protein:NP_001121649": [
+[
+"P10828",
+true,
+"THRB",
+"9606",
+"Thyroid hormone receptor beta"
+]
+],
+"RefSeq_Protein:NP_001123617": [
+[
+"P46937",
+true,
+"YAP1",
+"9606",
+"Transcriptional coactivator YAP1"
+]
+],
+"RefSeq_Protein:NP_001136020": [
+[
+"Q92698",
+true,
+"RAD54L",
+"9606",
+"DNA repair and recombination protein RAD54-like"
+],
+[
+"A8K996",
+false,
+"",
+"9606",
+"DNA repair and recombination protein RAD54-like"
+]
+],
+"RefSeq_Protein:NP_001137276": [
+[
+"Q8TCT1",
+true,
+"PHOSPHO1",
+"9606",
+"Phosphoethanolamine/phosphocholine phosphatase"
+]
+],
+"RefSeq_Protein:NP_001138783": [
+[
+"O60240",
+true,
+"PLIN1",
+"9606",
+"Perilipin-1"
+]
+],
+"RefSeq_Protein:NP_001138884": [
+[
+"Q16236",
+true,
+"NFE2L2",
+"9606",
+"Nuclear factor erythroid 2-related factor 2"
+]
+],
+"RefSeq_Protein:NP_001139412": [
+[
+"Q15102",
+true,
+"PAFAH1B3",
+"9606",
+"Platelet-activating factor acetylhydrolase IB subunit alpha1"
+],
+[
+"A0A024R0L6",
+false,
+"",
+"9606",
+"Platelet-activating factor acetylhydrolase IB subunit alpha1"
+]
+],
+"RefSeq_Protein:NP_001161829": [
+[
+"Q13093",
+true,
+"PLA2G7",
+"9606",
+"Platelet-activating factor acetylhydrolase"
+]
+],
+"RefSeq_Protein:NP_001167549": [
+[
+"Q3TKT4",
+true,
+"Smarca4",
+"10090",
+"SWI/SNF-related matrix-associated actin-dependent regulator of chromatin subfamily A member 4"
+],
+[
+"A0A0R4J170",
+false,
+"Smarca4",
+"10090",
+"SWI/SNF related, matrix associated, actin dependent regulator of chromatin, subfamily a, member 4"
+]
+],
+"RefSeq_Protein:NP_001171673": [
+[
+"Q03431",
+true,
+"PTH1R",
+"9606",
+"Parathyroid hormone/parathyroid hormone-related peptide receptor"
+],
+[
+"Q0VGD7",
+false,
+"PTH1R",
+"9606",
+"Parathyroid hormone/parathyroid hormone-related peptide receptor"
+]
+],
+"RefSeq_Protein:NP_001171675": [
+[
+"P68402",
+true,
+"PAFAH1B2",
+"9606",
+"Platelet-activating factor acetylhydrolase IB subunit alpha2"
+]
+],
+"RefSeq_Protein:NP_001189452": [
+[
+"Q08345",
+true,
+"DDR1",
+"9606",
+"Epithelial discoidin domain-containing receptor 1"
+]
+],
+"RefSeq_Protein:NP_001191727": [
+[
+"Q12809",
+true,
+"KCNH2",
+"9606",
+"Voltage-gated inwardly rectifying potassium channel KCNH2"
+]
+],
+"RefSeq_Protein:NP_001230357": [
+[
+"P11308",
+true,
+"ERG",
+"9606",
+"Transcriptional regulator ERG"
+],
+[
+"B4DVX5",
+false,
+"",
+"9606",
+"cDNA FLJ52282, highly similar to Transcriptional regulator ERG"
+]
+],
+"RefSeq_Protein:NP_001230975": [
+[
+"A0A9J7HW55",
+false,
+"Casp3",
+"10029",
+"Caspase-3"
+]
+],
+"RefSeq_Protein:NP_001234925": [
+[
+"Q9ULH1",
+true,
+"ASAP1",
+"9606",
+"Arf-GAP with SH3 domain, ANK repeat and PH domain-containing protein 1"
+],
+[
+"A0A0A0MRE5",
+false,
+"ASAP1",
+"9606",
+"ArfGAP with SH3 domain, ankyrin repeat and PH domain 1"
+]
+],
+"RefSeq_Protein:NP_001243759": [
+[
+"P78348",
+true,
+"ASIC1",
+"9606",
+"Acid-sensing ion channel 1"
+]
+],
+"RefSeq_Protein:NP_001257783": [
+[
+"F1LQ07",
+false,
+"Thrb",
+"10116",
+"Thyroid hormone receptor beta"
+]
+],
+"RefSeq_Protein:NP_001273728": [
+[
+"Q9BV86",
+true,
+"NTMT1",
+"9606",
+"N-terminal Xaa-Pro-Lys N-methyltransferase 1"
+]
+],
+"RefSeq_Protein:NP_001308829": [
+[
+"Q9UKV0",
+true,
+"HDAC9",
+"9606",
+"Histone deacetylase 9"
+]
+],
+"RefSeq_Protein:NP_001341533": [
+[
+"O75030",
+true,
+"MITF",
+"9606",
+"Microphthalmia-associated transcription factor"
+]
+],
+"RefSeq_Protein:NP_001370": [
+[
+"P26358",
+true,
+"DNMT1",
+"9606",
+"DNA"
+],
+[
+"I6L9H2",
+false,
+"DNMT1",
+"9606",
+"DNA"
+]
+],
+"RefSeq_Protein:NP_001391": [
+[
+"P21453",
+true,
+"S1PR1",
+"9606",
+"Sphingosine 1-phosphate receptor 1"
+]
+],
+"RefSeq_Protein:NP_001421": [
+[
+"Q99814",
+true,
+"EPAS1",
+"9606",
+"Endothelial PAS domain-containing protein 1"
+],
+[
+"B3KW07",
+false,
+"",
+"9606",
+"cDNA FLJ41851 fis, clone NT2RI3003925, highly similar to Endothelial PAS domain-containing protein 1"
+]
+],
+"RefSeq_Protein:NP_001428": [
+[
+"Q92731",
+true,
+"ESR2",
+"9606",
+"Estrogen receptor beta"
+],
+[
+"Q7LCB3",
+false,
+"NR3A2",
+"9606",
+"Estrogen receptor beta"
+]
+],
+"RefSeq_Protein:NP_001477": [
+[
+"Q14397",
+true,
+"GCKR",
+"9606",
+"Glucokinase regulatory protein"
+],
+[
+"A0A0C4DFN2",
+false,
+"GCKR",
+"9606",
+"Glucokinase regulatory protein"
+]
+],
+"RefSeq_Protein:NP_001516": [
+[
+"O43613",
+true,
+"HCRTR1",
+"9606",
+"Orexin/Hypocretin receptor type 1"
+]
+],
+"RefSeq_Protein:NP_001531": [
+[
+"P04792",
+true,
+"HSPB1",
+"9606",
+"Heat shock protein beta-1"
+],
+[
+"V9HW43",
+false,
+"HEL-S-102",
+"9606",
+"Heat shock protein beta-1"
+]
+],
+"RefSeq_Protein:NP_001610": [
+[
+"P25098",
+true,
+"GRK2",
+"9606",
+"G protein-coupled receptor kinase 2"
+],
+[
+"A0A0S2Z392",
+false,
+"ADRBK1",
+"9606",
+"G protein-coupled receptor kinase"
+]
+],
+"RefSeq_Protein:NP_001612": [
+[
+"P35869",
+true,
+"AHR",
+"9606",
+"Aryl hydrocarbon receptor"
+]
+],
+"RefSeq_Protein:NP_001706": [
+[
+"P51451",
+true,
+"BLK",
+"9606",
+"Tyrosine-protein kinase Blk"
+],
+[
+"Q05D26",
+false,
+"BLK",
+"9606",
+"Tyrosine-protein kinase"
+]
+],
+"RefSeq_Protein:NP_001725": [
+[
+"P09871",
+true,
+"C1S",
+"9606",
+"Complement C1s subcomponent"
+]
+],
+"RefSeq_Protein:NP_001745": [
+[
+"Q01196",
+true,
+"RUNX1",
+"9606",
+"Runt-related transcription factor 1"
+]
+],
+"RefSeq_Protein:NP_001768": [
+[
+"Q08722",
+true,
+"CD47",
+"9606",
+"Leukocyte surface antigen CD47"
+]
+],
+"RefSeq_Protein:NP_001895": [
+[
+"P35222",
+true,
+"CTNNB1",
+"9606",
+"Catenin beta-1"
+]
+],
+"RefSeq_Protein:NP_001903": [
+[
+"P07711",
+true,
+"CTSL",
+"9606",
+"Procathepsin L"
+]
+],
+"RefSeq_Protein:NP_001945": [
+[
+"Q08345",
+true,
+"DDR1",
+"9606",
+"Epithelial discoidin domain-containing receptor 1"
+]
+],
+"RefSeq_Protein:NP_002022": [
+[
+"P42685",
+true,
+"FRK",
+"9606",
+"Tyrosine-protein kinase FRK"
+]
+],
+"RefSeq_Protein:NP_002060": [
+[
+"P63096",
+true,
+"GNAI1",
+"9606",
+"Guanine nucleotide-binding protein G(i) subunit alpha-1"
+]
+],
+"RefSeq_Protein:NP_002084": [
+[
+"P49841",
+true,
+"GSK3B",
+"9606",
+"Glycogen synthase kinase-3 beta"
+]
+],
+"RefSeq_Protein:NP_002102": [
+[
+"P42858",
+true,
+"HTT",
+"9606",
+"Huntingtin"
+]
+],
+"RefSeq_Protein:NP_002231": [
+[
+"P48051",
+true,
+"KCNJ6",
+"9606",
+"G protein-activated inward rectifier potassium channel 2"
+]
+],
+"RefSeq_Protein:NP_002238": [
+[
+"Q12791",
+true,
+"KCNMA1",
+"9606",
+"Calcium-activated potassium channel subunit alpha-1"
+]
+],
+"RefSeq_Protein:NP_002256": [
+[
+"Q14974",
+true,
+"KPNB1",
+"9606",
+"Importin subunit beta-1"
+]
+],
+"RefSeq_Protein:NP_002341": [
+[
+"P07948",
+true,
+"LYN",
+"9606",
+"Tyrosine-protein kinase Lyn"
+],
+[
+"A8K379",
+false,
+"",
+"9606",
+"Tyrosine-protein kinase"
+],
+[
+"Q6NUK7",
+false,
+"LYN",
+"9606",
+"Tyrosine-protein kinase"
+]
+],
+"RefSeq_Protein:NP_002383": [
+[
+"Q00987",
+true,
+"MDM2",
+"9606",
+"E3 ubiquitin-protein ligase Mdm2"
+]
+],
+"RefSeq_Protein:NP_002384": [
+[
+"O15151",
+true,
+"MDM4",
+"9606",
+"Protein Mdm4"
+],
+[
+"Q59FS6",
+false,
+"",
+"9606",
+"Double minute 4 homolog variant"
+]
+],
+"RefSeq_Protein:NP_002418": [
+[
+"P45452",
+true,
+"MMP13",
+"9606",
+"Collagenase 3"
+],
+[
+"Q53H33",
+false,
+"",
+"9606",
+"Collagenase 3"
+]
+],
+"RefSeq_Protein:NP_002522": [
+[
+"P30989",
+true,
+"NTSR1",
+"9606",
+"Neurotensin receptor type 1"
+]
+],
+"RefSeq_Protein:NP_002559": [
+[
+"P11940",
+true,
+"PABPC1",
+"9606",
+"Polyadenylate-binding protein 1"
+]
+],
+"RefSeq_Protein:NP_002600": [
+[
+"P09619",
+true,
+"PDGFRB",
+"9606",
+"Platelet-derived growth factor receptor beta"
+],
+[
+"Q59F04",
+false,
+"",
+"9606",
+"receptor protein-tyrosine kinase"
+]
+],
+"RefSeq_Protein:NP_002645": [
+[
+"P14618",
+true,
+"PKM",
+"9606",
+"Pyruvate kinase PKM"
+],
+[
+"V9HWB8",
+false,
+"HEL-S-30",
+"9606",
+"Pyruvate kinase"
+]
+],
+"RefSeq_Protein:NP_002681": [
+[
+"P06746",
+true,
+"POLB",
+"9606",
+"DNA polymerase beta"
+]
+],
+"RefSeq_Protein:NP_002721": [
+[
+"P17612",
+true,
+"PRKACA",
+"9606",
+"cAMP-dependent protein kinase catalytic subunit alpha"
+]
+],
+"RefSeq_Protein:NP_002727": [
+[
+"P31323",
+true,
+"PRKAR2B",
+"9606",
+"cAMP-dependent protein kinase type II-beta regulatory subunit"
+],
+[
+"B3KY43",
+false,
+"",
+"9606",
+"cDNA FLJ46798 fis, clone TRACH3031660, highly similar to cAMP-dependent protein kinase type II-beta regulatory subunit"
+]
+],
+"RefSeq_Protein:NP_002733": [
+[
+"Q15139",
+true,
+"PRKD1",
+"9606",
+"Serine/threonine-protein kinase D1"
+]
+],
+"RefSeq_Protein:NP_002736": [
+[
+"P28482",
+true,
+"MAPK1",
+"9606",
+"Mitogen-activated protein kinase 1"
+],
+[
+"Q499G7",
+false,
+"MAPK1",
+"9606",
+"Mitogen-activated protein kinase"
+]
+],
+"RefSeq_Protein:NP_002741": [],
+"RefSeq_Protein:NP_002744": [
+[
+"P53779",
+true,
+"MAPK10",
+"9606",
+"Mitogen-activated protein kinase 10"
+]
+],
+"RefSeq_Protein:NP_002810": [
+[
+"P26599",
+true,
+"PTBP1",
+"9606",
+"Polypyrimidine tract-binding protein 1"
+]
+],
+"RefSeq_Protein:NP_002871": [
+[
+"P04049",
+true,
+"RAF1",
+"9606",
+"RAF proto-oncogene serine/threonine-protein kinase"
+],
+[
+"L7RRS6",
+false,
+"RAF1",
+"9606",
+"RAF proto-oncogene serine/threonine-protein kinase"
+]
+],
+"RefSeq_Protein:NP_002919": [
+[
+"O15492",
+true,
+"RGS16",
+"9606",
+"Regulator of G protein signaling 16"
+]
+],
+"RefSeq_Protein:NP_003174": [
+[
+"P78536",
+true,
+"ADAM17",
+"9606",
+"Disintegrin and metalloproteinase domain-containing protein 17"
+],
+[
+"B2RNB2",
+false,
+"ADAM17",
+"9606",
+"Disintegrin and metalloproteinase domain-containing protein 17"
+]
+],
+"RefSeq_Protein:NP_003271": [
+[
+"P63316",
+true,
+"TNNC1",
+"9606",
+"Troponin C, slow skeletal and cardiac muscles"
+],
+[
+"Q6FH91",
+false,
+"TNNC1",
+"9606",
+"Troponin C, slow skeletal and cardiac muscles"
+]
+],
+"RefSeq_Protein:NP_003292": [
+[
+"P34981",
+true,
+"TRHR",
+"9606",
+"Thyrotropin-releasing hormone receptor"
+]
+],
+"RefSeq_Protein:NP_003336": [
+[
+"P63279",
+true,
+"UBE2I",
+"9606",
+"SUMO-conjugating enzyme UBC9"
+],
+[
+"A8K503",
+false,
+"",
+"9606",
+"SUMO-conjugating enzyme UBC9"
+]
+],
+"RefSeq_Protein:NP_003339": [
+[
+"P61088",
+true,
+"UBE2N",
+"9606",
+"Ubiquitin-conjugating enzyme E2 N"
+],
+[
+"V9HW41",
+false,
+"HEL-S-71",
+"9606",
+"E2 ubiquitin-conjugating enzyme"
+]
+],
+"RefSeq_Protein:NP_003605": [
+[
+"O60755",
+true,
+"GALR3",
+"9606",
+"Galanin receptor type 3"
+]
+],
+"RefSeq_Protein:NP_003734": [
+[
+"Q15788",
+true,
+"NCOA1",
+"9606",
+"Nuclear receptor coactivator 1"
+]
+],
+"RefSeq_Protein:NP_003801": [
+[
+"P50591",
+true,
+"TNFSF10",
+"9606",
+"Tumor necrosis factor ligand superfamily member 10"
+],
+[
+"Q6IBA9",
+false,
+"TNFSF10",
+"9606",
+"Tumor necrosis factor ligand superfamily member"
+]
+],
+"RefSeq_Protein:NP_003812": [
+[
+"O43353",
+true,
+"RIPK2",
+"9606",
+"Receptor-interacting serine/threonine-protein kinase 2"
+],
+[
+"A0A0S2Z4Z8",
+false,
+"RIPK2",
+"9606",
+"Receptor-interacting serine/threonine-protein kinase 2"
+]
+],
+"RefSeq_Protein:NP_003813": [
+[
+"O00482",
+true,
+"NR5A2",
+"9606",
+"Nuclear receptor subfamily 5 group A member 2"
+],
+[
+"F1D8R9",
+false,
+"NR5A2",
+"9606",
+"Liver nuclear receptor homolog-1 variant 2"
+]
+],
+"RefSeq_Protein:NP_003833": [
+[
+"O14763",
+true,
+"TNFRSF10B",
+"9606",
+"Tumor necrosis factor receptor superfamily member 10B"
+]
+],
+"RefSeq_Protein:NP_003874": [
+[
+"O15379",
+true,
+"HDAC3",
+"9606",
+"Histone deacetylase 3"
+]
+],
+"RefSeq_Protein:NP_003896": [
+[
+"Q13564",
+true,
+"NAE1",
+"9606",
+"NEDD8-activating enzyme E1 regulatory subunit"
+]
+],
+"RefSeq_Protein:NP_003960": [
+[
+"P61081",
+true,
+"UBE2M",
+"9606",
+"NEDD8-conjugating enzyme Ubc12"
+],
+[
+"A0A024R4T4",
+false,
+"UBE2M",
+"9606",
+"NEDD8-conjugating enzyme UBC12"
+]
+],
+"RefSeq_Protein:NP_003986": [
+[
+"P20594",
+true,
+"NPR2",
+"9606",
+"Atrial natriuretic peptide receptor 2"
+]
+],
+"RefSeq_Protein:NP_003989": [
+[
+"P19838",
+true,
+"NFKB1",
+"9606",
+"Nuclear factor NF-kappa-B p105 subunit"
+]
+],
+"RefSeq_Protein:NP_004040": [
+[
+"Q16548",
+true,
+"BCL2A1",
+"9606",
+"Bcl-2-related protein A1"
+]
+],
+"RefSeq_Protein:NP_004070": [
+[
+"P25774",
+true,
+"CTSS",
+"9606",
+"Cathepsin S"
+]
+],
+"RefSeq_Protein:NP_004081": [
+[
+"P51452",
+true,
+"DUSP3",
+"9606",
+"Dual specificity protein phosphatase 3"
+]
+],
+"RefSeq_Protein:NP_004095": [
+[
+"P49327",
+true,
+"FASN",
+"9606",
+"Fatty acid synthase"
+]
+],
+"RefSeq_Protein:NP_004102": [
+[
+"P39748",
+true,
+"FEN1",
+"9606",
+"Flap endonuclease 1"
+],
+[
+"Q6FHX6",
+false,
+"FEN1",
+"9606",
+"Flap endonuclease 1"
+]
+],
+"RefSeq_Protein:NP_004128": [
+[
+"Q16558",
+true,
+"KCNMB1",
+"9606",
+"Calcium-activated potassium channel subunit beta-1"
+]
+],
+"RefSeq_Protein:NP_004196": [
+[
+"O75604",
+true,
+"USP2",
+"9606",
+"Ubiquitin carboxyl-terminal hydrolase 2"
+]
+],
+"RefSeq_Protein:NP_004242": [
+[
+"P51151",
+true,
+"RAB9A",
+"9606",
+"Ras-related protein Rab-9A"
+]
+],
+"RefSeq_Protein:NP_004283": [
+[
+"Q13671",
+true,
+"RIN1",
+"9606",
+"Ras and Rab interactor 1"
+],
+[
+"A0A0S2Z4U0",
+false,
+"RIN1",
+"9606",
+"Ras and Rab interactor 1"
+]
+],
+"RefSeq_Protein:NP_004324": [
+[
+"P15056",
+true,
+"BRAF",
+"9606",
+"Serine/threonine-protein kinase B-raf"
+]
+],
+"RefSeq_Protein:NP_004337": [
+[
+"P42574",
+true,
+"CASP3",
+"9606",
+"Caspase-3"
+]
+],
+"RefSeq_Protein:NP_004349": [
+[
+"P30305",
+true,
+"CDC25B",
+"9606",
+"M-phase inducer phosphatase 2"
+],
+[
+"B3KS38",
+false,
+"CDC25B",
+"9606",
+"M-phase inducer phosphatase"
+]
+],
+"RefSeq_Protein:NP_004358": [
+[
+"P51684",
+true,
+"CCR6",
+"9606",
+"C-C chemokine receptor type 6"
+]
+],
+"RefSeq_Protein:NP_004408": [
+[
+"P28562",
+true,
+"DUSP1",
+"9606",
+"Dual specificity protein phosphatase 1"
+],
+[
+"B4DU40",
+false,
+"",
+"9606",
+"Dual specificity protein phosphatase"
+]
+],
+"RefSeq_Protein:NP_004447": [
+[
+"Q15910",
+true,
+"EZH2",
+"9606",
+"Histone-lysine N-methyltransferase EZH2"
+]
+],
+"RefSeq_Protein:NP_004520": [
+[
+"P42568",
+true,
+"MLLT3",
+"9606",
+"Protein AF-9"
+],
+[
+"A0A0S2Z448",
+false,
+"MLLT3",
+"9606",
+"Myeloid/lymphoid or mixed-lineage leukemia translocated to 3 isoform 1"
+]
+],
+"RefSeq_Protein:NP_004570": [
+[
+"Q12851",
+true,
+"MAP4K2",
+"9606",
+"Mitogen-activated protein kinase kinase kinase kinase 2"
+]
+],
+"RefSeq_Protein:NP_004751": [
+[
+"Q9UEE5",
+true,
+"STK17A",
+"9606",
+"Serine/threonine-protein kinase 17A"
+]
+],
+"RefSeq_Protein:NP_004827": [
+[
+"Q9NZJ5",
+true,
+"EIF2AK3",
+"9606",
+"Eukaryotic translation initiation factor 2-alpha kinase 3"
+],
+[
+"B3KY45",
+false,
+"",
+"9606",
+"Eukaryotic translation initiation factor 2-alpha kinase 3"
+]
+],
+"RefSeq_Protein:NP_004841": [
+[
+"O75116",
+true,
+"ROCK2",
+"9606",
+"Rho-associated protein kinase 2"
+],
+[
+"A0A2P9DU05",
+false,
+"ROCK2",
+"9606",
+"Rho-associated protein kinase"
+],
+[
+"Q14DU5",
+false,
+"ROCK2",
+"9606",
+"ROCK-subfamily protein kinase"
+]
+],
+"RefSeq_Protein:NP_004942": [
+[
+"P32249",
+true,
+"GPR183",
+"9606",
+"G protein-coupled receptor 183"
+]
+],
+"RefSeq_Protein:NP_004944": [
+[
+"Q04637",
+true,
+"EIF4G1",
+"9606",
+"Eukaryotic translation initiation factor 4 gamma 1"
+]
+],
+"RefSeq_Protein:NP_004949": [
+[
+"P42345",
+true,
+"MTOR",
+"9606",
+"Serine/threonine-protein kinase mTOR"
+]
+],
+"RefSeq_Protein:NP_004950": [
+[
+"Q13285",
+true,
+"NR5A1",
+"9606",
+"Steroidogenic factor 1"
+],
+[
+"F1D8R8",
+false,
+"NR5A1",
+"9606",
+"Steroidogenic factor 1"
+]
+],
+"RefSeq_Protein:NP_004960": [
+[
+"P14735",
+true,
+"IDE",
+"9606",
+"Insulin-degrading enzyme"
+]
+],
+"RefSeq_Protein:NP_004986": [
+[
+"P50281",
+true,
+"MMP14",
+"9606",
+"Matrix metalloproteinase-14"
+]
+],
+"RefSeq_Protein:NP_004987": [
+[
+"P33527",
+true,
+"ABCC1",
+"9606",
+"ATP-binding cassette sub-family C member 1"
+]
+],
+"RefSeq_Protein:NP_005021": [
+[
+"P53350",
+true,
+"PLK1",
+"9606",
+"Serine/threonine-protein kinase PLK1"
+]
+],
+"RefSeq_Protein:NP_005148": [
+[
+"P00519",
+true,
+"ABL1",
+"9606",
+"Tyrosine-protein kinase ABL1"
+],
+[
+"Q59FK4",
+false,
+"",
+"9606",
+"Tyrosine-protein kinase"
+]
+],
+"RefSeq_Protein:NP_005149": [
+[
+"P42684",
+true,
+"ABL2",
+"9606",
+"Tyrosine-protein kinase ABL2"
+]
+],
+"RefSeq_Protein:NP_005152": [
+[
+"P35414",
+true,
+"APLNR",
+"9606",
+"Apelin receptor"
+],
+[
+"B2RDH3",
+false,
+"",
+"9606",
+"Apelin receptor"
+],
+[
+"B3KQN4",
+false,
+"",
+"9606",
+"Apelin receptor"
+]
+],
+"RefSeq_Protein:NP_005202": [
+[
+"P07333",
+true,
+"CSF1R",
+"9606",
+"Macrophage colony-stimulating factor 1 receptor"
+]
+],
+"RefSeq_Protein:NP_005217": [
+[
+"Q99500",
+true,
+"S1PR3",
+"9606",
+"Sphingosine 1-phosphate receptor 3"
+]
+],
+"RefSeq_Protein:NP_005219": [
+[
+"P00533",
+true,
+"EGFR",
+"9606",
+"Epidermal growth factor receptor"
+],
+[
+"F2YGG7",
+false,
+"",
+"9606",
+"Receptor protein-tyrosine kinase"
+],
+[
+"Q504U8",
+false,
+"EGFR",
+"9606",
+"Receptor protein-tyrosine kinase"
+]
+],
+"RefSeq_Protein:NP_005235": [
+[
+"O00167",
+true,
+"EYA2",
+"9606",
+"Protein phosphatase EYA2"
+]
+],
+"RefSeq_Protein:NP_005239": [
+[
+"P09769",
+true,
+"FGR",
+"9606",
+"Tyrosine-protein kinase Fgr"
+]
+],
+"RefSeq_Protein:NP_005246": [
+[
+"O14976",
+true,
+"GAK",
+"9606",
+"Cyclin-G-associated kinase"
+]
+],
+"RefSeq_Protein:NP_005253": [
+[
+"P55789",
+true,
+"GFER",
+"9606",
+"FAD-linked sulfhydryl oxidase ALR"
+]
+],
+"RefSeq_Protein:NP_005292": [
+[
+"Q9HC97",
+true,
+"GPR35",
+"9606",
+"G protein-coupled receptor 35"
+],
+[
+"A8K2J1",
+false,
+"",
+"9606",
+"cDNA FLJ77971"
+],
+[
+"B2RA17",
+false,
+"",
+"9606",
+"cDNA, FLJ94656, highly similar to Homo sapiens G protein-coupled receptor 35"
+]
+],
+"RefSeq_Protein:NP_005339": [
+[
+"P07900",
+true,
+"HSP90AA1",
+"9606",
+"Heat shock protein HSP 90-alpha"
+],
+[
+"K9JA46",
+false,
+"EL52",
+"9606",
+"Epididymis luminal secretory protein 52"
+]
+],
+"RefSeq_Protein:NP_005347": [
+[
+"P06239",
+true,
+"LCK",
+"9606",
+"Tyrosine-protein kinase Lck"
+],
+[
+"A0A0S2Z3Y8",
+false,
+"LCK",
+"9606",
+"Tyrosine-protein kinase"
+]
+],
+"RefSeq_Protein:NP_005424": [
+[
+"P07947",
+true,
+"YES1",
+"9606",
+"Tyrosine-protein kinase Yes"
+]
+],
+"RefSeq_Protein:NP_005604": [
+[
+"P49798",
+true,
+"RGS4",
+"9606",
+"Regulator of G protein signaling 4"
+]
+],
+"RefSeq_Protein:NP_005674": [
+[
+"Q9Y2T6",
+true,
+"GPR55",
+"9606",
+"G protein-coupled receptor 55"
+],
+[
+"A8K858",
+false,
+"GPR55",
+"9606",
+"G protein-coupled receptor 55"
+]
+],
+"RefSeq_Protein:NP_005680": [
+[
+"Q9NP58",
+true,
+"ABCB6",
+"9606",
+"ATP-binding cassette sub-family B member 6"
+]
+],
+"RefSeq_Protein:NP_005692": [
+[
+"O95149",
+true,
+"SNUPN",
+"9606",
+"Snurportin-1"
+]
+],
+"RefSeq_Protein:NP_005823": [
+[
+"Q9Y691",
+true,
+"KCNMB2",
+"9606",
+"Calcium-activated potassium channel subunit beta-2"
+],
+[
+"B7Z513",
+false,
+"",
+"9606",
+"Calcium-activated potassium channel subunit beta"
+]
+],
+"RefSeq_Protein:NP_005893": [
+[
+"P84022",
+true,
+"SMAD3",
+"9606",
+"SMAD family member 3"
+],
+[
+"Q9P0T0",
+false,
+"",
+"9606",
+"HSPC193"
+]
+],
+"RefSeq_Protein:NP_005903": [
+[
+"P32245",
+true,
+"MC4R",
+"9606",
+"Melanocortin receptor 4"
+]
+],
+"RefSeq_Protein:NP_005924": [
+[
+"Q03164",
+true,
+"KMT2A",
+"9606",
+"Histone-lysine N-methyltransferase 2A"
+]
+],
+"RefSeq_Protein:NP_006083": [
+[
+"Q9Y239",
+true,
+"NOD1",
+"9606",
+"Nucleotide-binding oligomerization domain-containing protein 1"
+],
+[
+"A0A024RA73",
+false,
+"NOD1",
+"9606",
+"Nucleotide-binding oligomerization domain-containing protein 1"
+]
+],
+"RefSeq_Protein:NP_006155": [
+[
+"Q16236",
+true,
+"NFE2L2",
+"9606",
+"Nuclear factor erythroid 2-related factor 2"
+]
+],
+"RefSeq_Protein:NP_006197": [
+[
+"P16234",
+true,
+"PDGFRA",
+"9606",
+"Platelet-derived growth factor receptor alpha"
+]
+],
+"RefSeq_Protein:NP_006212": [
+[
+"Q13526",
+true,
+"PIN1",
+"9606",
+"Peptidyl-prolyl cis-trans isomerase NIMA-interacting 1"
+]
+],
+"RefSeq_Protein:NP_006283": [
+[
+"Q99816",
+true,
+"TSG101",
+"9606",
+"Tumor susceptibility gene 101 protein"
+]
+],
+"RefSeq_Protein:NP_006316": [
+[
+"P62826",
+true,
+"RAN",
+"9606",
+"GTP-binding nuclear protein Ran"
+]
+],
+"RefSeq_Protein:NP_006333": [
+[
+"Q9Y6A5",
+true,
+"TACC3",
+"9606",
+"Transforming acidic coiled-coil-containing protein 3"
+]
+],
+"RefSeq_Protein:NP_006493": [
+[
+"Q9Y253",
+true,
+"POLH",
+"9606",
+"DNA polymerase eta"
+]
+],
+"RefSeq_Protein:NP_006531": [
+[
+"Q15596",
+true,
+"NCOA2",
+"9606",
+"Nuclear receptor coactivator 2"
+]
+],
+"RefSeq_Protein:NP_006555": [
+[
+"O00574",
+true,
+"CXCR6",
+"9606",
+"C-X-C chemokine receptor type 6"
+],
+[
+"A0N0N3",
+false,
+"CXCR6",
+"9606",
+"C-X-C chemokine receptor type 6"
+]
+],
+"RefSeq_Protein:NP_006588": [
+[
+"P11142",
+true,
+"HSPA8",
+"9606",
+"Heat shock cognate 71 kDa protein"
+],
+[
+"Q53HF2",
+false,
+"",
+"9606",
+"Heat shock 70kDa protein 8 isoform 2 variant"
+],
+[
+"V9HW22",
+false,
+"HEL-S-72p",
+"9606",
+"Heat shock cognate 71 kDa protein"
+]
+],
+"RefSeq_Protein:NP_006597": [
+[
+"O75884",
+true,
+"RBBP9",
+"9606",
+"Serine hydrolase RBBP9"
+]
+],
+"RefSeq_Protein:NP_006828": [
+[
+"Q92905",
+true,
+"COPS5",
+"9606",
+"COP9 signalosome complex subunit 5"
+],
+[
+"A0A024R7W9",
+false,
+"COPS5",
+"9606",
+"COP9 signalosome complex subunit 5"
+]
+],
+"RefSeq_Protein:NP_008837": [
+[
+"P54829",
+true,
+"PTPN5",
+"9606",
+"Tyrosine-protein phosphatase non-receptor type 5"
+],
+[
+"Q86TL3",
+false,
+"PTPN5",
+"9606",
+"protein-tyrosine-phosphatase"
+]
+],
+"RefSeq_Protein:NP_009126": [
+[
+"Q9UNA4",
+true,
+"POLI",
+"9606",
+"DNA polymerase iota"
+]
+],
+"RefSeq_Protein:NP_009330": [
+[
+"P42224",
+true,
+"STAT1",
+"9606",
+"Signal transducer and activator of transcription 1-alpha/beta"
+]
+],
+"RefSeq_Protein:NP_009905": [
+[
+"P25376",
+true,
+"AGP1",
+"559292",
+"General amino acid permease AGP1"
+]
+],
+"RefSeq_Protein:NP_014001": [
+[
+"Q03530",
+true,
+"RCE1",
+"559292",
+"CAAX prenyl protease 2"
+]
+],
+"RefSeq_Protein:NP_015090": [
+[
+"P32842",
+true,
+"VMA11",
+"559292",
+"V-type proton ATPase subunit c'"
+]
+],
+"RefSeq_Protein:NP_031863": [
+[
+"P35639",
+true,
+"Ddit3",
+"10090",
+"DNA damage-inducible transcript 3 protein"
+],
+[
+"Q3V405",
+false,
+"Ddit3",
+"10090",
+"DNA damage-inducible transcript 3 protein"
+]
+],
+"RefSeq_Protein:NP_031943": [
+[
+"P63073",
+true,
+"Eif4e",
+"10090",
+"Eukaryotic translation initiation factor 4E"
+],
+[
+"Q3TK95",
+false,
+"Eif4e",
+"10090",
+"Eukaryotic translation initiation factor 4E"
+],
+[
+"Q8C470",
+false,
+"Eif4e",
+"10090",
+"Eukaryotic translation initiation factor 4E"
+]
+],
+"RefSeq_Protein:NP_031962": [
+[
+"Q03137",
+true,
+"Epha4",
+"10090",
+"Ephrin type-A receptor 4"
+]
+],
+"RefSeq_Protein:NP_032062": [
+[
+"P13346",
+true,
+"Fosb",
+"10090",
+"Protein FosB"
+],
+[
+"A2RSD4",
+false,
+"Fosb",
+"10090",
+"FBJ osteosarcoma oncogene B"
+]
+],
+"RefSeq_Protein:NP_032392": [
+[
+"P04351",
+true,
+"Il2",
+"10090",
+"Interleukin-2"
+]
+],
+"RefSeq_Protein:NP_032426": [
+[
+"B7ZN92",
+false,
+"Itgal",
+"10090",
+"Integrin alpha-L"
+]
+],
+"RefSeq_Protein:NP_032451": [
+[
+"P35561",
+true,
+"Kcnj2",
+"10090",
+"Inward rectifier potassium channel 2"
+],
+[
+"Q543W5",
+false,
+"Kcnj2",
+"10090",
+"Inward rectifier potassium channel 2"
+]
+],
+"RefSeq_Protein:NP_032705": [
+[
+"A5D6Q2",
+false,
+"Ncoa3",
+"10090",
+"Nuclear receptor coactivator 3"
+],
+[
+"F6YF61",
+false,
+"Ncoa3",
+"10090",
+"Nuclear receptor coactivator"
+],
+[
+"Q05BA5",
+false,
+"Ncoa3",
+"10090",
+"Nuclear receptor coactivator"
+]
+],
+"RefSeq_Protein:NP_032899": [
+[
+"P06869",
+true,
+"Plau",
+"10090",
+"Urokinase-type plasminogen activator"
+],
+[
+"Q0VBA8",
+false,
+"Plau",
+"10090",
+"Urokinase-type plasminogen activator"
+]
+],
+"RefSeq_Protein:NP_032903": [
+[
+"P20918",
+true,
+"Plg",
+"10090",
+"Plasminogen [Cleaved into: Plasmin"
+],
+[
+"Q3V1T9",
+false,
+"Plg",
+"10090",
+"Plasminogen"
+]
+],
+"RefSeq_Protein:NP_033872": [
+[
+"Q07440",
+true,
+"Bcl2a1",
+"10090",
+"Bcl-2-related protein A1"
+]
+],
+"RefSeq_Protein:NP_035230": [
+[
+"P68181",
+true,
+"Prkacb",
+"10090",
+"cAMP-dependent protein kinase catalytic subunit beta"
+]
+],
+"RefSeq_Protein:NP_035243": [
+[
+"P35456",
+true,
+"Plaur",
+"10090",
+"Urokinase plasminogen activator surface receptor"
+],
+[
+"Q545X5",
+false,
+"Plaur",
+"10090",
+"Urokinase plasminogen activator surface receptor"
+]
+],
+"RefSeq_Protein:NP_035411": [
+[
+"P51450",
+true,
+"Rorc",
+"10090",
+"Nuclear receptor ROR-gamma"
+],
+[
+"A0A0R4J096",
+false,
+"Rorc",
+"10090",
+"RAR-related orphan receptor gamma"
+]
+],
+"RefSeq_Protein:NP_036257": [
+[
+"P08912",
+true,
+"CHRM5",
+"9606",
+"Muscarinic acetylcholine receptor M5"
+],
+[
+"Q8IVW0",
+false,
+"CHRM5",
+"9606",
+"Muscarinic acetylcholine receptor"
+]
+],
+"RefSeq_Protein:NP_036519": [
+[
+"Q9UM07",
+true,
+"PADI4",
+"9606",
+"Protein-arginine deiminase type-4"
+]
+],
+"RefSeq_Protein:NP_036543": [
+[
+"Q9Y2R2",
+true,
+"PTPN22",
+"9606",
+"Tyrosine-protein phosphatase non-receptor type 22"
+],
+[
+"A0A0A0MTE6",
+false,
+"PTPN22",
+"9606",
+"protein-tyrosine-phosphatase"
+]
+],
+"RefSeq_Protein:NP_036559": [
+[
+"Q9Y337",
+true,
+"KLK5",
+"9606",
+"Kallikrein-5"
+]
+],
+"RefSeq_Protein:NP_036611": [
+[
+"P61981",
+true,
+"YWHAG",
+"9606",
+"14-3-3 protein gamma"
+]
+],
+"RefSeq_Protein:NP_036923": [
+[
+"Q63470",
+true,
+"Dyrk1a",
+"10116",
+"Dual specificity tyrosine-phosphorylation-regulated kinase 1A"
+]
+],
+"RefSeq_Protein:NP_037409": [
+[
+"Q9H0H5",
+true,
+"RACGAP1",
+"9606",
+"Rac GTPase-activating protein 1"
+]
+],
+"RefSeq_Protein:NP_037457": [
+[
+"Q9Y4P1",
+true,
+"ATG4B",
+"9606",
+"Cysteine protease ATG4B"
+],
+[
+"B3KVU2",
+false,
+"",
+"9606",
+"Cysteine protease"
+]
+],
+"RefSeq_Protein:NP_038866": [
+[
+"Q61143",
+true,
+"Trpc6",
+"10090",
+"Short transient receptor potential channel 6"
+],
+[
+"Q3UZG1",
+false,
+"Trpc6",
+"10090",
+"Transient receptor ion channel domain-containing protein"
+]
+],
+"RefSeq_Protein:NP_041724": [
+[
+"P06935",
+true,
+"",
+"11082",
+"Genome polyprotein [Cleaved into: Peptide 2k; Capsid protein C"
+]
+],
+"RefSeq_Protein:NP_055320": [
+[
+"Q86W47",
+true,
+"KCNMB4",
+"9606",
+"Calcium-activated potassium channel subunit beta-4"
+]
+],
+"RefSeq_Protein:NP_055369": [],
+"RefSeq_Protein:NP_055606": [
+[
+"Q14680",
+true,
+"MELK",
+"9606",
+"Maternal embryonic leucine zipper kinase"
+]
+],
+"RefSeq_Protein:NP_055891": [
+[
+"Q9BWU1",
+true,
+"CDK19",
+"9606",
+"Cyclin-dependent kinase 19"
+]
+],
+"RefSeq_Protein:NP_056293": [
+[
+"Q9Y468",
+true,
+"L3MBTL1",
+"9606",
+"Lethal(3)malignant brain tumor-like protein 1"
+]
+],
+"RefSeq_Protein:NP_056953": [
+[
+"P37231",
+true,
+"PPARG",
+"9606",
+"Peroxisome proliferator-activated receptor gamma"
+]
+],
+"RefSeq_Protein:NP_056979": [
+[
+"O75496",
+true,
+"GMNN",
+"9606",
+"Geminin"
+]
+],
+"RefSeq_Protein:NP_057051": [
+[
+"Q9Y2R2",
+true,
+"PTPN22",
+"9606",
+"Tyrosine-protein phosphatase non-receptor type 22"
+],
+[
+"A0A0B4J1S7",
+false,
+"PTPN22",
+"9606",
+"protein-tyrosine-phosphatase"
+],
+[
+"B4DZW8",
+false,
+"",
+"9606",
+"protein-tyrosine-phosphatase"
+]
+],
+"RefSeq_Protein:NP_057062": [
+[
+"Q59H18",
+true,
+"TNNI3K",
+"9606",
+"Serine/threonine-protein kinase TNNI3K"
+]
+],
+"RefSeq_Protein:NP_057090": [
+[
+"Q8WTS1",
+true,
+"ABHD5",
+"9606",
+"1-acylglycerol-3-phosphate O-acyltransferase ABHD5"
+],
+[
+"A0A0S2Z5D6",
+false,
+"ABHD5",
+"9606",
+"1-acylglycerol-3-phosphate O-acyltransferase ABHD5"
+]
+],
+"RefSeq_Protein:NP_057231": [
+[
+"Q9Y570",
+true,
+"PPME1",
+"9606",
+"Protein phosphatase methylesterase 1"
+],
+[
+"A0A140VK39",
+false,
+"",
+"9606",
+"Protein phosphatase methylesterase 1"
+]
+],
+"RefSeq_Protein:NP_057302": [
+[
+"Q9UBT6",
+true,
+"POLK",
+"9606",
+"DNA polymerase kappa"
+]
+],
+"RefSeq_Protein:NP_057685": [],
+"RefSeq_Protein:NP_057698": [
+[
+"O95551",
+true,
+"TDP2",
+"9606",
+"Tyrosyl-DNA phosphodiesterase 2"
+],
+[
+"A0A384MDM5",
+false,
+"",
+"9606",
+"Tyrosyl-DNA phosphodiesterase 2"
+]
+],
+"RefSeq_Protein:NP_057851": [
+[
+"Q77YG0",
+false,
+"vif",
+"11676",
+"Virion infectivity factor"
+],
+[
+"P69720",
+true,
+"vif",
+"11678",
+"Virion infectivity factor"
+],
+[
+"P69722",
+true,
+"vif",
+"11679",
+"Virion infectivity factor"
+],
+[
+"P69721",
+true,
+"vif",
+"11686",
+"Virion infectivity factor"
+],
+[
+"P69723",
+true,
+"vif",
+"11706",
+"Virion infectivity factor"
+],
+[
+"A0A288CG30",
+false,
+"vif",
+"11706",
+"Virion infectivity factor"
+]
+],
+"RefSeq_Protein:NP_057852": [
+[
+"A0A288CFT1",
+false,
+"vpr",
+"11706",
+"Protein Vpr"
+]
+],
+"RefSeq_Protein:NP_057856": [
+[
+"P04578",
+true,
+"env",
+"11706",
+"Envelope glycoprotein gp160"
+]
+],
+"RefSeq_Protein:NP_058021": [
+[
+"Q61009",
+true,
+"Scarb1",
+"10090",
+"Scavenger receptor class B member 1"
+]
+],
+"RefSeq_Protein:NP_058733": [
+[
+"P25094",
+true,
+"Pmp22",
+"10116",
+"Peripheral myelin protein 22"
+]
+],
+"RefSeq_Protein:NP_059107": [
+[
+"Q16637",
+true,
+"SMN1; SMN2",
+"9606",
+"Survival motor neuron protein"
+]
+],
+"RefSeq_Protein:NP_059488": [
+[
+"P08684",
+true,
+"CYP3A4",
+"9606",
+"Cytochrome P450 3A4"
+],
+[
+"Q6GRK0",
+false,
+"CYP3A4",
+"9606",
+"Cytochrome P450 3A"
+]
+],
+"RefSeq_Protein:NP_059990": [
+[
+"Q99549",
+true,
+"MPHOSPH8",
+"9606",
+"M-phase phosphoprotein 8"
+]
+],
+"RefSeq_Protein:NP_061197": [
+[
+"Q8NER1",
+true,
+"TRPV1",
+"9606",
+"Transient receptor potential cation channel subfamily V member 1"
+]
+],
+"RefSeq_Protein:NP_063937": [
+[
+"P49840",
+true,
+"GSK3A",
+"9606",
+"Glycogen synthase kinase-3 alpha"
+]
+],
+"RefSeq_Protein:NP_065132": [
+[
+"Q9HD26",
+true,
+"GOPC",
+"9606",
+"Golgi-associated PDZ and coiled-coil motif-containing protein"
+]
+],
+"RefSeq_Protein:NP_065387": [
+[
+"P29322",
+true,
+"EPHA8",
+"9606",
+"Ephrin type-A receptor 8"
+]
+],
+"RefSeq_Protein:NP_065390": [
+[
+"P25963",
+true,
+"NFKBIA",
+"9606",
+"NF-kappa-B inhibitor alpha"
+]
+],
+"RefSeq_Protein:NP_065394": [
+[
+"Q9GZU1",
+true,
+"MCOLN1",
+"9606",
+"Mucolipin-1"
+]
+],
+"RefSeq_Protein:NP_065688": [
+[
+"Q9HCT0",
+true,
+"FGF22",
+"9606",
+"Fibroblast growth factor 22"
+]
+],
+"RefSeq_Protein:NP_065717": [
+[
+"Q9HAZ1",
+true,
+"CLK4",
+"9606",
+"Dual specificity protein kinase CLK4"
+]
+],
+"RefSeq_Protein:NP_066268": [
+[
+"P09471",
+true,
+"GNAO1",
+"9606",
+"Guanine nucleotide-binding protein G(o) subunit alpha"
+],
+[
+"B3KP89",
+false,
+"",
+"9606",
+"Guanine nucleotide-binding protein G(o) subunit alpha"
+],
+[
+"Q8N6I9",
+false,
+"GNAO1",
+"9606",
+"Guanine nucleotide-binding protein G(o) subunit alpha"
+]
+],
+"RefSeq_Protein:NP_066285": [
+[
+"P24468",
+true,
+"NR2F2",
+"9606",
+"COUP transcription factor 2"
+],
+[
+"F1D8R0",
+false,
+"NR2F2",
+"9606",
+"Ovalbumin upstream promoter-transcription factor II variant 1"
+]
+],
+"RefSeq_Protein:NP_066368": [
+[
+"Q9NR56",
+true,
+"MBNL1",
+"9606",
+"Muscleblind-like protein 1"
+]
+],
+"RefSeq_Protein:NP_066564": [
+[
+"Q92830",
+true,
+"KAT2A",
+"9606",
+"Histone acetyltransferase KAT2A"
+]
+],
+"RefSeq_Protein:NP_066921": [
+[
+"O95180",
+true,
+"CACNA1H",
+"9606",
+"Voltage-dependent T-type calcium channel subunit alpha-1H"
+],
+[
+"B3KQH9",
+false,
+"",
+"9606",
+"cDNA FLJ90484 fis, clone NT2RP3003000, highly similar to Voltage-dependent T-type calcium channel subunit alpha-1H"
+]
+],
+"RefSeq_Protein:NP_067021": [
+[
+"Q9GZU7",
+true,
+"CTDSP1",
+"9606",
+"Carboxy-terminal domain RNA polymerase II polypeptide A small phosphatase 1"
+]
+],
+"RefSeq_Protein:NP_067647": [
+[
+"Q9HBX9",
+true,
+"RXFP1",
+"9606",
+"Relaxin receptor 1"
+]
+],
+"RefSeq_Protein:NP_068587": [
+[
+"Q9GZV3",
+true,
+"SLC5A7",
+"9606",
+"High affinity choline transporter 1"
+]
+],
+"RefSeq_Protein:NP_068594": [
+[
+"Q9HC16",
+true,
+"APOBEC3G",
+"9606",
+"DNA dC->dU-editing enzyme APOBEC-3G"
+]
+],
+"RefSeq_Protein:NP_068810": [
+[
+"Q04206",
+true,
+"RELA",
+"9606",
+"Transcription factor p65"
+]
+],
+"RefSeq_Protein:NP_071445": [
+[
+"Q9HC29",
+true,
+"NOD2",
+"9606",
+"Nucleotide-binding oligomerization domain-containing protein 2"
+]
+],
+"RefSeq_Protein:NP_074036": [
+[
+"Q13951",
+true,
+"CBFB",
+"9606",
+"Core-binding factor subunit beta"
+]
+],
+"RefSeq_Protein:NP_076869": [
+[
+"Q9BQB6",
+true,
+"VKORC1",
+"9606",
+"Vitamin K epoxide reductase complex subunit 1"
+],
+[
+"A0A0S2Z6I4",
+false,
+"VKORC1",
+"9606",
+"vitamin-K-epoxide reductase"
+]
+],
+"RefSeq_Protein:NP_079406": [
+[
+"Q2TB90",
+true,
+"HKDC1",
+"9606",
+"Hexokinase HKDC1"
+],
+[
+"B3KT70",
+false,
+"",
+"9606",
+"hexokinase"
+]
+],
+"RefSeq_Protein:NP_112168": [
+[
+"Q9BYT3",
+true,
+"STK33",
+"9606",
+"Serine/threonine-protein kinase 33"
+]
+],
+"RefSeq_Protein:NP_127497": [
+[
+"Q9C000",
+true,
+"NLRP1",
+"9606",
+"NACHT, LRR and PYD domains-containing protein 1"
+]
+],
+"RefSeq_Protein:NP_150634": [
+[
+"P29466",
+true,
+"CASP1",
+"9606",
+"Caspase-1"
+]
+],
+"RefSeq_Protein:NP_207880": [],
+"RefSeq_Protein:NP_208344": [],
+"RefSeq_Protein:NP_214877": [
+[
+"P9WQA3",
+true,
+"fba",
+"83332",
+"Fructose-bisphosphate aldolase"
+]
+],
+"RefSeq_Protein:NP_215062": [
+[
+"P9WNP5",
+true,
+"menB",
+"83332",
+"1,4-dihydroxy-2-naphthoyl-CoA synthase"
+]
+],
+"RefSeq_Protein:NP_215534": [
+[
+"P9WMN3",
+true,
+"glmU",
+"83332",
+"Bifunctional protein GlmU [Includes: UDP-N-acetylglucosamine pyrophosphorylase"
+]
+],
+"RefSeq_Protein:NP_217253": [
+[
+"P9WHJ3",
+true,
+"recA",
+"83332",
+"Protein RecA"
+]
+],
+"RefSeq_Protein:NP_217783": [
+[
+"P9WH09",
+true,
+"rmlD",
+"83332",
+"dTDP-4-dehydrorhamnose reductase"
+]
+],
+"RefSeq_Protein:NP_217982": [
+[
+"P9WH11",
+true,
+"rmlC",
+"83332",
+"dTDP-4-dehydrorhamnose 3,5-epimerase"
+]
+],
+"RefSeq_Protein:NP_218188": [
+[
+"P9WHR9",
+true,
+"",
+"83332",
+"Serine protease Rv3671c"
+]
+],
+"RefSeq_Protein:NP_218326": [
+[
+"P9WIQ1",
+true,
+"glf",
+"83332",
+"UDP-galactopyranose mutase"
+]
+],
+"RefSeq_Protein:NP_269944": [],
+"RefSeq_Protein:NP_371243": [],
+"RefSeq_Protein:NP_374707": [],
+"RefSeq_Protein:NP_387512": [
+[
+"P35462",
+true,
+"DRD3",
+"9606",
+"Dopamine receptor D3"
+],
+[
+"A8K8E4",
+false,
+"",
+"9606",
+"Dopamine receptor D3"
+],
+[
+"E9PCM4",
+false,
+"DRD3",
+"9606",
+"Dopamine receptor D3"
+]
+],
+"RefSeq_Protein:NP_414973": [
+[
+"P0A9M0",
+true,
+"lon",
+"83333",
+"Lon protease"
+]
+],
+"RefSeq_Protein:NP_417104": [
+[
+"P09372",
+true,
+"grpE",
+"83333",
+"Protein GrpE"
+]
+],
+"RefSeq_Protein:NP_417262": [
+[
+"P0AE70",
+true,
+"mazF",
+"83333",
+"Endoribonuclease toxin MazF"
+]
+],
+"RefSeq_Protein:NP_417296": [
+[
+"P04993",
+true,
+"recD",
+"83333",
+"RecBCD enzyme subunit RecD"
+]
+],
+"RefSeq_Protein:NP_417297": [
+[
+"P08394",
+true,
+"recB",
+"83333",
+"RecBCD enzyme subunit RecB"
+]
+],
+"RefSeq_Protein:NP_417299": [
+[
+"P07648",
+true,
+"recC",
+"83333",
+"RecBCD enzyme subunit RecC"
+]
+],
+"RefSeq_Protein:NP_418280": [
+[
+"P69428",
+true,
+"tatA",
+"83333",
+"Sec-independent protein translocase protein TatA"
+]
+],
+"RefSeq_Protein:NP_446335": [
+[
+"Q64346",
+true,
+"Dusp6",
+"10116",
+"Dual specificity protein phosphatase 6"
+]
+],
+"RefSeq_Protein:NP_492143": [
+[
+"Q17339",
+true,
+"gld-1",
+"6239",
+"Female germline-specific tumor suppressor gld-1"
+]
+],
+"RefSeq_Protein:NP_542155": [
+[
+"P35236",
+true,
+"PTPN7",
+"9606",
+"Tyrosine-protein phosphatase non-receptor type 7"
+]
+],
+"RefSeq_Protein:NP_542158": [
+[
+"P23219",
+true,
+"PTGS1",
+"9606",
+"Prostaglandin G/H synthase 1"
+]
+],
+"RefSeq_Protein:NP_542951": [
+[
+"P08482",
+true,
+"Chrm1",
+"10116",
+"Muscarinic acetylcholine receptor M1"
+]
+],
+"RefSeq_Protein:NP_579856": [
+[
+"O88943",
+true,
+"Kcnq2",
+"10116",
+"Potassium voltage-gated channel subfamily KQT member 2"
+]
+],
+"RefSeq_Protein:NP_598230": [
+[
+"Q6IN02",
+true,
+"Ppp1r15a",
+"10116",
+"Protein phosphatase 1 regulatory subunit 15A"
+]
+],
+"RefSeq_Protein:NP_598407": [
+[
+"Q9NYL2",
+true,
+"MAP3K20",
+"9606",
+"Mitogen-activated protein kinase kinase kinase 20"
+]
+],
+"RefSeq_Protein:NP_598837": [
+[
+"Q8VD66",
+true,
+"Abhd4",
+"10090",
+"(Lyso)-N-acylphosphatidylethanolamine lipase"
+],
+[
+"Q3U7M5",
+false,
+"Abhd4",
+"10090",
+"(Lyso)-N-acylphosphatidylethanolamine lipase"
+]
+],
+"RefSeq_Protein:NP_602296": [
+[
+"P43351",
+true,
+"RAD52",
+"9606",
+"DNA repair protein RAD52 homolog"
+],
+[
+"Q5DR82",
+false,
+"RAD52",
+"9606",
+"DNA repair protein RAD52 homolog"
+]
+],
+"RefSeq_Protein:NP_612200": [
+[
+"Q96RJ0",
+true,
+"TAAR1",
+"9606",
+"Trace amine-associated receptor 1"
+]
+],
+"RefSeq_Protein:NP_619527": [
+[
+"O43521",
+true,
+"BCL2L11",
+"9606",
+"Bcl-2-like protein 11"
+]
+],
+"RefSeq_Protein:NP_631918": [
+[
+"Q8NCG7",
+true,
+"DAGLB",
+"9606",
+"Diacylglycerol lipase-beta"
+]
+],
+"RefSeq_Protein:NP_644806": [
+[
+"P49862",
+true,
+"KLK7",
+"9606",
+"Kallikrein-7"
+]
+],
+"RefSeq_Protein:NP_652928": [],
+"RefSeq_Protein:NP_659558": [
+[
+"Q62848",
+true,
+"Arfgap1",
+"10116",
+"ADP-ribosylation factor GTPase-activating protein 1"
+]
+],
+"RefSeq_Protein:NP_660205": [
+[
+"Q96LD8",
+true,
+"SENP8",
+"9606",
+"Sentrin-specific protease 8"
+],
+[
+"A8K8D3",
+false,
+"",
+"9606",
+"Sentrin-specific protease 8"
+]
+],
+"RefSeq_Protein:NP_660341": [
+[
+"Q8IUX4",
+true,
+"APOBEC3F",
+"9606",
+"DNA dC->dU-editing enzyme APOBEC-3F"
+]
+],
+"RefSeq_Protein:NP_663745": [
+[
+"P31941",
+true,
+"APOBEC3A",
+"9606",
+"DNA dC->dU-editing enzyme APOBEC-3A"
+],
+[
+"A0A0K0MJ49",
+false,
+"APOBEC3A",
+"9606",
+"single-stranded DNA cytosine deaminase"
+]
+],
+"RefSeq_Protein:NP_666018": [
+[
+"Q8N695",
+true,
+"SLC5A8",
+"9606",
+"Sodium-coupled monocarboxylate transporter 1"
+]
+],
+"RefSeq_Protein:NP_694592": [
+[
+"P06241",
+true,
+"FYN",
+"9606",
+"Tyrosine-protein kinase Fyn"
+]
+],
+"RefSeq_Protein:NP_694881": [
+[
+"P11142",
+true,
+"HSPA8",
+"9606",
+"Heat shock cognate 71 kDa protein"
+],
+[
+"Q53HF2",
+false,
+"",
+"9606",
+"Heat shock 70kDa protein 8 isoform 2 variant"
+]
+],
+"RefSeq_Protein:NP_733822": [
+[
+"P02545",
+true,
+"LMNA",
+"9606",
+"Prelamin-A/C [Cleaved into: Lamin-A/C"
+]
+],
+"RefSeq_Protein:NP_741406": [
+[
+"P34707",
+true,
+"skn-1",
+"6239",
+"Protein skinhead-1 [Cleaved into: Transcription factor skn-1]"
+]
+],
+"RefSeq_Protein:NP_766400": [
+[
+"P35363",
+true,
+"Htr2a",
+"10090",
+"5-hydroxytryptamine receptor 2A"
+],
+[
+"Q543D4",
+false,
+"Htr2a",
+"10090",
+"5-hydroxytryptamine receptor 2A"
+]
+],
+"RefSeq_Protein:NP_775180": [
+[
+"P22736",
+true,
+"NR4A1",
+"9606",
+"Nuclear receptor subfamily 4immunitygroup A member 1"
+]
+],
+"RefSeq_Protein:NP_776412": [],
+"RefSeq_Protein:NP_777239": [
+[
+"P63103",
+true,
+"YWHAZ",
+"9913",
+"14-3-3 protein zeta/delta"
+]
+],
+"RefSeq_Protein:NP_783699": [],
+"RefSeq_Protein:NP_821133": [
+[
+"P07437",
+true,
+"TUBB",
+"9606",
+"Tubulin beta chain"
+],
+[
+"Q5SU16",
+false,
+"TUBB",
+"9606",
+"Tubulin beta chain"
+]
+],
+"RefSeq_Protein:NP_828849": [
+[
+"P0C6X7",
+true,
+"rep",
+"694009",
+"Replicase polyprotein 1ab"
+],
+[
+"A7J8L2",
+false,
+"PP1ab",
+"694009",
+"Replicase polyprotein 1ab"
+]
+],
+"RefSeq_Protein:NP_848757": [
+[
+"Q8BHY3",
+true,
+"Ano1",
+"10090",
+"Anoctamin-1"
+],
+[
+"A0A0A0MQF2",
+false,
+"Ano1",
+"10090",
+"Anoctamin"
+]
+],
+"RefSeq_Protein:NP_852610": [
+[
+"Q9H492",
+true,
+"MAP1LC3A",
+"9606",
+"Microtubule-associated protein 1 light chain 3 alpha"
+]
+],
+"RefSeq_Protein:NP_858045": [
+[
+"Q9Y6Q9",
+true,
+"NCOA3",
+"9606",
+"Nuclear receptor coactivator 3"
+]
+],
+"RefSeq_Protein:NP_872270": [
+[
+"P14618",
+true,
+"PKM",
+"9606",
+"Pyruvate kinase PKM"
+]
+],
+"RefSeq_Protein:NP_899192": [
+[
+"A0A8N7UZV9",
+false,
+"trpn1",
+"7955",
+"Transient receptor potential cation channel, subfamily N, member 1"
+],
+[
+"Q7T1G6",
+false,
+"trpn1",
+"7955",
+"Ion channel NompC"
+]
+],
+"RefSeq_Protein:NP_937802": [
+[
+"O75030",
+true,
+"MITF",
+"9606",
+"Microphthalmia-associated transcription factor"
+]
+],
+"RefSeq_Protein:NP_976226": [
+[
+"Q99759",
+true,
+"MAP3K3",
+"9606",
+"Mitogen-activated protein kinase kinase kinase 3"
+]
+],
+"RefSeq_Protein:NP_987096": [
+[
+"Q14145",
+true,
+"KEAP1",
+"9606",
+"Kelch-like ECH-associated protein 1"
+]
+],
+"RefSeq_Protein:NP_988635": [],
+"RefSeq_Protein:NP_997055": [
+[
+"Q6W5P4",
+true,
+"NPSR1",
+"9606",
+"Neuropeptide S receptor"
+]
+],
+"RefSeq_Protein:NP_997461": [
+[
+"P22694",
+true,
+"PRKACB",
+"9606",
+"cAMP-dependent protein kinase catalytic subunit beta"
+]
+],
+"RefSeq_Protein:WP_006493245": [
+[
+"A0A108LIV5",
+false,
+"",
+"101571",
+"LuxR family transcriptional regulator"
+],
+[
+"A0A132EAP5",
+false,
+"tmoT",
+"1207504",
+"Response regulator protein TmoT"
+],
+[
+"A0ACD7GAQ2",
+false,
+"",
+"1449978",
+"Bacterial regulatory s, luxR family protein"
+],
+[
+"A0A119NGX4",
+false,
+"",
+"1503055",
+"LuxR family transcriptional regulator"
+],
+[
+"A0A6P2N6C6",
+false,
+"",
+"1506587",
+"LuxR family transcriptional regulator"
+],
+[
+"A0A892I367",
+false,
+"fixJ",
+"152500",
+"Oxygen response regulator transcription factor FixJ"
+],
+[
+"A0A106E3L7",
+false,
+"fixJ",
+"179879",
+"Oxygen response regulator transcription factor FixJ"
+],
+[
+"A0A365QS05",
+false,
+"",
+"2234132",
+"DNA-binding response regulator"
+],
+[
+"A0ABV2CI91",
+false,
+"fixJ",
+"2843302",
+"Oxygen response regulator transcription factor FixJ"
+],
+[
+"A0ABW7L1E4",
+false,
+"fixJ",
+"2843303",
+"Oxygen response regulator transcription factor FixJ"
+],
+[
+"A0A095FFG9",
+false,
+"",
+"292",
+"DNA-binding response regulator"
+],
+[
+"A0ABT8NS75",
+false,
+"fixJ",
+"2978683",
+"Oxygen response regulator transcription factor FixJ"
+],
+[
+"A0ABU5WJ64",
+false,
+"fixJ",
+"3090833",
+"Oxygen response regulator transcription factor FixJ"
+],
+[
+"A0ABU9WQG1",
+false,
+"fixJ",
+"3143496",
+"Oxygen response regulator transcription factor FixJ"
+],
+[
+"Q0BDP1",
+false,
+"",
+"339670",
+"Two component transcriptional regulator, LuxR family"
+],
+[
+"Q39ES7",
+false,
+"",
+"482957",
+"Two component transcriptional regulator, LuxR family"
+],
+[
+"A0A1B4NT18",
+false,
+"",
+"488446",
+"Response regulator transcription factor"
+],
+[
+"A0A0G3YT12",
+false,
+"fixJ",
+"488447",
+"Oxygen response regulator transcription factor FixJ"
+],
+[
+"A0ABT8PAF9",
+false,
+"fixJ",
+"488729",
+"Oxygen response regulator transcription factor FixJ"
+],
+[
+"A0A9Q9SLV4",
+false,
+"fixJ",
+"488730",
+"Oxygen response regulator transcription factor FixJ"
+],
+[
+"A0A8A8CYR5",
+false,
+"fixJ",
+"488731",
+"Oxygen response regulator transcription factor FixJ"
+],
+[
+"A0A1B4BTF9",
+false,
+"",
+"488732",
+"LuxR family transcriptional regulator"
+],
+[
+"A0A087NP73",
+false,
+"fixJ",
+"60550",
+"Oxygen response regulator transcription factor FixJ"
+],
+[
+"A0A1D7Z8C5",
+false,
+"fixJ_1",
+"95485",
+"Transcriptional regulatory protein fixJ,response regulator FixJ,Response regulator,nitrogen regulation protein NR(I),Response regulator receiver domain"
+],
+[
+"A0A071MCH6",
+false,
+"styR",
+"95486",
+"Response regulator"
+]
+],
+"RefSeq_Protein:WP_045552426": [
+[
+"A0A892I6L9",
+false,
+"fixL",
+"152500",
+"histidine kinase"
+]
+],
+"RefSeq_Protein:XP_001218773": [
+[
+"Q4GZG4",
+false,
+"PGKC",
+"185431",
+"Phosphoglycerate kinase"
+]
+],
+"RefSeq_Protein:XP_001348533": [
+[
+"Q8IL88",
+false,
+"",
+"36329",
+"HSP40, subfamily A"
+]
+],
+"RefSeq_Protein:XP_001348591": [],
+"RefSeq_Protein:XP_001348613": [
+[
+"Q8IL11",
+true,
+"LAP",
+"36329",
+"Leucine aminopeptidase"
+]
+],
+"RefSeq_Protein:XP_001349846": [
+[
+"O96935",
+true,
+"M1AAP",
+"36329",
+"Aminopeptidase N"
+]
+],
+"RefSeq_Protein:XP_001687258": [
+[
+"Q4Q090",
+false,
+"PGAM",
+"5664",
+"phosphoglycerate mutase"
+]
+],
+"RefSeq_Protein:XP_711691": [
+[
+"A0A1D8PT39",
+false,
+"VPS75",
+"237561",
+"Vacuolar protein sorting-associated protein 75"
+]
+],
+"RefSeq_Protein:XP_717710": [],
+"RefSeq_Protein:XP_718648": [
+[
+"Q5AAJ8",
+true,
+"RTT109",
+"237561",
+"Histone acetyltransferase RTT109"
+]
+],
+"RefSeq_Protein:XP_822407": [
+[
+"Q38C91",
+false,
+"",
+"185431",
+"methionine--tRNA ligase"
+]
+],
+"RefSeq_Protein:XP_843920": [
+[
+"D6XDN4",
+false,
+"pfk",
+"185431",
+"ATP-dependent 6-phosphofructokinase"
+]
+],
+"RefSeq_Protein:YP_001085402": [],
+"RefSeq_Protein:YP_001087135": [],
+"RefSeq_Protein:YP_001129431": [
+[
+"Q9QR71",
+true,
+"LANA1",
+"868565",
+"Protein LANA1"
+]
+],
+"RefSeq_Protein:YP_001129466": [
+[
+"Q1HVG2",
+true,
+"",
+"82830",
+"Glycoprotein 42"
+]
+],
+"RefSeq_Protein:YP_001253342": [],
+"RefSeq_Protein:YP_001331689": [],
+"RefSeq_Protein:YP_002440506": [],
+"RefSeq_Protein:YP_003708382": [
+[
+"P03070",
+true,
+"",
+"1891767",
+"Large T antigen"
+],
+[
+"Q9DH70",
+false,
+"",
+"1891767",
+"Large T antigen"
+]
+],
+"RefSeq_Protein:YP_016573": [],
+"RefSeq_Protein:YP_325663": [],
+"RefSeq_Protein:YP_815859": [],
+"RefSeq_Protein:ZP_02619427": [],
+"class:A0A0H2WCK4": "",
+"class:A0A0H2ZN59": "",
+"class:A0A0H2ZR70": "",
+"class:A0A108LIV5": "",
+"class:A0A1D8PT39": "Unclassified protein",
+"class:A0A288CFT1": "",
+"class:A0A2S9PM60": "Enzyme > Isomerase",
+"class:A0A892I6L9": "",
+"class:A0A8N7UZV9": "",
+"class:A0A9J7HW55": "",
+"class:A3EZJ3": "Enzyme > Protease > Serine protease",
+"class:A5D6Q2": "",
+"class:A8B2U2": "Enzyme > Lyase",
+"class:B1PRL2": "",
+"class:B2RXH2": "Epigenetic regulator > Eraser > Lysine demethylase > Jumonji domain-containing",
+"class:B6ZGS2": "",
+"class:B6ZGT0": "",
+"class:B7ZN92": "",
+"class:C1ID54": "",
+"class:C3W611": "",
+"class:C7C422": "Enzyme > Hydrolase",
+"class:D6XDN4": "",
+"class:E5KQF6": "",
+"class:E5LC01": "",
+"class:F1D8Q5": "",
+"class:F1DAL1": "",
+"class:F1DAL3": "",
+"class:F1DAL4": "",
+"class:F1LQ07": "",
+"class:F8VPQ6": "",
+"class:G4XH65": "",
+"class:G5EFF5": "",
+"class:K7PPA8": "",
+"class:O00167": "Enzyme",
+"class:O00255": "Unclassified protein",
+"class:O00482": "Transcription factor > Nuclear receptor > Nuclear hormone receptor subfamily 5 > Nuclear hormone receptor subfamily 5 group A > Nuclear hormone receptor subfamily 5 group A member 2",
+"class:O00574": "Membrane receptor > Family A G protein-coupled receptor > Peptide receptor (family A GPCR) > Chemokine receptor > CXC chemokine receptor",
+"class:O14649": "Ion channel > Voltage-gated ion channel > Potassium channels > Two-pore domain potassium channel",
+"class:O14656": "",
+"class:O14672": "Enzyme > Protease > Metallo protease > Metallo protease MAM clan > Metallo protease M12B subfamily",
+"class:O14727": "Unclassified protein",
+"class:O14763": "Membrane receptor",
+"class:O14786": "Secreted protein | Membrane receptor",
+"class:O14924": "Enzyme",
+"class:O15118": "Transporter",
+"class:O15151": "Unclassified protein",
+"class:O15296": "Enzyme > Oxidoreductase",
+"class:O15297": "Enzyme > Phosphatase > Protein Phosphatase > Serine/threonine protein phosphatase",
+"class:O15379": "Epigenetic regulator > Eraser > Histone deacetylase > HDAC class I",
+"class:O15455": "Membrane receptor > Toll-like and Il-1 receptors",
+"class:O15492": "Enzyme",
+"class:O35430": "",
+"class:O43392": "",
+"class:O43521": "Ion channel > Other ion channel > Miscellaneous ion channel > Bcl-2 family",
+"class:O43603": "Membrane receptor > Family A G protein-coupled receptor > Peptide receptor (family A GPCR) > Short peptide receptor (family A GPCR) > Galanin receptor",
+"class:O43613": "Membrane receptor > Family A G protein-coupled receptor > Peptide receptor (family A GPCR) > Short peptide receptor (family A GPCR) > Orexin receptor",
+"class:O60240": "Other cytosolic protein",
+"class:O60260": "",
+"class:O60462": "Unclassified protein",
+"class:O60503": "Enzyme > Lyase",
+"class:O60755": "Membrane receptor > Family A G protein-coupled receptor > Peptide receptor (family A GPCR) > Short peptide receptor (family A GPCR) > Galanin receptor",
+"class:O75030": "Transcription factor",
+"class:O75388": "Membrane receptor > Family A G protein-coupled receptor",
+"class:O75475": "Epigenetic regulator > Reader > Methyl-lysine/arginine binding protein > PWWP domain",
+"class:O75496": "Unclassified protein",
+"class:O75604": "Enzyme > Protease > Cysteine protease > Cysteine protease CA clan > Cysteine protease C19 family",
+"class:O75874": "Enzyme > Oxidoreductase",
+"class:O75884": "Enzyme > Hydrolase",
+"class:O86157": "Unclassified protein",
+"class:O88943": "Ion channel > Voltage-gated ion channel > Potassium channels > Voltage-gated potassium channel",
+"class:O89049": "Enzyme > Oxidoreductase",
+"class:O94782": "Enzyme > Protease > Cysteine protease > Cysteine protease CA clan > Cysteine protease C19 family",
+"class:O94925": "Enzyme > Hydrolase",
+"class:O95149": "Unclassified protein",
+"class:O95180": "Ion channel > Voltage-gated ion channel > Voltage-gated calcium channel",
+"class:O95398": "Unclassified protein",
+"class:O95461": "Enzyme > Transferase",
+"class:O95551": "Enzyme > Phosphodiesterase",
+"class:O95977": "Membrane receptor > Family A G protein-coupled receptor > Small molecule receptor (family A GPCR) > Lipid-like ligand receptor (family A GPCR) > EDG receptor",
+"class:O96028": "Epigenetic regulator > Writer > Protein methyltransferase > SET domain",
+"class:O96935": "Enzyme > Protease > Metallo protease > Metallo protease MAE clan > Metallo protease M1 family",
+"class:O97161": "Enzyme > Oxidoreductase",
+"class:P00352": "Enzyme > Oxidoreductase",
+"class:P00514": "Unclassified protein",
+"class:P00748": "Enzyme > Protease > Serine protease > Serine protease PA clan > Serine protease S1A subfamily",
+"class:P00784": "Enzyme > Protease > Cysteine protease > Cysteine protease CA clan > Cysteine protease C1A family",
+"class:P01116": "Enzyme > Hydrolase",
+"class:P01308": "Secreted protein",
+"class:P01574": "Secreted protein",
+"class:P01579": "Secreted protein",
+"class:P02545": "Structural protein | Other nuclear protein",
+"class:P02791": "Unclassified protein",
+"class:P03070": "Enzyme",
+"class:P03211": "Unclassified protein",
+"class:P03230": "Unclassified protein",
+"class:P03300": "Enzyme > Protease > Cysteine protease > Cysteine protease PAC clan > Cysteine protease C3A subfamily",
+"class:P03308": "",
+"class:P03951": "Enzyme > Protease > Serine protease > Serine protease PA clan > Serine protease S1A subfamily",
+"class:P04062": "Enzyme",
+"class:P04141": "Secreted protein",
+"class:P04156": "Surface antigen",
+"class:P04351": "Secreted protein",
+"class:P04578": "Surface antigen",
+"class:P04585": "Enzyme > Transferase",
+"class:P04637": "Transcription factor",
+"class:P04792": "Other cytosolic protein",
+"class:P04993": "Enzyme",
+"class:P05067": "Membrane receptor",
+"class:P05186": "Enzyme > Phosphatase",
+"class:P05231": "Secreted protein",
+"class:P06280": "Enzyme > Hydrolase",
+"class:P06746": "Enzyme",
+"class:P06856": "Enzyme",
+"class:P06869": "Enzyme > Protease > Serine protease > Serine protease PA clan > Serine protease S1A subfamily",
+"class:P06935": "Enzyme",
+"class:P07203": "Enzyme > Oxidoreductase",
+"class:P07237": "Enzyme > Isomerase",
+"class:P07437": "Structural protein",
+"class:P07648": "Enzyme",
+"class:P07711": "Enzyme > Protease > Cysteine protease > Cysteine protease CA clan > Cysteine protease C1A family",
+"class:P07858": "Enzyme > Protease > Cysteine protease > Cysteine protease CA clan > Cysteine protease C1A family",
+"class:P07900": "Other cytosolic protein",
+"class:P07954": "Enzyme > Lyase",
+"class:P08238": "Other cytosolic protein",
+"class:P08394": "Enzyme",
+"class:P08482": "Membrane receptor > Family A G protein-coupled receptor > Small molecule receptor (family A GPCR) > Monoamine receptor > Acetylcholine receptor",
+"class:P08679": "Enzyme > Transferase",
+"class:P08753": "",
+"class:P09372": "Unclassified protein",
+"class:P09471": "Other membrane protein",
+"class:P09871": "Enzyme > Protease > Serine protease > Serine protease PA clan > Serine protease S1A subfamily",
+"class:P09874": "Enzyme > Transferase",
+"class:P09923": "Enzyme > Phosphatase",
+"class:P09992": "",
+"class:P0A8V2": "Enzyme > Transferase",
+"class:P0A9M0": "",
+"class:P0AE70": "Enzyme",
+"class:P0AF67": "Unclassified protein",
+"class:P0C6X7": "Enzyme",
+"class:P0CX83": "",
+"class:P0DMV8": "Other cytosolic protein",
+"class:P10071": "",
+"class:P10147": "",
+"class:P10253": "Enzyme > Hydrolase",
+"class:P10415": "Ion channel > Other ion channel > Miscellaneous ion channel > Bcl-2 family",
+"class:P10636": "Other cytosolic protein",
+"class:P10828": "Transcription factor > Nuclear receptor > Nuclear hormone receptor subfamily 1 > Nuclear hormone receptor subfamily 1 group A > Nuclear hormone receptor subfamily 1 group A member 2",
+"class:P11086": "Enzyme > Transferase",
+"class:P11142": "Other cytosolic protein",
+"class:P11308": "Transcription factor",
+"class:P11473": "Transcription factor > Nuclear receptor > Nuclear hormone receptor subfamily 1 > Nuclear hormone receptor subfamily 1 group I > Nuclear hormone receptor subfamily 1 group I member 1",
+"class:P11940": "Unclassified protein",
+"class:P12104": "Auxiliary transport protein > Fatty acid binding protein family",
+"class:P13236": "",
+"class:P13267": "Enzyme",
+"class:P13346": "",
+"class:P13569": "Ion channel > Other ion channel > Chloride channel > Cystic fibrosis transmembrane conductance regulator",
+"class:P13612": "Membrane receptor",
+"class:P13699": "",
+"class:P14598": "Unclassified protein",
+"class:P14618": "Enzyme",
+"class:P14735": "Enzyme",
+"class:P14867": "Ion channel > Ligand-gated ion channel > GABA-A receptor",
+"class:P14904": "Enzyme > Protease > Metallo protease > Metallo protease MH clan > Metallo protease M18 family",
+"class:P15289": "Enzyme > Hydrolase",
+"class:P15428": "Enzyme > Oxidoreductase",
+"class:P16050": "Enzyme > Oxidoreductase",
+"class:P16066": "Enzyme > Lyase > Guanylate cyclase > Receptor guanylate cyclase",
+"class:P16473": "Membrane receptor > Family A G protein-coupled receptor > Peptide receptor (family A GPCR) > Glycohormone receptor > Glycohormone receptor",
+"class:P16581": "Adhesion",
+"class:P17405": "Enzyme > Phosphodiesterase",
+"class:P18054": "Enzyme",
+"class:P18067": "",
+"class:P19174": "Enzyme",
+"class:P19429": "Unclassified protein",
+"class:P19838": "Other cytosolic protein | Transcription factor",
+"class:P20248": "Other cytosolic protein",
+"class:P20594": "Enzyme > Lyase > Guanylate cyclase > Receptor guanylate cyclase",
+"class:P20918": "Enzyme > Protease > Serine protease > Serine protease PA clan > Serine protease S1A subfamily",
+"class:P21453": "Membrane receptor > Family A G protein-coupled receptor > Small molecule receptor (family A GPCR) > Lipid-like ligand receptor (family A GPCR) > EDG receptor",
+"class:P21700": "",
+"class:P21964": "Enzyme > Transferase",
+"class:P22736": "Transcription factor > Nuclear receptor > Nuclear hormone receptor subfamily 4 > Nuclear hormone receptor subfamily 4 group A > Nuclear hormone receptor subfamily 4 group A member 1",
+"class:P24387": "Unclassified protein",
+"class:P24462": "Enzyme > Oxidoreductase",
+"class:P24468": "Transcription factor > Nuclear receptor > Nuclear hormone receptor subfamily 2 > Nuclear hormone receptor subfamily 2 group F > Nuclear hormone receptor subfamily 2 group F member 2",
+"class:P24666": "Enzyme > Phosphatase > Protein Phosphatase > Tyrosine protein phosphatase",
+"class:P25094": "Unclassified protein",
+"class:P25376": "Transporter > Electrochemical transporter > Amino acid-polyamine-organocation family",
+"class:P25774": "Enzyme > Protease > Cysteine protease > Cysteine protease CA clan > Cysteine protease C1A family",
+"class:P25779": "Enzyme > Protease > Cysteine protease > Cysteine protease CA clan > Cysteine protease C1A family",
+"class:P25963": "Other cytosolic protein",
+"class:P26358": "Epigenetic regulator > Writer > DNA methyltransferase",
+"class:P26447": "Unclassified protein",
+"class:P26599": "Other nuclear protein",
+"class:P27652": "Enzyme",
+"class:P27695": "Enzyme",
+"class:P28562": "Enzyme > Phosphatase > Protein Phosphatase > Serine/threonine/tyrosine protein phosphatase",
+"class:P28566": "Membrane receptor > Family A G protein-coupled receptor > Small molecule receptor (family A GPCR) > Monoamine receptor > Serotonin receptor",
+"class:P29991": "",
+"class:P30305": "Enzyme > Phosphatase > Protein Phosphatase > Serine/threonine/tyrosine protein phosphatase",
+"class:P30559": "Membrane receptor > Family A G protein-coupled receptor > Peptide receptor (family A GPCR) > Short peptide receptor (family A GPCR) > Vasopressin and oxytocin receptor",
+"class:P30968": "Membrane receptor > Family A G protein-coupled receptor > Peptide receptor (family A GPCR) > Short peptide receptor (family A GPCR) > GnRH receptor",
+"class:P31323": "Enzyme > Kinase > Protein kinase regulatory subunit",
+"class:P31941": "Enzyme > Hydrolase",
+"class:P32249": "Membrane receptor > Family A G protein-coupled receptor",
+"class:P32842": "Enzyme > Hydrolase",
+"class:P32897": "Unclassified protein",
+"class:P33527": "Transporter > Primary active transporter > ATP-binding cassette > ABCC subfamily",
+"class:P34707": "Unclassified protein",
+"class:P34949": "Enzyme > Isomerase",
+"class:P34981": "Membrane receptor > Family A G protein-coupled receptor > Peptide receptor (family A GPCR) > Short peptide receptor (family A GPCR) > Neuropeptide receptor",
+"class:P35222": "Unclassified protein",
+"class:P35236": "Enzyme > Phosphatase > Protein Phosphatase > Tyrosine protein phosphatase",
+"class:P35363": "Membrane receptor > Family A G protein-coupled receptor > Small molecule receptor (family A GPCR) > Monoamine receptor > Serotonin receptor",
+"class:P35398": "Transcription factor > Nuclear receptor > Nuclear hormone receptor subfamily 1 > Nuclear hormone receptor subfamily 1 group F > Nuclear hormone receptor subfamily 1 group F member 1",
+"class:P35414": "Membrane receptor > Family A G protein-coupled receptor > Peptide receptor (family A GPCR) > Short peptide receptor (family A GPCR) > Neuropeptide receptor",
+"class:P35456": "Membrane receptor",
+"class:P35557": "Enzyme",
+"class:P35561": "Ion channel > Voltage-gated ion channel > Potassium channels > Inwardly rectifying potassium channel",
+"class:P35637": "Unclassified protein",
+"class:P35639": "Transcription factor",
+"class:P35869": "Transcription factor",
+"class:P36969": "Enzyme > Oxidoreductase",
+"class:P37840": "Unclassified protein",
+"class:P38398": "Enzyme",
+"class:P39748": "Enzyme > Hydrolase",
+"class:P40225": "Secreted protein",
+"class:P40261": "Enzyme > Transferase",
+"class:P41948": "Transporter",
+"class:P42224": "Transcription factor",
+"class:P42568": "Epigenetic regulator > Reader > YEATS domain",
+"class:P42574": "Enzyme > Protease > Cysteine protease > Cysteine protease CD clan > Cysteine protease C14 family",
+"class:P42639": "",
+"class:P42858": "Unclassified protein",
+"class:P43116": "Membrane receptor > Family A G protein-coupled receptor > Small molecule receptor (family A GPCR) > Lipid-like ligand receptor (family A GPCR) > Prostanoid receptor",
+"class:P43220": "Membrane receptor > Family B G protein-coupled receptor > Peptide receptor (family B GPCR) > Glucagon-like receptor > Glucagon-like peptide receptor",
+"class:P43351": "Other nuclear protein",
+"class:P43367": "Enzyme > Protease > Cysteine protease > Cysteine protease CA clan > Cysteine protease C2 family",
+"class:P45379": "Unclassified protein",
+"class:P45452": "Enzyme > Protease > Metallo protease > Metallo protease MAM clan > Metallo protease M10A subfamily",
+"class:P46063": "Enzyme",
+"class:P46598": "Other cytosolic protein",
+"class:P46937": "Unclassified protein",
+"class:P47806": "Transcription factor",
+"class:P47928": "",
+"class:P48048": "Ion channel > Voltage-gated ion channel > Potassium channels > Inwardly rectifying potassium channel",
+"class:P48051": "Ion channel > Voltage-gated ion channel > Potassium channels > Inwardly rectifying potassium channel",
+"class:P48145": "Membrane receptor > Family A G protein-coupled receptor > Peptide receptor (family A GPCR) > Short peptide receptor (family A GPCR) > Neuropeptide receptor",
+"class:P49327": "Enzyme > Transferase",
+"class:P49407": "Unclassified protein",
+"class:P49662": "Enzyme > Protease > Cysteine protease > Cysteine protease CD clan > Cysteine protease C14 family",
+"class:P49795": "Enzyme",
+"class:P49798": "Unclassified protein",
+"class:P49802": "",
+"class:P49862": "Enzyme > Protease > Serine protease > Serine protease PA clan > Serine protease S1A subfamily",
+"class:P50135": "Enzyme > Transferase",
+"class:P50281": "Enzyme > Protease > Metallo protease > Metallo protease MAM clan > Metallo protease M10A subfamily",
+"class:P50591": "Secreted protein",
+"class:P51151": "Enzyme > Hydrolase",
+"class:P51449": "Transcription factor > Nuclear receptor > Nuclear hormone receptor subfamily 1 > Nuclear hormone receptor subfamily 1 group F > Nuclear hormone receptor subfamily 1 group F member 3",
+"class:P51450": "Transcription factor > Nuclear receptor > Nuclear hormone receptor subfamily 1 > Nuclear hormone receptor subfamily 1 group F > Nuclear hormone receptor subfamily 1 group F member 3",
+"class:P51452": "Enzyme > Phosphatase > Protein Phosphatase > Serine/threonine/tyrosine protein phosphatase",
+"class:P51531": "Epigenetic regulator > Reader > Bromodomain",
+"class:P51570": "Enzyme > Transferase",
+"class:P51684": "Membrane receptor > Family A G protein-coupled receptor > Peptide receptor (family A GPCR) > Chemokine receptor > CC chemokine receptor",
+"class:P51787": "Ion channel > Voltage-gated ion channel > Potassium channels > Voltage-gated potassium channel",
+"class:P51843": "Transcription factor > Nuclear receptor > Nuclear hormone receptor subfamily 0 > Nuclear hormone receptor subfamily 0 group B > Nuclear hormone receptor subfamily 0 group B member 1",
+"class:P51878": "Enzyme > Protease > Cysteine protease > Cysteine protease CD clan > Cysteine protease C14 family",
+"class:P52209": "Enzyme > Oxidoreductase",
+"class:P54132": "Enzyme",
+"class:P54149": "Enzyme > Oxidoreductase",
+"class:P54803": "Enzyme > Hydrolase",
+"class:P54829": "Enzyme > Phosphatase > Protein Phosphatase > Tyrosine protein phosphatase",
+"class:P55072": "Transporter > Primary active transporter > Endoplasmic reticular retrotranslocon family",
+"class:P55210": "Enzyme > Protease > Cysteine protease > Cysteine protease CD clan > Cysteine protease C14 family",
+"class:P55211": "Enzyme > Protease > Cysteine protease > Cysteine protease CD clan > Cysteine protease C14 family",
+"class:P55212": "Enzyme > Protease > Cysteine protease > Cysteine protease CD clan > Cysteine protease C14 family",
+"class:P55789": "Enzyme",
+"class:P56199": "Membrane receptor",
+"class:P57771": "Enzyme",
+"class:P59594": "Unclassified protein",
+"class:P61081": "Enzyme > Transferase",
+"class:P61088": "Enzyme > Aminoacyltransferase",
+"class:P61105": "",
+"class:P61981": "Unclassified protein",
+"class:P62483": "",
+"class:P63000": "Enzyme > Hydrolase",
+"class:P63073": "Other nuclear protein",
+"class:P63092": "Other membrane protein",
+"class:P63096": "Other membrane protein",
+"class:P63103": "",
+"class:P63165": "Unclassified protein",
+"class:P63279": "Enzyme > Aminoacyltransferase",
+"class:P63316": "Other cytosolic protein",
+"class:P68181": "Enzyme > Kinase > Protein Kinase > AGC protein kinase group > AGC protein kinase PKA family",
+"class:P68402": "Enzyme > Hydrolase",
+"class:P68871": "Secreted protein",
+"class:P69428": "Transporter > Electrochemical transporter",
+"class:P69720": "",
+"class:P78324": "",
+"class:P78348": "Ion channel > Ligand-gated ion channel > Acid-sensing ion channel",
+"class:P78371": "Enzyme > Hydrolase",
+"class:P78536": "Enzyme > Protease > Metallo protease > Metallo protease MAM clan > Metallo protease M12B subfamily",
+"class:P80244": "Enzyme > Protease > Serine protease > Serine protease SK clan > Serine protease S14 family",
+"class:P83916": "Epigenetic regulator > Reader > Methyl-lysine/arginine binding protein > Chromodomain",
+"class:P84022": "Transcription factor",
+"class:P87108": "Unclassified protein",
+"class:P97697": "Enzyme > Hydrolase",
+"class:P97953": "",
+"class:P9WFX0": "",
+"class:P9WH09": "Enzyme > Oxidoreductase",
+"class:P9WH11": "Enzyme > Isomerase",
+"class:P9WHJ3": "Enzyme",
+"class:P9WHR9": "",
+"class:P9WHW5": "",
+"class:P9WIL5": "Enzyme > Ligase",
+"class:P9WIQ1": "Enzyme > Isomerase",
+"class:P9WMN3": "Enzyme",
+"class:P9WNP5": "Enzyme > Lyase",
+"class:P9WQA3": "Enzyme > Lyase",
+"class:Q00613": "Other cytosolic protein",
+"class:Q00975": "Ion channel > Voltage-gated ion channel > Voltage-gated calcium channel",
+"class:Q00987": "Other nuclear protein",
+"class:Q00G26": "Other cytosolic protein",
+"class:Q01196": "Transcription factor",
+"class:Q01222": "",
+"class:Q01453": "Unclassified protein",
+"class:Q01970": "Enzyme",
+"class:Q02499": "",
+"class:Q03137": "Enzyme > Kinase > Protein Kinase > TK protein kinase group > Tyrosine protein kinase Eph family",
+"class:Q03164": "Epigenetic regulator > Writer > Protein methyltransferase | Epigenetic regulator > Reader > Bromodomain | Epigenetic regulator > Reader > Plant homeodomain",
+"class:Q03181": "Transcription factor > Nuclear receptor > Nuclear hormone receptor subfamily 1 > Nuclear hormone receptor subfamily 1 group C > Nuclear hormone receptor subfamily 1 group C member 2",
+"class:Q03431": "Membrane receptor > Family B G protein-coupled receptor > Peptide receptor (family B GPCR) > Parathyroid hormone receptor > Parathyroid hormone receptor",
+"class:Q03530": "Enzyme",
+"class:Q04206": "Transcription factor",
+"class:Q04637": "Other nuclear protein",
+"class:Q05DJ8": "",
+"class:Q06609": "Unclassified protein",
+"class:Q06710": "Transcription factor",
+"class:Q07343": "Enzyme > Phosphodiesterase > Phosphodiesterase 4 > Phosphodiesterase 4B",
+"class:Q07440": "Ion channel > Other ion channel > Miscellaneous ion channel > Bcl-2 family",
+"class:Q07817": "Ion channel > Other ion channel > Miscellaneous ion channel > Bcl-2 family",
+"class:Q07820": "Other cytosolic protein",
+"class:Q07953": "Unclassified protein",
+"class:Q08722": "Adhesion | Membrane receptor",
+"class:Q0QER2": "",
+"class:Q12791": "Ion channel > Voltage-gated ion channel > Potassium channels > Calcium-activated potassium channel",
+"class:Q13093": "Enzyme > Hydrolase",
+"class:Q13148": "Unclassified protein",
+"class:Q13285": "Transcription factor > Nuclear receptor > Nuclear hormone receptor subfamily 5 > Nuclear hormone receptor subfamily 5 group A > Nuclear hormone receptor subfamily 5 group A member 1",
+"class:Q13315": "Enzyme > Kinase > Protein Kinase > Atypical protein kinase group > Atypical protein kinase PIKK family",
+"class:Q13526": "Enzyme > Isomerase",
+"class:Q13564": "Unclassified protein",
+"class:Q13671": "Unclassified protein",
+"class:Q13887": "Transcription factor",
+"class:Q13951": "Unclassified protein",
+"class:Q14145": "Unclassified protein",
+"class:Q14191": "Enzyme > Hydrolase",
+"class:Q14353": "Enzyme > Transferase",
+"class:Q14397": "Enzyme",
+"class:Q14676": "Unclassified protein",
+"class:Q14749": "Enzyme > Transferase",
+"class:Q14974": "Unclassified protein",
+"class:Q15056": "Other nuclear protein",
+"class:Q15084": "Enzyme",
+"class:Q15102": "Enzyme > Hydrolase",
+"class:Q15149": "Structural protein",
+"class:Q15475": "Transcription factor",
+"class:Q15596": "Epigenetic regulator > Writer > Histone acetyltransferase > SRC family",
+"class:Q15788": "Epigenetic regulator > Writer > Histone acetyltransferase > SRC family",
+"class:Q15796": "Transcription factor",
+"class:Q15910": "Epigenetic regulator > Writer > Protein methyltransferase",
+"class:Q16236": "Transcription factor",
+"class:Q16531": "Unclassified protein",
+"class:Q16548": "Ion channel > Other ion channel > Miscellaneous ion channel > Bcl-2 family",
+"class:Q16558": "Auxiliary transport protein > Calcium-activated potassium channel auxiliary subunit slowpoke-beta family",
+"class:Q16637": "Epigenetic regulator > Reader > Methyl-lysine/arginine binding protein > Tudor domain",
+"class:Q16665": "Transcription factor",
+"class:Q17339": "Other cytosolic protein",
+"class:Q194T2": "Unclassified protein",
+"class:Q1HVG2": "",
+"class:Q23424": "",
+"class:Q27686": "Enzyme > Transferase",
+"class:Q2I0M4": "",
+"class:Q2TB90": "Enzyme > Transferase",
+"class:Q2VPJ6": "",
+"class:Q32Q25": "",
+"class:Q38C41": "Enzyme",
+"class:Q38C91": "Enzyme",
+"class:Q3TKT4": "",
+"class:Q3V6T2": "",
+"class:Q3Y5H1": "Enzyme",
+"class:Q4GZG4": "Enzyme",
+"class:Q4J6C6": "Enzyme",
+"class:Q4Q090": "Enzyme",
+"class:Q52L52": "",
+"class:Q569H8": "",
+"class:Q569J4": "",
+"class:Q57TT1": "Unclassified protein",
+"class:Q5AAJ8": "Unclassified protein",
+"class:Q5U0J5": "",
+"class:Q61009": "Membrane receptor",
+"class:Q61143": "Ion channel > Voltage-gated ion channel > Transient receptor potential channel",
+"class:Q61831": "Enzyme > Kinase > Protein Kinase > CMGC protein kinase group > CMGC protein kinase MAPK family > CMGC protein kinase JNK subfamily",
+"class:Q62848": "Unclassified protein",
+"class:Q63470": "Enzyme > Kinase > Protein Kinase > CMGC protein kinase group > CMGC protein kinase DYRK family > CMGC protein kinase Dyrk1 subfamily",
+"class:Q64346": "Enzyme > Phosphatase > Protein Phosphatase > Serine/threonine/tyrosine protein phosphatase",
+"class:Q6FI37": "",
+"class:Q6GRK0": "",
+"class:Q6I9R7": "",
+"class:Q6IAW3": "",
+"class:Q6IN02": "",
+"class:Q6NSL2": "",
+"class:Q6P9H1": "",
+"class:Q6QLK5": "Surface antigen",
+"class:Q6TEK3": "",
+"class:Q6TEK4": "Enzyme > Oxidoreductase",
+"class:Q6UW64": "",
+"class:Q6W5P4": "Membrane receptor > Family A G protein-coupled receptor > Peptide receptor (family A GPCR) > Short peptide receptor (family A GPCR) > Neuropeptide receptor",
+"class:Q76SB0": "",
+"class:Q79MP6": "Enzyme > Hydrolase",
+"class:Q7WZI8": "",
+"class:Q86W47": "Unclassified protein",
+"class:Q8BHY3": "Ion channel > Other ion channel > Chloride channel > Calcium-activated chloride channel",
+"class:Q8C6L5": "Enzyme > Transferase",
+"class:Q8I2J3": "Enzyme > Hydrolase",
+"class:Q8IL11": "Enzyme > Hydrolase",
+"class:Q8IL88": "Unclassified protein",
+"class:Q8IUX4": "Enzyme > Hydrolase",
+"class:Q8JUX6": "Enzyme > Transferase",
+"class:Q8N0U8": "Enzyme > Oxidoreductase",
+"class:Q8N4S9": "",
+"class:Q8N695": "",
+"class:Q8N884": "Enzyme > Transferase",
+"class:Q8NCG7": "Enzyme > Hydrolase",
+"class:Q8TAM4": "",
+"class:Q8TCT1": "Enzyme > Phosphatase",
+"class:Q8TD30": "",
+"class:Q8TDV0": "Membrane receptor > Family A G protein-coupled receptor",
+"class:Q8VD66": "",
+"class:Q8WTS1": "Enzyme > Transferase",
+"class:Q8WZA2": "Unclassified protein",
+"class:Q92551": "Enzyme > Transferase",
+"class:Q92560": "Enzyme",
+"class:Q92698": "Enzyme",
+"class:Q92830": "Epigenetic regulator > Writer > Histone acetyltransferase > GNAT family | Epigenetic regulator > Reader > Bromodomain",
+"class:Q92843": "Other cytosolic protein",
+"class:Q92905": "Enzyme > Hydrolase",
+"class:Q962Y6": "Enzyme > Oxidoreductase",
+"class:Q969F8": "Membrane receptor > Family A G protein-coupled receptor > Peptide receptor (family A GPCR) > Short peptide receptor (family A GPCR) > RF amide receptor",
+"class:Q96DE8": "",
+"class:Q96LD8": "Enzyme > Protease > Cysteine protease > Cysteine protease CE clan > Cysteine protease C48 family",
+"class:Q96P20": "Unclassified protein",
+"class:Q96QE3": "Unclassified protein",
+"class:Q96RJ0": "Membrane receptor > Family A G protein-coupled receptor > Small molecule receptor (family A GPCR) > Monoamine receptor > Trace amine receptor",
+"class:Q96S37": "Transporter > Electrochemical transporter > SLC superfamily of solute carriers > SLC22 family of organic cation and anion transporters",
+"class:Q99487": "Enzyme > Hydrolase",
+"class:Q99500": "Membrane receptor > Family A G protein-coupled receptor > Small molecule receptor (family A GPCR) > Lipid-like ligand receptor (family A GPCR) > EDG receptor",
+"class:Q99549": "Epigenetic regulator > Reader > Methyl-lysine/arginine binding protein > Chromodomain",
+"class:Q99700": "Unclassified protein",
+"class:Q99708": "",
+"class:Q99714": "Enzyme > Oxidoreductase",
+"class:Q99814": "Transcription factor",
+"class:Q99816": "Unclassified protein",
+"class:Q99828": "Unclassified protein",
+"class:Q99873": "Epigenetic regulator > Writer > Protein methyltransferase > Protein arginine methyltransferase",
+"class:Q9BPW0": "Enzyme > Phosphatase > Protein Phosphatase > Serine/threonine protein phosphatase",
+"class:Q9BQF6": "Enzyme > Protease > Cysteine protease > Cysteine protease CE clan > Cysteine protease C48 family",
+"class:Q9BTU6": "Enzyme > Transferase",
+"class:Q9BV86": "Enzyme > Transferase",
+"class:Q9BXH2": "",
+"class:Q9C000": "Unclassified protein",
+"class:Q9F4F7": "Enzyme > Transferase",
+"class:Q9FD70": "Enzyme",
+"class:Q9GZR1": "Enzyme > Protease > Cysteine protease > Cysteine protease CE clan > Cysteine protease C48 family",
+"class:Q9GZU1": "Ion channel > Voltage-gated ion channel > Transient receptor potential channel",
+"class:Q9GZU7": "Enzyme > Phosphatase > Protein Phosphatase > Serine/threonine protein phosphatase",
+"class:Q9GZV3": "Transporter > Electrochemical transporter > SLC superfamily of solute carriers > SLC05 family of sodium-dependent glucose transporters",
+"class:Q9GZX7": "Enzyme > Hydrolase",
+"class:Q9H0H5": "Unclassified protein",
+"class:Q9H2X9": "Transporter > Electrochemical transporter > SLC superfamily of solute carriers > SLC12 family of cation-coupled chloride transporters",
+"class:Q9H492": "Unclassified protein",
+"class:Q9HAT2": "Enzyme > Hydrolase",
+"class:Q9HBX9": "Membrane receptor > Family A G protein-coupled receptor > Peptide receptor (family A GPCR) > Relaxin-like peptide receptor (family A GPCR) > Relaxin receptor",
+"class:Q9HC16": "Enzyme > Hydrolase",
+"class:Q9HC29": "Unclassified protein",
+"class:Q9HC97": "Membrane receptor > Family A G protein-coupled receptor > Small molecule receptor (family A GPCR) > Carboxylic acid receptor > Kynurenic acid receptor",
+"class:Q9HCT0": "Secreted protein",
+"class:Q9HD26": "Unclassified protein",
+"class:Q9HD36": "Ion channel > Other ion channel > Miscellaneous ion channel > Bcl-2 family",
+"class:Q9HFS1": "",
+"class:Q9K2N0": "Enzyme > Hydrolase",
+"class:Q9KNG2": "",
+"class:Q9KNW6": "",
+"class:Q9NP58": "Transporter > Primary active transporter > ATP-binding cassette > ABCB subfamily",
+"class:Q9NR56": "Unclassified protein",
+"class:Q9NR96": "Membrane receptor > Toll-like and Il-1 receptors",
+"class:Q9NUW8": "Enzyme > Phosphodiesterase",
+"class:Q9NV35": "Enzyme > Hydrolase",
+"class:Q9NXA8": "Epigenetic regulator > Eraser > Histone deacetylase > HDAC class III",
+"class:Q9NZ08": "Enzyme > Protease > Metallo protease > Metallo protease MAE clan > Metallo protease M1 family",
+"class:Q9NZJ5": "Enzyme > Kinase > Protein Kinase > Other protein kinase group > Other protein kinase PEK family > Other protein kinase PEK subfamily",
+"class:Q9QR71": "",
+"class:Q9QUQ5": "Ion channel > Voltage-gated ion channel > Transient receptor potential channel",
+"class:Q9R1A7": "Transcription factor > Nuclear receptor > Nuclear hormone receptor subfamily 1 > Nuclear hormone receptor subfamily 1 group I > Nuclear hormone receptor subfamily 1 group I member 2",
+"class:Q9UBB5": "Epigenetic regulator > Reader > Methyl-CpG-binding domain",
+"class:Q9UBE0": "Unclassified protein",
+"class:Q9UBT2": "Enzyme > Aminoacyltransferase",
+"class:Q9UBT6": "Enzyme",
+"class:Q9UHK5": "",
+"class:Q9UIF8": "Epigenetic regulator > Reader > Bromodomain | Epigenetic regulator > Reader > Plant homeodomain",
+"class:Q9UKV0": "Epigenetic regulator > Eraser > Histone deacetylase > HDAC class IIa",
+"class:Q9ULH1": "Unclassified protein",
+"class:Q9UM07": "Enzyme",
+"class:Q9UNA4": "Enzyme > Transferase",
+"class:Q9WJL0": "",
+"class:Q9XUB2": "Transcription factor",
+"class:Q9Y239": "Unclassified protein",
+"class:Q9Y253": "Enzyme > Transferase",
+"class:Q9Y2R2": "Enzyme > Phosphatase > Protein Phosphatase > Tyrosine protein phosphatase",
+"class:Q9Y2T6": "Membrane receptor > Family A G protein-coupled receptor > Small molecule receptor (family A GPCR) > Lipid-like ligand receptor (family A GPCR) > Lysophosphatidylinositol receptor",
+"class:Q9Y337": "Enzyme > Protease > Serine protease > Serine protease PA clan > Serine protease S1A subfamily",
+"class:Q9Y468": "Epigenetic regulator > Reader > Methyl-lysine/arginine binding protein > MBT domain",
+"class:Q9Y4P1": "Enzyme",
+"class:Q9Y570": "Enzyme > Hydrolase",
+"class:Q9Y5K5": "Enzyme > Protease > Cysteine protease > Cysteine protease CA clan > Cysteine protease C12 family",
+"class:Q9Y5X4": "Transcription factor > Nuclear receptor > Nuclear hormone receptor subfamily 2 > Nuclear hormone receptor subfamily 2 group E > Nuclear hormone receptor subfamily 2 group E member 3",
+"class:Q9Y691": "",
+"class:Q9Y6A5": "Unclassified protein",
+"class:Q9Y6Q9": "Epigenetic regulator > Writer > Histone acetyltransferase > SRC family"
+}
