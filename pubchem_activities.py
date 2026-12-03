@@ -390,6 +390,38 @@ class Annotator:
 # Main
 # ----------------------------------------------------------------------------
 
+def process_query(qid: str, smi: str, q: Query, mixtures: str, assay_details: bool,
+                  annotator: Annotator, forms_cache: Dict[str, List[Dict[str, Any]]],
+                  act_cache: Dict[int, List[Dict[str, Any]]]) -> List[Dict[str, Any]]:
+    """Output rows of one query. The caches are updated only with complete data, so
+    a failure here does not affect the queries processed later."""
+    if q.inchikey not in forms_cache:
+        forms_cache[q.inchikey] = collect_forms(q, mixtures)
+    forms = forms_cache[q.inchikey]
+    print(f"[{qid}] {smi}: {len(forms)} PubChem form(s)", file=sys.stderr)
+
+    new_ids = [f["form_id"] for f in forms if f["form_id"] not in act_cache]
+    if new_ids:
+        act_cache.update(fetch_activities(new_ids))
+    annotator.load((a for f in forms for a in act_cache[f["form_id"]]), assays=assay_details)
+
+    rows: List[Dict[str, Any]] = []
+    for f in forms:
+        base = {"query_id": qid, "query_smiles": smi, **q.columns(), **f}
+        acts = sorted(act_cache[f["form_id"]], key=lambda a: (int(a["aid"]), int(a["sid"] or 0)))
+        if acts:
+            print(f"[{qid}]   CID {f['form_id']} ({f['form_type']}): {len(acts)} activities",
+                  file=sys.stderr)
+        else:
+            rows.append(base)
+        for a in acts:
+            rows.append({**base, **a, **annotator.annotate(a)})
+    n_empty = sum(1 for f in forms if not act_cache[f["form_id"]])
+    if n_empty:
+        print(f"[{qid}]   {n_empty} form(s) without activities", file=sys.stderr)
+    return rows
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("smiles", nargs="*", help="input SMILES (one or more; quote them in the shell)")
@@ -416,6 +448,7 @@ def main() -> int:
     forms_cache: Dict[str, List[Dict[str, Any]]] = {}
     act_cache: Dict[int, List[Dict[str, Any]]] = {}
     rows: List[Dict[str, Any]] = []
+    failed: List[str] = []
 
     for qid, smi in queries:
         try:
@@ -423,30 +456,12 @@ def main() -> int:
         except ValueError as e:
             print(f"[{qid}] WARNING: {e}, skipped: {smi}", file=sys.stderr)
             continue
-        if q.inchikey not in forms_cache:
-            forms_cache[q.inchikey] = collect_forms(q, args.mixtures)
-        forms = forms_cache[q.inchikey]
-        print(f"[{qid}] {smi}: {len(forms)} PubChem form(s)", file=sys.stderr)
-
-        new_ids = [f["form_id"] for f in forms if f["form_id"] not in act_cache]
-        if new_ids:
-            act_cache.update(fetch_activities(new_ids))
-        annotator.load((a for f in forms for a in act_cache[f["form_id"]]),
-                       assays=not args.no_assay_details)
-
-        for f in forms:
-            base = {"query_id": qid, "query_smiles": smi, **q.columns(), **f}
-            acts = sorted(act_cache[f["form_id"]], key=lambda a: (int(a["aid"]), int(a["sid"] or 0)))
-            if acts:
-                print(f"[{qid}]   CID {f['form_id']} ({f['form_type']}): {len(acts)} activities",
-                      file=sys.stderr)
-            else:
-                rows.append(base)
-            for a in acts:
-                rows.append({**base, **a, **annotator.annotate(a)})
-        n_empty = sum(1 for f in forms if not act_cache[f["form_id"]])
-        if n_empty:
-            print(f"[{qid}]   {n_empty} form(s) without activities", file=sys.stderr)
+        try:
+            rows.extend(process_query(qid, smi, q, args.mixtures, not args.no_assay_details,
+                                      annotator, forms_cache, act_cache))
+        except Exception as e:  # a failure of one compound must not stop the others
+            print(f"[{qid}] ERROR: {e}, skipped: {smi}", file=sys.stderr)
+            failed.append(qid)
 
     df = pd.DataFrame(rows, columns=OUTPUT_COLUMNS)
     for col in INT_COLUMNS:  # missing values would turn integers into floats
@@ -456,6 +471,10 @@ def main() -> int:
     df[text_cols] = df[text_cols].replace(r"[\t\r\n]+", " ", regex=True)
     df.to_csv(args.output, sep="\t", index=False)
     print(f"Saved {len(df)} rows to {args.output}", file=sys.stderr)
+    if failed:
+        print(f"FAILED {len(failed)} of {len(queries)} queries (not in the output): "
+              f"{', '.join(failed)}", file=sys.stderr)
+        return 1
     return 0
 
 

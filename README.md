@@ -331,6 +331,7 @@ both databases and an invalid SMILES); the outputs are next to them.
 | stereo centre next to a carbonyl (thalidomide) | enantiomers and racemate stay three groups |
 | tautomer (warfarin) | the diketo form in ChEMBL is tagged `tautomer` and joins the group of the query |
 | compound absent from the databases, invalid SMILES | no forms / skipped with a warning, the run continues |
+| download error for one compound (server keeps failing, unexpected response) | the compound is skipped with an `ERROR` message, the run continues; the failed query ids are listed at the end and the exit status is 1 |
 | known targets, `any` mode | imatinib: ABL1, KIT, PDGFRA, DDR1, CSF1R; ibuprofen: PTGS1, PTGS2; allopurinol: XDH; warfarin: VKORC1; racemic thalidomide: CRBN; epinephrine: all nine human adrenoceptors |
 | outlier (imatinib, EGFR IC50 = 0.11 nM in 1 of 12 assays) | inactive |
 | roll-up, racemate active (thalidomide, CRBN) | enantiomers: `possibly active` in `quant`; in `all` they stay `inactive` (measured) with `conflict: all isomers inactive; weak evidence` |

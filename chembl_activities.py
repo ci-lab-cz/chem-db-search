@@ -258,18 +258,19 @@ class TargetAnnotator:
         return chain[::-1]
 
     def load(self, target_ids: Iterable[str]) -> None:
-        new_ids = {t for t in target_ids if t and t not in self.targets}
-        if not new_ids:
-            return
+        ids = {t for t in target_ids if t}
+        new_ids = ids - set(self.targets)
         if not self.pclass:
             self.pclass = {pc["protein_class_id"]: pc
                            for pc in fetch_pages("protein_classification", "protein_classifications")}
-        for t in fetch_by_ids("target", "targets", "target_chembl_id", new_ids):
-            self.targets[t["target_chembl_id"]] = t
+        if new_ids:
+            for t in fetch_by_ids("target", "targets", "target_chembl_id", new_ids):
+                self.targets[t["target_chembl_id"]] = t
 
-        # protein classification is attached to target components, not to targets
+        # protein classification is attached to target components, not to targets;
+        # all the requested targets are checked, as an earlier call may have failed half-way
         comp_ids = {c["component_id"]
-                    for tid in new_ids
+                    for tid in ids
                     for c in (self.targets.get(tid, {}).get("target_components") or [])
                     if c.get("component_id") is not None} - set(self.component_classes)
         if comp_ids:
@@ -329,6 +330,45 @@ def assay_row(assay: Dict[str, Any]) -> Dict[str, Any]:
 # Main
 # ----------------------------------------------------------------------------
 
+def process_query(qid: str, smi: str, q: Query, annotator: TargetAnnotator,
+                  forms_cache: Dict[str, List[Dict[str, Any]]],
+                  act_cache: Dict[str, List[Dict[str, Any]]],
+                  assay_cache: Dict[str, Dict[str, Any]]) -> List[Dict[str, Any]]:
+    """Output rows of one query. The caches are updated only with complete data, so
+    a failure here does not affect the queries processed later."""
+    if q.inchikey not in forms_cache:
+        forms_cache[q.inchikey] = collect_forms(q)
+    forms = forms_cache[q.inchikey]
+    print(f"[{qid}] {smi}: {len(forms)} ChEMBL form(s)", file=sys.stderr)
+
+    new_ids = [f["form_id"] for f in forms if f["form_id"] not in act_cache]
+    if new_ids:
+        fetched: Dict[str, List[Dict[str, Any]]] = {mid: [] for mid in new_ids}
+        for a in fetch_by_ids("activity", "activities", "molecule_chembl_id", new_ids):
+            fetched[a["molecule_chembl_id"]].append(a)
+        act_cache.update(fetched)
+    annotator.load(a.get("target_chembl_id") for f in forms for a in act_cache[f["form_id"]])
+    new_assays = {a["assay_chembl_id"] for f in forms for a in act_cache[f["form_id"]]
+                  if a.get("assay_chembl_id")} - set(assay_cache)
+    for assay in fetch_by_ids("assay", "assays", "assay_chembl_id", new_assays):
+        assay_cache[assay["assay_chembl_id"]] = assay_row(assay)
+
+    rows: List[Dict[str, Any]] = []
+    for f in forms:
+        base = {"query_id": qid, "query_smiles": smi, **q.columns(), **f}
+        acts = sorted(act_cache[f["form_id"]], key=lambda a: a["activity_id"])
+        print(f"[{qid}]   {f['form_id']} ({f['form_type']}): {len(acts)} activities", file=sys.stderr)
+        if not acts:
+            rows.append(base)
+        for a in acts:
+            row = dict(base)
+            row.update({col: a.get(field) for field, col in ACTIVITY_FIELDS.items()})
+            row.update(assay_cache.get(a.get("assay_chembl_id"), {}))
+            row.update(annotator.annotate(a.get("target_chembl_id")))
+            rows.append(row)
+    return rows
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("smiles", nargs="*", help="input SMILES (one or more; quote them in the shell)")
@@ -347,6 +387,7 @@ def main() -> int:
     act_cache: Dict[str, List[Dict[str, Any]]] = {}
     assay_cache: Dict[str, Dict[str, Any]] = {}
     rows: List[Dict[str, Any]] = []
+    failed: List[str] = []
 
     for qid, smi in queries:
         try:
@@ -354,35 +395,11 @@ def main() -> int:
         except ValueError as e:
             print(f"[{qid}] WARNING: {e}, skipped: {smi}", file=sys.stderr)
             continue
-        if q.inchikey not in forms_cache:
-            forms_cache[q.inchikey] = collect_forms(q)
-        forms = forms_cache[q.inchikey]
-        print(f"[{qid}] {smi}: {len(forms)} ChEMBL form(s)", file=sys.stderr)
-
-        new_ids = [f["form_id"] for f in forms if f["form_id"] not in act_cache]
-        if new_ids:
-            for mid in new_ids:
-                act_cache[mid] = []
-            for a in fetch_by_ids("activity", "activities", "molecule_chembl_id", new_ids):
-                act_cache[a["molecule_chembl_id"]].append(a)
-        annotator.load(a.get("target_chembl_id") for f in forms for a in act_cache[f["form_id"]])
-        new_assays = {a["assay_chembl_id"] for f in forms for a in act_cache[f["form_id"]]
-                      if a.get("assay_chembl_id")} - set(assay_cache)
-        for assay in fetch_by_ids("assay", "assays", "assay_chembl_id", new_assays):
-            assay_cache[assay["assay_chembl_id"]] = assay_row(assay)
-
-        for f in forms:
-            base = {"query_id": qid, "query_smiles": smi, **q.columns(), **f}
-            acts = sorted(act_cache[f["form_id"]], key=lambda a: a["activity_id"])
-            print(f"[{qid}]   {f['form_id']} ({f['form_type']}): {len(acts)} activities", file=sys.stderr)
-            if not acts:
-                rows.append(base)
-            for a in acts:
-                row = dict(base)
-                row.update({col: a.get(field) for field, col in ACTIVITY_FIELDS.items()})
-                row.update(assay_cache.get(a.get("assay_chembl_id"), {}))
-                row.update(annotator.annotate(a.get("target_chembl_id")))
-                rows.append(row)
+        try:
+            rows.extend(process_query(qid, smi, q, annotator, forms_cache, act_cache, assay_cache))
+        except Exception as e:  # a failure of one compound must not stop the others
+            print(f"[{qid}] ERROR: {e}, skipped: {smi}", file=sys.stderr)
+            failed.append(qid)
 
     df = pd.DataFrame(rows, columns=OUTPUT_COLUMNS)
     for col in FORM_INT_COLUMNS:  # missing values would turn integers into floats
@@ -392,6 +409,10 @@ def main() -> int:
     df[text_cols] = df[text_cols].replace(r"[\t\r\n]+", " ", regex=True)
     df.to_csv(args.output, sep="\t", index=False)
     print(f"Saved {len(df)} rows to {args.output}", file=sys.stderr)
+    if failed:
+        print(f"FAILED {len(failed)} of {len(queries)} queries (not in the output): "
+              f"{', '.join(failed)}", file=sys.stderr)
+        return 1
     return 0
 
 
