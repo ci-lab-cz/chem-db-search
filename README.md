@@ -9,6 +9,7 @@ call (active / inactive) per compound group and protein target.
 SMILES ──► chembl_activities.py  ──► chembl.tsv  ─┐
        └─► pubchem_activities.py ──► pubchem.tsv ─┴─► activity_profile.py ──► <prefix>_profile.tsv
                                                                               <prefix>_records.tsv
+                                                                              <prefix>_no_profile.tsv
 ```
 
 | File | Purpose |
@@ -318,6 +319,15 @@ family = p[(p["mode"] == "any") & (p["stereo"] == "family")]
 Every input record with its target, mode, tier, bound (`pact_low`, `pact_high`),
 label, the calls (`quant_call`, `all_call`) and `drop_reason`. Use it to see why a
 call was made or why a record was not used.
+
+### `<prefix>_no_profile.tsv`
+
+The query structures of the input files which are absent from the profile, because they
+have no usable activity on a single protein target: `query_id`, `query_smiles`,
+`n_records` and `reason` (`no activity records`, or the drop reasons of the records with
+their counts). The same list is printed at the end of the run (the first 20). The file
+has only a header if every structure got into the profile. Structures which the download
+scripts skipped or did not find are not in the input files and so are not listed.
 
 ## Tests
 

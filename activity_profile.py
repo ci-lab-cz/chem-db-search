@@ -788,6 +788,25 @@ def finish_profile(profile: pd.DataFrame, groups: pd.DataFrame) -> pd.DataFrame:
 # Main
 # ----------------------------------------------------------------------------
 
+def missing_queries(tables: List[pd.DataFrame], rec: pd.DataFrame, profile: pd.DataFrame) -> pd.DataFrame:
+    """Queries of the input files which did not get into the profile, with the reason:
+    none of their forms has an activity record or all the records were dropped."""
+    queries = pd.concat([t[["query_id", "query_smiles"]] for t in tables]).drop_duplicates("query_id")
+    queries = queries[~queries["query_id"].isin(set(profile["query_id"]))]
+    by_query = {qid: g for qid, g in rec[rec["query_id"].isin(set(queries["query_id"]))].groupby("query_id")}
+    rows = []
+    for q in queries.itertuples(index=False):
+        g = by_query.get(q.query_id)
+        if g is None:
+            reason = "no activity records"
+        else:
+            counts = g["drop_reason"].fillna("no target assigned").value_counts()
+            reason = "; ".join(f"{name}: {n}" for name, n in counts.items())
+        rows.append({"query_id": q.query_id, "query_smiles": q.query_smiles,
+                     "n_records": 0 if g is None else len(g), "reason": reason})
+    return pd.DataFrame(rows, columns=["query_id", "query_smiles", "n_records", "reason"])
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--chembl", type=Path, help="output of chembl_activities.py")
@@ -889,6 +908,20 @@ def main() -> int:
             print(f"  inferred from the other stereo forms: {inferred[f'{p}_inferred'].value_counts().to_dict()}",
                   file=sys.stderr)
     print(f"Saved {args.output}_records.tsv and {args.output}_profile.tsv", file=sys.stderr)
+
+    missing = missing_queries(tables, rec, profile)
+    missing.to_csv(f"{args.output}_no_profile.tsv", sep="\t", index=False)
+    if len(missing):
+        n_empty = int((missing["n_records"] == 0).sum())
+        print(f"WARNING: {len(missing)} query structure(s) are absent from the profile, as they have "
+              f"no usable activity on a single protein target: {n_empty} without any activity "
+              f"record, {len(missing) - n_empty} with all the records dropped", file=sys.stderr)
+        shown = 20
+        for m in missing.head(shown).itertuples(index=False):
+            print(f"  {m.query_id}\t{m.query_smiles}\t{m.reason}", file=sys.stderr)
+        if len(missing) > shown:
+            print(f"  ... and {len(missing) - shown} more", file=sys.stderr)
+        print(f"The full list is in {args.output}_no_profile.tsv", file=sys.stderr)
     return 0
 
 
